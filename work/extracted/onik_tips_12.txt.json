@@ -1,0 +1,373 @@
+{
+  "file": "onik_tips_12.txt",
+  "has_bom": false,
+  "total_entries": 28,
+  "text_entries": 20,
+  "speaker_entries": 8,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Okinomiya PS",
+      "jp": "<color=#f5e6d3>興宮ＰＳ</color>",
+      "en": "<color=#f5e6d3>Okinomiya PS</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        417,
+        454
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Okinomiya PS",
+      "jp": "「興宮ＳＴより、３号どうぞ。",
+      "en": "\"This is Okinomiya Station, calling Unit 3.",
+      "flag": "Line_Continue",
+      "span": [
+        594,
+        640
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Okinomiya PS",
+      "jp": "３号どうぞ。」",
+      "en": " Unit 3 please respond.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        712,
+        739
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        979,
+        1010
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「３号です。",
+      "en": "\"This is Unit 3,",
+      "flag": "Line_Continue",
+      "span": [
+        1145,
+        1164
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "感度良好ー。」",
+      "en": " loud and clear.\"",
+      "flag": "Line_Normal",
+      "span": [
+        1236,
+        1256
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "speaker",
+      "speaker": "Okinomiya PS",
+      "jp": "<color=#f5e6d3>興宮ＰＳ</color>",
+      "en": "<color=#f5e6d3>Okinomiya PS</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1405,
+        1442
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": "Okinomiya PS",
+      "jp": "「応援が向かいました。",
+      "en": "\"Back-up is heading your way.",
+      "flag": "Line_Continue",
+      "span": [
+        1583,
+        1615
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Okinomiya PS",
+      "jp": "別命あるまで維持で願いします。",
+      "en": " Hold position until further instructions.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1695,
+        1739
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Okinomiya PS",
+      "jp": "どうぞー。」",
+      "en": " Over.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1860,
+        1870
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2108,
+        2139
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「はいー、３号了解。」",
+      "en": "\"Roger, Unit 3 acknowledged.\"",
+      "flag": "Line_Normal",
+      "span": [
+        2279,
+        2312
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "speaker",
+      "speaker": "Okinomiya PS",
+      "jp": "<color=#f5e6d3>興宮ＰＳ</color>",
+      "en": "<color=#f5e6d3>Okinomiya PS</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2461,
+        2498
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Okinomiya PS",
+      "jp": "「それから回転灯は付けないでお願いします。",
+      "en": "\"Requesting no headlights.",
+      "flag": "Line_Continue",
+      "span": [
+        2649,
+        2678
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": "Okinomiya PS",
+      "jp": "静か静かで願います。」",
+      "en": " Requesting radio silence.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2755,
+        2785
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3050,
+        3081
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「ＳＴー、今、先生が到着しました。",
+      "en": "\"Station, the doctor has arrived.",
+      "flag": "Line_Continue",
+      "span": [
+        3227,
+        3263
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "運びたいそうですがどうしますか。",
+      "en": " They want to carry it away. What's the order?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3345,
+        3393
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "どうぞ。」",
+      "en": " Over.\"",
+      "flag": "Line_Normal",
+      "span": [
+        3512,
+        3522
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "speaker",
+      "speaker": "Okinomiya PS",
+      "jp": "<color=#f5e6d3>興宮ＰＳ</color>",
+      "en": "<color=#f5e6d3>Okinomiya PS</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3659,
+        3696
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": "Okinomiya PS",
+      "jp": "「了解しました。",
+      "en": "\"Acknowledged.",
+      "flag": "Line_Continue",
+      "span": [
+        3834,
+        3851
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": "Okinomiya PS",
+      "jp": "先生に任せてください。」",
+      "en": " Leave it to the doctor.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3928,
+        3956
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4253,
+        4284
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「はいー。",
+      "en": "\"Affirmative.",
+      "flag": "Line_Continue",
+      "span": [
+        4418,
+        4434
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "了解です。",
+      "en": " Understood.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        4504,
+        4518
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "……あ、応援も到着しました。",
+      "en": " ...Ah, back-up has arrived.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        4646,
+        4676
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "先に写真取らせた方がいいんじゃないですか？",
+      "en": " Shouldn't we let them take a photo first?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        4811,
+        4855
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…ガイ者、もームダだと思いますしー。」",
+      "en": " ...I think the vic is done for.\"",
+      "flag": "Line_Normal",
+      "span": [
+        4988,
+        5024
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

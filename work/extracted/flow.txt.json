@@ -1,0 +1,152 @@
+{
+  "file": "flow.txt",
+  "has_bom": false,
+  "total_entries": 11,
+  "text_entries": 11,
+  "speaker_entries": 0,
+  "entries": [
+    {
+      "id": 0,
+      "type": "savepoint",
+      "speaker": null,
+      "jp": "Ch.1 終わり",
+      "en": "End of Chapter 1",
+      "flag": "SavePoint",
+      "span": [
+        2766,
+        2784
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "savepoint",
+      "speaker": null,
+      "jp": "Ch.2 終わり",
+      "en": "End of Chapter 2",
+      "flag": "SavePoint",
+      "span": [
+        2976,
+        2994
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "savepoint",
+      "speaker": null,
+      "jp": "Ch.3 終わり",
+      "en": "End of Chapter 3",
+      "flag": "SavePoint",
+      "span": [
+        3231,
+        3249
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "savepoint",
+      "speaker": null,
+      "jp": "Ch.4 終わり",
+      "en": "End of Chapter 4",
+      "flag": "SavePoint",
+      "span": [
+        3441,
+        3459
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "savepoint",
+      "speaker": null,
+      "jp": "Ch.5 終わり",
+      "en": "End of Chapter 5",
+      "flag": "SavePoint",
+      "span": [
+        3696,
+        3714
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "savepoint",
+      "speaker": null,
+      "jp": "Ch.6 終わり",
+      "en": "End of Chapter 6",
+      "flag": "SavePoint",
+      "span": [
+        4025,
+        4043
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "savepoint",
+      "speaker": null,
+      "jp": "Ch.7 終わり",
+      "en": "End of Chapter 7",
+      "flag": "SavePoint",
+      "span": [
+        4282,
+        4300
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "savepoint",
+      "speaker": null,
+      "jp": "Ch.8 終わり",
+      "en": "End of Chapter 8",
+      "flag": "SavePoint",
+      "span": [
+        4539,
+        4557
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "savepoint",
+      "speaker": null,
+      "jp": "Ch.9 終わり",
+      "en": "End of Chapter 9",
+      "flag": "SavePoint",
+      "span": [
+        4797,
+        4815
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "savepoint",
+      "speaker": null,
+      "jp": "Ch.10 終わり",
+      "en": "End of Chapter 10",
+      "flag": "SavePoint",
+      "span": [
+        5056,
+        5075
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "savepoint",
+      "speaker": null,
+      "jp": "Ch.11 終わり",
+      "en": "End of Chapter 11",
+      "flag": "SavePoint",
+      "span": [
+        5509,
+        5528
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

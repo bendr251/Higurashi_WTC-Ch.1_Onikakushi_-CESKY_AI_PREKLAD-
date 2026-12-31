@@ -1,0 +1,87 @@
+{
+  "file": "onik_tips_10.txt",
+  "has_bom": false,
+  "total_entries": 6,
+  "text_entries": 6,
+  "speaker_entries": 0,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　昭和５６年６月ＸＸ日夕刊より",
+      "en": "From the June 1981 edition",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        471,
+        499
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "",
+      "en": "<size=-2>",
+      "flag": "Line_Continue",
+      "span": [
+        866,
+        877
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ＸＸ日午後１０時頃、鹿骨市雛見沢村Ｘ丁目、古手神社神主のＸＸＸＸさんが不調を訴え病院で手当てを受け一時は回復したが、深夜に容態が急変、死亡した。",
+      "en": "On the afternoon of XX around 10PM in the X district of Hinamizawa village in Shishibone prefecture, the shinto priest of the Furude shrine passed away after an existing condition he was recovering from suddenly worsened.",
+      "flag": "Line_Normal",
+      "span": [
+        1003,
+        1226
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "　関係者の話では、当日開催されていた祭りの準備等で相当の心労があったと言う。",
+      "en": "Parties close to the deceased said he was suffering from anxiety issues concerning the festival, which was to be held that day.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1458,
+        1587
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "　また、ＸＸＸＸさんの死亡直後、妻のＸＸＸＸさんが遺書を残し行方不明になった。",
+      "en": "Also, after XXXX's death, his wife XXXX went missing, leaving behind a farewell note.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1933,
+        2020
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "　警察と青年団で捜索を続けているが、遺書で自殺をほのめかした鬼ヶ淵沼は地元では底なし沼として知られており難航している。",
+      "en": "The police and local youth association continued the search. However, given the presence of the farewell message and the fact that the Onigafuchi swamp is said to be bottomless, they have run into difficulties.",
+      "flag": "Line_Normal",
+      "span": [
+        2405,
+        2617
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

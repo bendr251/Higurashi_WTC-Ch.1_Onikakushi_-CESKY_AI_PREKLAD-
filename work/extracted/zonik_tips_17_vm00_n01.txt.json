@@ -1,0 +1,74 @@
+{
+  "file": "zonik_tips_17_vm00_n01.txt",
+  "has_bom": false,
+  "total_entries": 5,
+  "text_entries": 4,
+  "speaker_entries": 1,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        194,
+        225
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「婆さまがどうしても生まれの北海道に帰りたいって泣くんですよ…。",
+      "en": "\"Mother pines to return to her birthplace...",
+      "flag": "Line_Continue",
+      "span": [
+        386,
+        433
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "最後のご奉公なんです。",
+      "en": " It's the least I can do.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        509,
+        536
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "退職金は、まぁススキノで楽しむことにします。",
+      "en": " And the pension, well, it'll let me enjoy myself in Susukino.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        672,
+        736
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "なっはっはっは！！」",
+      "en": " Nahahahah!!\"",
+      "flag": "Line_Normal",
+      "span": [
+        860,
+        876
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

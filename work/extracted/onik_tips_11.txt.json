@@ -1,0 +1,22 @@
+{
+  "file": "onik_tips_11.txt",
+  "has_bom": false,
+  "total_entries": 1,
+  "text_entries": 1,
+  "speaker_entries": 0,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "（新聞には掲載されなかった……）",
+      "en": "(It wasn't reported in the newspaper...)",
+      "flag": "Line_Normal",
+      "span": [
+        594,
+        636
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

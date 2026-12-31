@@ -1,0 +1,74 @@
+{
+  "file": "zonik_tips_18_vm00_n01.txt",
+  "has_bom": false,
+  "total_entries": 5,
+  "text_entries": 3,
+  "speaker_entries": 2,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        146,
+        175
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「さぁてどうしたんだろうね。",
+      "en": "\"I wonder.",
+      "flag": "Line_Continue",
+      "span": [
+        317,
+        330
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "生理でも来てんじゃないのー？」",
+      "en": " Maybe he's on his period.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        410,
+        440
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        847,
+        876
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「みみ、魅ぃちゃんそれ下品…！」",
+      "en": "\"M-M-Mii-chan, that's gross...!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1020,
+        1056
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

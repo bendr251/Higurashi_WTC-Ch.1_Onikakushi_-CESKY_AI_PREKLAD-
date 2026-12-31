@@ -1,0 +1,488 @@
+[
+  {
+    "file": "&opening.txt",
+    "total": 3,
+    "text": 3,
+    "speakers": 0
+  },
+  {
+    "file": "dummy.txt",
+    "total": 0,
+    "text": 0,
+    "speakers": 0
+  },
+  {
+    "file": "flow.txt",
+    "total": 11,
+    "text": 11,
+    "speakers": 0
+  },
+  {
+    "file": "init.txt",
+    "total": 11,
+    "text": 11,
+    "speakers": 0
+  },
+  {
+    "file": "omake_01.txt",
+    "total": 378,
+    "text": 248,
+    "speakers": 130
+  },
+  {
+    "file": "onik_000.txt",
+    "total": 50,
+    "text": 49,
+    "speakers": 1
+  },
+  {
+    "file": "onik_001.txt",
+    "total": 850,
+    "text": 644,
+    "speakers": 206
+  },
+  {
+    "file": "onik_002.txt",
+    "total": 665,
+    "text": 506,
+    "speakers": 159
+  },
+  {
+    "file": "onik_003.txt",
+    "total": 775,
+    "text": 612,
+    "speakers": 163
+  },
+  {
+    "file": "onik_004.txt",
+    "total": 711,
+    "text": 545,
+    "speakers": 166
+  },
+  {
+    "file": "onik_005.txt",
+    "total": 883,
+    "text": 662,
+    "speakers": 221
+  },
+  {
+    "file": "onik_009.txt",
+    "total": 1209,
+    "text": 908,
+    "speakers": 301
+  },
+  {
+    "file": "onik_009_02.txt",
+    "total": 539,
+    "text": 411,
+    "speakers": 128
+  },
+  {
+    "file": "onik_010.txt",
+    "total": 863,
+    "text": 656,
+    "speakers": 207
+  },
+  {
+    "file": "onik_011.txt",
+    "total": 926,
+    "text": 741,
+    "speakers": 185
+  },
+  {
+    "file": "onik_012.txt",
+    "total": 956,
+    "text": 791,
+    "speakers": 165
+  },
+  {
+    "file": "onik_013.txt",
+    "total": 768,
+    "text": 685,
+    "speakers": 83
+  },
+  {
+    "file": "onik_014.txt",
+    "total": 737,
+    "text": 625,
+    "speakers": 112
+  },
+  {
+    "file": "onik_014_02.txt",
+    "total": 1289,
+    "text": 1067,
+    "speakers": 222
+  },
+  {
+    "file": "onik_015.txt",
+    "total": 1245,
+    "text": 1019,
+    "speakers": 226
+  },
+  {
+    "file": "onik_015_02.txt",
+    "total": 754,
+    "text": 680,
+    "speakers": 74
+  },
+  {
+    "file": "onik_015_03.txt",
+    "total": 336,
+    "text": 285,
+    "speakers": 51
+  },
+  {
+    "file": "onik_op.txt",
+    "total": 57,
+    "text": 57,
+    "speakers": 0
+  },
+  {
+    "file": "onik_tips_01.txt",
+    "total": 130,
+    "text": 95,
+    "speakers": 35
+  },
+  {
+    "file": "onik_tips_02.txt",
+    "total": 72,
+    "text": 53,
+    "speakers": 19
+  },
+  {
+    "file": "onik_tips_03.txt",
+    "total": 68,
+    "text": 50,
+    "speakers": 18
+  },
+  {
+    "file": "onik_tips_04.txt",
+    "total": 14,
+    "text": 14,
+    "speakers": 0
+  },
+  {
+    "file": "onik_tips_05.txt",
+    "total": 28,
+    "text": 28,
+    "speakers": 0
+  },
+  {
+    "file": "onik_tips_06.txt",
+    "total": 58,
+    "text": 58,
+    "speakers": 0
+  },
+  {
+    "file": "onik_tips_07.txt",
+    "total": 118,
+    "text": 88,
+    "speakers": 30
+  },
+  {
+    "file": "onik_tips_08.txt",
+    "total": 20,
+    "text": 20,
+    "speakers": 0
+  },
+  {
+    "file": "onik_tips_09.txt",
+    "total": 8,
+    "text": 8,
+    "speakers": 0
+  },
+  {
+    "file": "onik_tips_10.txt",
+    "total": 6,
+    "text": 6,
+    "speakers": 0
+  },
+  {
+    "file": "onik_tips_11.txt",
+    "total": 1,
+    "text": 1,
+    "speakers": 0
+  },
+  {
+    "file": "onik_tips_12.txt",
+    "total": 28,
+    "text": 20,
+    "speakers": 8
+  },
+  {
+    "file": "onik_tips_13.txt",
+    "total": 93,
+    "text": 70,
+    "speakers": 23
+  },
+  {
+    "file": "onik_tips_14.txt",
+    "total": 41,
+    "text": 41,
+    "speakers": 0
+  },
+  {
+    "file": "onik_tips_15.txt",
+    "total": 26,
+    "text": 26,
+    "speakers": 0
+  },
+  {
+    "file": "onik_tips_16.txt",
+    "total": 46,
+    "text": 30,
+    "speakers": 16
+  },
+  {
+    "file": "onik_tips_17.txt",
+    "total": 133,
+    "text": 97,
+    "speakers": 36
+  },
+  {
+    "file": "onik_tips_18.txt",
+    "total": 57,
+    "text": 36,
+    "speakers": 21
+  },
+  {
+    "file": "onik_tips_19.txt",
+    "total": 40,
+    "text": 25,
+    "speakers": 15
+  },
+  {
+    "file": "onik_tips_20.txt",
+    "total": 125,
+    "text": 121,
+    "speakers": 4
+  },
+  {
+    "file": "zomake_01_vm00_n01.txt",
+    "total": 31,
+    "text": 19,
+    "speakers": 12
+  },
+  {
+    "file": "zomake_01_vm0x_n01.txt",
+    "total": 35,
+    "text": 23,
+    "speakers": 12
+  },
+  {
+    "file": "zonik_001_vm00_n01.txt",
+    "total": 27,
+    "text": 20,
+    "speakers": 7
+  },
+  {
+    "file": "zonik_001_vm0x_n01.txt",
+    "total": 35,
+    "text": 23,
+    "speakers": 12
+  },
+  {
+    "file": "zonik_002_vm00_n01.txt",
+    "total": 21,
+    "text": 15,
+    "speakers": 6
+  },
+  {
+    "file": "zonik_002_vm0x_n01.txt",
+    "total": 21,
+    "text": 15,
+    "speakers": 6
+  },
+  {
+    "file": "zonik_003_vm00_n01.txt",
+    "total": 47,
+    "text": 36,
+    "speakers": 11
+  },
+  {
+    "file": "zonik_003_vm0x_n01.txt",
+    "total": 48,
+    "text": 37,
+    "speakers": 11
+  },
+  {
+    "file": "zonik_004_vm00_n01.txt",
+    "total": 90,
+    "text": 68,
+    "speakers": 22
+  },
+  {
+    "file": "zonik_004_vm0x_n01.txt",
+    "total": 93,
+    "text": 69,
+    "speakers": 24
+  },
+  {
+    "file": "zonik_005_vm00_n01.txt",
+    "total": 21,
+    "text": 16,
+    "speakers": 5
+  },
+  {
+    "file": "zonik_005_vm0x_n01.txt",
+    "total": 21,
+    "text": 16,
+    "speakers": 5
+  },
+  {
+    "file": "zonik_009_02_vm00_n01.txt",
+    "total": 5,
+    "text": 4,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_009_02_vm0x_n01.txt",
+    "total": 5,
+    "text": 4,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_009_vm00_n01.txt",
+    "total": 10,
+    "text": 7,
+    "speakers": 3
+  },
+  {
+    "file": "zonik_009_vm0x_n01.txt",
+    "total": 10,
+    "text": 7,
+    "speakers": 3
+  },
+  {
+    "file": "zonik_011_vm00_n01.txt",
+    "total": 10,
+    "text": 6,
+    "speakers": 4
+  },
+  {
+    "file": "zonik_011_vm0x_n01.txt",
+    "total": 10,
+    "text": 6,
+    "speakers": 4
+  },
+  {
+    "file": "zonik_012_vm00_n01.txt",
+    "total": 3,
+    "text": 2,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_012_vm0x_n01.txt",
+    "total": 3,
+    "text": 2,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_014_vm00_n01.txt",
+    "total": 4,
+    "text": 3,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_014_vm0x_n01.txt",
+    "total": 4,
+    "text": 3,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_015_vm00_n01.txt",
+    "total": 10,
+    "text": 9,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_015_vm0x_n01.txt",
+    "total": 10,
+    "text": 9,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_tips_01_vm00_n01.txt",
+    "total": 7,
+    "text": 6,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_tips_01_vm0x_n01.txt",
+    "total": 7,
+    "text": 6,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_tips_02_vm00_n01.txt",
+    "total": 5,
+    "text": 3,
+    "speakers": 2
+  },
+  {
+    "file": "zonik_tips_02_vm0x_n01.txt",
+    "total": 5,
+    "text": 3,
+    "speakers": 2
+  },
+  {
+    "file": "zonik_tips_07_vm00_n01.txt",
+    "total": 4,
+    "text": 3,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_tips_07_vm0x_n01.txt",
+    "total": 4,
+    "text": 3,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_tips_16_vm00_n01.txt",
+    "total": 58,
+    "text": 38,
+    "speakers": 20
+  },
+  {
+    "file": "zonik_tips_16_vm0x_n01.txt",
+    "total": 57,
+    "text": 38,
+    "speakers": 19
+  },
+  {
+    "file": "zonik_tips_17_vm00_n01.txt",
+    "total": 5,
+    "text": 4,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_tips_17_vm0x_n01.txt",
+    "total": 5,
+    "text": 4,
+    "speakers": 1
+  },
+  {
+    "file": "zonik_tips_18_vm00_n01.txt",
+    "total": 5,
+    "text": 3,
+    "speakers": 2
+  },
+  {
+    "file": "zonik_tips_18_vm0x_n01.txt",
+    "total": 5,
+    "text": 3,
+    "speakers": 2
+  },
+  {
+    "file": "zonik_tips_20_vm00_n01.txt",
+    "total": 16,
+    "text": 12,
+    "speakers": 4
+  },
+  {
+    "file": "zonik_tips_20_vm0x_n01.txt",
+    "total": 10,
+    "text": 10,
+    "speakers": 0
+  }
+]

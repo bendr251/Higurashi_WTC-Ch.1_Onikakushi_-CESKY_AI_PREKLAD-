@@ -1,0 +1,1218 @@
+{
+  "file": "zonik_004_vm0x_n01.txt",
+  "has_bom": false,
+  "total_entries": 93,
+  "text_entries": 69,
+  "speaker_entries": 24,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それは……、！！",
+      "en": " It's...!!",
+      "flag": "Line_Continue",
+      "span": [
+        156,
+        168
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "speaker",
+      "speaker": "Girl",
+      "jp": "<color=#f5e6d3>女子</color>",
+      "en": "<color=#f5e6d3>Girl</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        306,
+        335
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Girl",
+      "jp": "「趣味は抱きまくらのコレクションなんだってー。」",
+      "en": "\"They say he has a collection of dakimakura love pillows.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        488,
+        550
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "　はぁああぁッ？！",
+      "en": "HaouUuh!?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        835,
+        846
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "speaker",
+      "speaker": "Girl",
+      "jp": "<color=#f5e6d3>女子</color>",
+      "en": "<color=#f5e6d3>Girl</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1097,
+        1126
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Girl",
+      "jp": "「夜な夜な抱きながら寝てるって本当なのぅ？」",
+      "en": "\"Is it true that he sleeps with them at night?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1277,
+        1328
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　誰がぁぁああぁあッ？！",
+      "en": "Who were they talking about!?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1619,
+        1650
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "speaker",
+      "speaker": "Girl",
+      "jp": "<color=#f5e6d3>女子</color>",
+      "en": "<color=#f5e6d3>Girl</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1902,
+        1931
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Girl",
+      "jp": "「ふにふにの柔らか〜い感触がたまんないって。」",
+      "en": "\"I heard he can't get enough of the fluffy soft sensation!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2083,
+        2146
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": null,
+      "jp": "　なわきゃねえだらぁああぁあぁ！！",
+      "en": "No way I would do thaaat!!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2447,
+        2475
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "speaker",
+      "speaker": "Girl",
+      "jp": "<color=#f5e6d3>女子</color>",
+      "en": "<color=#f5e6d3>Girl</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2730,
+        2759
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Girl",
+      "jp": "「委員長の写真貼り付けたのもあるらしいよー！」",
+      "en": "\"I heard he even has one with a photo of our Class Rep stuck to it~!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2911,
+        2984
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "speaker",
+      "speaker": "Girl",
+      "jp": "<color=#f5e6d3>女子</color>",
+      "en": "<color=#f5e6d3>Girl</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3266,
+        3295
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Girl",
+      "jp": "「聞いたー？",
+      "en": "\"Did you hear?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3430,
+        3447
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": "Girl",
+      "jp": "　転校生の前原さんて2次元萌えな人なんだってー！",
+      "en": " I heard that the new transfer student Maebara-san is into anime girls!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3585,
+        3658
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": "Girl",
+      "jp": "　きゃはははは！！」",
+      "en": " Kyahahahaha!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3782,
+        3800
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4084,
+        4116
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「あぁ！　ジャンボ機なんか目じゃないぞ！",
+      "en": "\"Yeah! It's not even in the same league as jumbo jets!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        4266,
+        4323
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　レナんちに墜落したのはなんと……",
+      "en": " What fell on Rena's house...",
+      "flag": "Line_Continue",
+      "span": [
+        4455,
+        4486
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "小惑星だッ！！」",
+      "en": "was a comet!!\"",
+      "flag": "Line_Continue",
+      "span": [
+        4807,
+        4824
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5071,
+        5102
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「しょっ小惑星ですってぇえぇッ？！」",
+      "en": "\"A-An asteroid!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5248,
+        5269
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5584,
+        5616
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「あぁ、宇宙人が作った装置でロシュの限界を解除し、まず一個落としたらしい。！",
+      "en": "\"Yeah, the aliens deactivated the Roche limit with a device they created and started by hurling one asteroid.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        5784,
+        5896
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　まさか俺もそこまでやるとは思わなかった。",
+      "en": " Even I didn't think that they'd go this far.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        6032,
+        6079
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　しかも、続いて今度は百個も！！",
+      "en": " And they plan to drop 100 of them next!! ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6210,
+        6254
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6363,
+        6395
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　地球軍の完全な誤算だッ！！」",
+      "en": "The Earth Federation was totally unprepared!!\"",
+      "flag": "Line_Continue",
+      "span": [
+        6540,
+        6589
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": null,
+      "jp": "　あまりの規模の大きさに下級生たちは目を丸く見開き、唖然としている…。",
+      "en": "The lower grades were dumbfounded, their eyes like saucers at the grand turn of events...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7036,
+        7127
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "speaker",
+      "speaker": "Girl",
+      "jp": "<color=#f5e6d3>女子</color>",
+      "en": "<color=#f5e6d3>Girl</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7382,
+        7411
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": "Girl",
+      "jp": "「ち…地球軍って…？",
+      "en": "\"A... An Earth Federation...?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        7550,
+        7582
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": "Girl",
+      "jp": "　私達、宇宙人と戦争でもしてるんですか？」",
+      "en": " Are we really at war with aliens?\"",
+      "flag": "Line_Normal",
+      "span": [
+        7717,
+        7755
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7920,
+        7952
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「このままでは地球は壊滅だッ！！",
+      "en": "\"If things go on like this, Earth is finished!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        8098,
+        8148
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　しかし！レナなら、レナの放つ音速の「マッハレナパンチ」なら小惑星を全て迎撃することが出来る！！",
+      "en": " But don't despair!! If we have Rena's ultrasonic \"Mach-Rena-Punch,\" it'll be possible to intercept all of the asteroids! ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8311,
+        8437
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8546,
+        8578
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　そう、地球軍のトップエース、それが竜宮レナなのだぁッ！！」",
+      "en": "That's right, the Earth Federation's top ace... is Rena Ryuugu!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8738,
+        8806
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "speaker",
+      "speaker": "Girl",
+      "jp": "<color=#f5e6d3>女子</color>",
+      "en": "<color=#f5e6d3>Girl</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9031,
+        9060
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "speaker": "Girl",
+      "jp": "　「す、すごい……！」",
+      "en": "\"A-Amazing...!\"",
+      "flag": "Line_WaitForInput",
+      "span": [
+        9200,
+        9219
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "speaker",
+      "speaker": "Girl",
+      "jp": "<color=#f5e6d3>女子</color>",
+      "en": "<color=#f5e6d3>Girl</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9433,
+        9462
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": "Girl",
+      "jp": "　「やっぱり、上級生は私たちと違うんだ！」",
+      "en": "\"So the older kids really ARE different!\"",
+      "flag": "Line_WaitForInput",
+      "span": [
+        9612,
+        9657
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "speaker",
+      "speaker": "Girl",
+      "jp": "<color=#f5e6d3>女子</color>",
+      "en": "<color=#f5e6d3>Girl</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9929,
+        9958
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "text",
+      "speaker": "Girl",
+      "jp": "「でも…たとえレナさんでも、月を押し戻すことなんて出来るんでしょうか？」",
+      "en": "\"But... Rena-san might be strong... but, can she really push back the moon..?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10123,
+        10205
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10495,
+        10527
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「心配無用だ！",
+      "en": "\"Unnecessary concerns!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        10664,
+        10689
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "つい先日も、レナは地球に激突するはずの彗星爆弾を、一つ弾き飛ばしている。",
+      "en": " Just days ago, Rena blew away a comet bomb that was going to smash into Earth.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        10840,
+        10921
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "小惑星の百個や二百個くらい、音速を超える光速のパンチで一撃だぁぁ！！」",
+      "en": " One or two hundred asteroids are nothing before one of her light-speed punches!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11071,
+        11155
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11443,
+        11472
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「みんなが何を言ってるのかわかんないよ！",
+      "en": "\"What are you all saying!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11620,
+        11649
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　レナはパンチで小惑星なんか破壊出来ないよぅー！」",
+      "en": " I can't destroy asteroids by punching them!\"",
+      "flag": "Line_Normal",
+      "span": [
+        11787,
+        11835
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナと例の宝の山のランディーくん人形を発掘する約束だ。",
+      "en": "I had agreed to meet with Rena to dig Colonel Randy out of that mountain of treasure from before.",
+      "flag": "Line_Normal",
+      "span": [
+        12067,
+        12166
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "text",
+      "speaker": null,
+      "jp": "　不法投棄のダンプがまたゴミを捨てていって、今度こそ完全に埋って救出不能、",
+      "en": "If they come to dump again illegally, he'll be buried completely and it'll be impossible to dig him out, ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12462,
+        12569
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "text",
+      "speaker": null,
+      "jp": "なんてことになれば……間違いなくレナは町のフライドチキン屋のランディーくん人形を狙うだろう。",
+      "en": "and if that happens... Rena will undoubtedly go after the Colonel Randy in front of the fried chicken place in town.",
+      "flag": "Line_Normal",
+      "span": [
+        12764,
+        12882
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        13074,
+        13107
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「あ、あれは一体何だったんだい？！",
+      "en": "\"Wh-What was that all about!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        13252,
+        13284
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　彼女が剥き身の鉈を持って歩いてるんだよ？！",
+      "en": " She was walking around with a bared hatchet!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        13419,
+        13466
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　それもにやにやと笑いながら！！」",
+      "en": " And she was laughing with a huge smile across her face!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13596,
+        13657
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 57,
+      "type": "text",
+      "speaker": null,
+      "jp": "　確かに年頃の女の子が剥き身の鉈を持って徘徊しているのはヤバい。",
+      "en": "Well, it certainly would be quite the spectacle for a girl of her age to be roaming around with a hatchet.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14009,
+        14117
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 58,
+      "type": "text",
+      "speaker": null,
+      "jp": "　鉈をぶんぶん振りまわしながらはしゃぐのは確かにヤバい。",
+      "en": "Somebody gallivanting about while waving a hatchet around certainly would seem dangerous.",
+      "flag": "Line_Normal",
+      "span": [
+        14459,
+        14550
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 59,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        14698,
+        14730
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 60,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「鉈は鞘とかをかぶせて持って来い。",
+      "en": "\"You should put a cover on that hatchet when you have it in public.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        14877,
+        14947
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 61,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "剥き身はさすがにまずいだろ！」",
+      "en": " It's not good to carry it around out in the open like that!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15077,
+        15141
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 62,
+      "type": "text",
+      "speaker": null,
+      "jp": "　この雛見沢で鉈を持って徘徊しても不審に思われない唯一の人物だな…。",
+      "en": "She's probably the only person who could carry a hatchet around Hinamizawa and not be considered suspicious...",
+      "flag": "Line_Normal",
+      "span": [
+        15495,
+        15607
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 63,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナから鉈を受け取り、不安定な斜面を降りて行く。",
+      "en": "I took the hatchet from Rena and made my way up the unstable slope.",
+      "flag": "Line_Normal",
+      "span": [
+        15833,
+        15902
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 64,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        16291,
+        16320
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 65,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「待っててね、ランディーくん。",
+      "en": "\"Just wait, Colonel Randy.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        16463,
+        16492
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 66,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "…今、圭一くんが助け出してくれるからね…☆」",
+      "en": " Keiichi-kun will save you...☆\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16627,
+        16661
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 67,
+      "type": "text",
+      "speaker": null,
+      "jp": "　第一、俺は今まで鉈を使った事なんかない。",
+      "en": "First of all, I'd never used a hatchet before.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16985,
+        17033
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 68,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        17329,
+        17361
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 69,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「大丈夫！",
+      "en": "\"I'm fine!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        17496,
+        17509
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 70,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　もう一息。",
+      "en": " I'm almost there.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        17630,
+        17650
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 71,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "今夜レナが寝るときにはランディーくんにお休みのキスができるようになってるさ。」",
+      "en": " I'll make sure Rena can give Colonel Randy a good-night kiss tonight.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17804,
+        17878
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 72,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        18302,
+        18331
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 73,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「…うん。",
+      "en": "\"...Yeah.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        18464,
+        18476
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 74,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "……ありがとぅ。",
+      "en": " ...Thanks.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        18597,
+        18610
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 75,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "……ランディーくん……お休みのキス……はぅ……。」",
+      "en": " ...Giving Colonel Randy... a good night kiss... hau...\"",
+      "flag": "Line_Normal",
+      "span": [
+        18748,
+        18807
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 76,
+      "type": "text",
+      "speaker": null,
+      "jp": "　軽く苦笑すると俺は鉈を握り、再び現場に下りていった。",
+      "en": "With a bit of a wry smile on my face, I grabbed the handle of the hatchet and headed back to worksite.",
+      "flag": "Line_Normal",
+      "span": [
+        19037,
+        19141
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 77,
+      "type": "text",
+      "speaker": null,
+      "jp": "　今日一日、何度もそうしてきたように、鉈を振る。",
+      "en": "I had swung the hatchet countless times today, just like this.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        19376,
+        19440
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 78,
+      "type": "text",
+      "speaker": null,
+      "jp": "叩く。",
+      "en": " Contact.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        19498,
+        19509
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 79,
+      "type": "text",
+      "speaker": null,
+      "jp": "木片が砕け散る。",
+      "en": " Shards of wood splintered.",
+      "flag": "Line_Normal",
+      "span": [
+        19572,
+        19601
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 80,
+      "type": "text",
+      "speaker": null,
+      "jp": "　鉈にかけた重さが、梁を割っただけでなく、その下の人形の肩を打ち砕く。",
+      "en": "The weight I put behind the hatchet not only split through the beam, but smashed the statue's shoulder as well.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19847,
+        19960
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 81,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ツイてたなランディーくん。次のご主人様がいい人で。",
+      "en": "You're pretty lucky, Colonel Randy. Your new master is a pretty decent person.",
+      "flag": "Line_Normal",
+      "span": [
+        20298,
+        20378
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 82,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        20648,
+        20677
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 83,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「…わぁあ…ランディーくんだ…やっぱ、かぁいいよぅ！！」",
+      "en": "\"...Waa... Colonel Randy... He really is kyute!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        20833,
+        20885
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 84,
+      "type": "text",
+      "speaker": null,
+      "jp": "　薄暗くなる山道を、人間大につつんだシートを運ぶ若い男女に剥き身の鉈！",
+      "en": "And so Jack and Jill went down the hill, carrying a human-sized bag and an unsheathed hatchet!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        21241,
+        21337
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 85,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        21625,
+        21656
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 86,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「知ってるもん…！！",
+      "en": "\"I do know...!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        21794,
+        21812
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 87,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "知ってるもん！！",
+      "en": " I do know!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        21929,
+        21943
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 88,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　知ってるもん！！！…",
+      "en": " I do know!!!...",
+      "flag": "Line_Continue",
+      "span": [
+        22067,
+        22085
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 89,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "…",
+      "en": " ...",
+      "flag": "Line_Continue",
+      "span": [
+        22153,
+        22159
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 90,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "だ、だからっ、……」",
+      "en": "I- it's...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22236,
+        22250
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 91,
+      "type": "text",
+      "speaker": null,
+      "jp": "“……嫌な事件だったね。…………まだ見つかってないんだろ？”",
+      "en": "\"...It was quite a disturbing incident... They still haven't found it, have they?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22593,
+        22679
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 92,
+      "type": "text",
+      "speaker": null,
+      "jp": "　薄暗さから、目の前に横たわる人形がやけにリアルに感じて、なんとなく不吉にも思えたが……そこでふと思い返し、俺はちょっと自分の情けなさに苦笑した。",
+      "en": "In the dark, the doll just lying there felt a little too real, sort of like a bad omen... I came back to my senses and laughed dryly at how pathetic I was being.",
+      "flag": "Line_Normal",
+      "span": [
+        23074,
+        23237
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

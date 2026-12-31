@@ -1,0 +1,282 @@
+{
+  "file": "zonik_002_vm00_n01.txt",
+  "has_bom": false,
+  "total_entries": 21,
+  "text_entries": 15,
+  "speaker_entries": 6,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        114,
+        146
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「さぁねぇ。",
+      "en": "\"Dunno.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        282,
+        292
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "昔、殺して埋めたバラバラ死体でも確認してるんじゃないすか？」",
+      "en": " Maybe she's checking on that dismembered corpse that was out here long ago.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        437,
+        517
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        802,
+        831
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「うん聞いて聞いて！",
+      "en": "\"Oh, yes~ So listen!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        969,
+        992
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　あ、…あのね！",
+      "en": " Ah ...um, you see!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1113,
+        1134
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　あったの！",
+      "en": " There was...!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1253,
+        1269
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　ケンタくん人形ッ♪！！」",
+      "en": " A Colonel Sanders doll!♪\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1395,
+        1424
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1712,
+        1744
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「ケンタくん人形？！",
+      "en": "\"A Colonel Sanders doll!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1884,
+        1912
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　…ってあれか、ケンタくんフライドチキンの店の前に必ず置いてある…",
+      "en": " ...Oh, that thing. Those statues they always have out in front of that fried chicken place...",
+      "flag": "Line_Continue",
+      "span": [
+        2060,
+        2156
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "あの等身大人形の？」",
+      "en": " That life-sized dummy?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2232,
+        2259
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2524,
+        2553
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「…そう！　ケンタくん☆",
+      "en": "\"...Yes! Colonel Sanders.☆",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2694,
+        2723
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　……はぅ……かぁいい……お持ち帰りしたいぃ…☆」",
+      "en": " ...Hau... kyute... I want to take it hooome...☆\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2861,
+        2913
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3202,
+        3231
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「圭一くんが手伝ってくれる☆",
+      "en": "\"Keiichi-kun is going to help.☆",
+      "flag": "Line_Continue",
+      "span": [
+        3373,
+        3407
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "…ケンタくんをお持ち帰りできる……はぅ…。」",
+      "en": " ...I can take Colonel Sanders home... hau...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3495,
+        3544
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3828,
+        3861
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「……嫌な事件だったね。…腕が一本、まだ見つかってないんだろ？」",
+      "en": "\"...It was quite a disturbing incident... They still haven't found one of the arms.\"",
+      "flag": "Line_Continue",
+      "span": [
+        4021,
+        4109
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "“……嫌な事件だったね。…腕が一本、まだ見つかってないんだろ？”",
+      "en": "\"...It was quite a disturbing incident... They still haven't found one of the arms.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4339,
+        4427
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

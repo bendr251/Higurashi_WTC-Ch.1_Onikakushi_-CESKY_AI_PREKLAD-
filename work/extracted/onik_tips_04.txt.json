@@ -1,0 +1,191 @@
+{
+  "file": "onik_tips_04.txt",
+  "has_bom": false,
+  "total_entries": 14,
+  "text_entries": 14,
+  "speaker_entries": 0,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　昭和５４年６月ＸＸ日夕刊より",
+      "en": "From the June XXth 1979 edition.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        473,
+        507
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "　鹿骨市興宮署はＸＸ日深夜、",
+      "en": "The Shishibone city Okinomiya police station, June XXth, late at night.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        803,
+        876
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "　建設作業員ＸＸＸＸ、ＸＸＸ、ＸＸＸＸ、ＸＸＸＸＸ、ＸＸＸＸを殺人、死体遺棄の容疑で逮捕し、逃走中の主犯格ＸＸＸＸを全国に指名手配した。",
+      "en": "Suspects XXXX, XXX, XXXX, XXXXX, XXXX were arrested on suspicion of murder and improper disposal of a corpse. The main offender, XXXX, has been added to wanted lists nationwide.",
+      "flag": "Line_Normal",
+      "span": [
+        1280,
+        1459
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "　調べによると、６容疑者はＸＸ日午後９時頃、雛見沢ダム建設現場内の作業事務所にて、",
+      "en": "According to our sources, the six suspects were at the Hinamizawa dam construction site work room on the XXth at 9PM, ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1773,
+        1893
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "現場監督のＸＸＸＸさんを集団で暴行して殺害し、遺体を切断して遺棄した疑い。",
+      "en": "where they are suspected to have assaulted and murdered the site overseer XXXX as a group, dismembering his body and hiding it.",
+      "flag": "Line_Normal",
+      "span": [
+        2079,
+        2208
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ＸＸ日午前８時頃、",
+      "en": "On the XXth at 8 o'clock in the morning,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2501,
+        2543
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "鹿骨市内の病院から警察へ、「ＸＸＸＸさんを殺害したことをほのめかす男性がいる」との通報があり、",
+      "en": " a report was filed by the Shishibone city hospital in which a male suspect alluded to having murdered Mr. XXXX. ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2645,
+        2760
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": null,
+      "jp": "警察官が駆けつけ事情を聞いたところ、事件を自供。",
+      "en": "When questioned at the police station, the individual confessed to the crime.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2933,
+        3012
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "　供述通りの場所から遺体の一部が発見されたため、同日午後、殺人、死体遺棄の容疑で逮捕した。",
+      "en": "Since a portion of the body was recovered at the location he gave, he was arrested that afternoon on suspicion of murder and mutilation of a corpse.",
+      "flag": "Line_Normal",
+      "span": [
+        3370,
+        3520
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": null,
+      "jp": "　他の容疑者も即日逮捕されたが、主犯格のＸＸＸＸは逃亡中。",
+      "en": "The rest of the suspects were arrested the same day, but the main culprit is still at large.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3792,
+        3886
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": null,
+      "jp": "警察は行方を追っている。",
+      "en": " Police are currently on his trail.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3953,
+        3990
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": null,
+      "jp": "　動機について",
+      "en": "The motive is purported to be",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4272,
+        4303
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": null,
+      "jp": "　「酒盛りをとがめられ口論になり、カッとなって殺した」",
+      "en": "\"a drunken verbal dispute, during which he killed the victim in a fit of anger.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4624,
+        4708
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": null,
+      "jp": "　などと供述しているが、それぞれの自供に食い違いも多く、さらに追求するという。",
+      "en": "However, as there are multiple inconsistencies with their testimonies, the investigation is ongoing.",
+      "flag": "Line_Normal",
+      "span": [
+        5053,
+        5155
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

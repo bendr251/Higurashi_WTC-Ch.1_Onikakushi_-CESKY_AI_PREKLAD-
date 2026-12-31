@@ -1,0 +1,139 @@
+{
+  "file": "zonik_009_vm0x_n01.txt",
+  "has_bom": false,
+  "total_entries": 10,
+  "text_entries": 7,
+  "speaker_entries": 3,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "ちびっ子！",
+      "en": " She's tiny!",
+      "flag": "Line_Continue",
+      "span": [
+        137,
+        151
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        310,
+        339
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「な、…なぁんだ…！",
+      "en": "\"Oh... Ohhh...!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        477,
+        495
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　てっきりおじさんは圭ちゃんの・・・　あははははっはぁ〜！！」",
+      "en": " This old man thought you meant it was Keiichi's... Ahahaha.. haaa!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        639,
+        711
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        992,
+        1024
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「身包み剥いでッ！！",
+      "en": "\"We'll leave you with nothing!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1164,
+        1197
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　地獄の底に叩き落としてやるぜぇえぇえッ！！！！」",
+      "en": " And beat you into the depths of hell!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1337,
+        1380
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1665,
+        1694
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「…カレーに…蚊取線香…昔なつかしのブリキ看板だっ！！！",
+      "en": "\"...Pleb Curry... Snake coil incense... nostalgic tin signs from the old days!!!",
+      "flag": "Line_Continue",
+      "span": [
+        1850,
+        1933
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　どうッ？！？！」",
+      "en": " How about this!?!?\"",
+      "flag": "Line_Normal",
+      "span": [
+        2092,
+        2115
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

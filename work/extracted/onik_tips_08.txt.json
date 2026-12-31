@@ -1,0 +1,269 @@
+{
+  "file": "onik_tips_08.txt",
+  "has_bom": false,
+  "total_entries": 20,
+  "text_entries": 20,
+  "speaker_entries": 0,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　例年になく早い梅雨明けを迎え、早くも夏の訪れを感じる今日この頃、皆さんにおかれましてはますますご清祥のこととお喜び申し上げます。",
+      "en": "We're greeting the end of the rainy season sooner than in prior years. On this day, when it feels like summer will soon arrive, I'm pleased that everyone is in good health.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        653,
+        827
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "　いよいよ今年も「綿流し」のシーズンがやってまいりました。",
+      "en": "The season for the Watanagashi is finally upon us.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1153,
+        1205
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "　町会の皆さんで協力して、楽しいお祭りにしていきたいと思います。",
+      "en": "I believe the assistance of the town council will make this a wonderful festival.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1536,
+        1619
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "　つきましては、皆さんのご協力をよろしくお願いいたします。",
+      "en": "I also wish to ask for the assistance of everyone in regards to a few things...",
+      "flag": "Line_Normal",
+      "span": [
+        1944,
+        2025
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "（１）バザー品募集中！",
+      "en": "1. Collecting bazaar goods!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2330,
+        2359
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "　毎年好評の雛見沢大バザーへの出品をお待ちしています。",
+      "en": "Villagers are welcome to put their wares on show at the well-received Hinamizawa grand bazaar exhibition.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2680,
+        2787
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　お中元の余り物や着れなくなってしまった古着などを大々募集中です！",
+      "en": "Anything is welcome, from unconsumed gifts to used clothing!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3118,
+        3180
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": null,
+      "jp": "　なま物はご遠慮ください。",
+      "en": "No raw goods, please.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3473,
+        3496
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "　担当：牧野　Ｔｅｌ（Ｘ）ＸＸＸＸ",
+      "en": "Management: Makino - Tel (X) XXXX",
+      "flag": "Line_Normal",
+      "span": [
+        3798,
+        3833
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": null,
+      "jp": "（２）ちびっ子祭り太鼓募集中！",
+      "en": "2. Recruiting Li'l Festival Drum Dancers!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4146,
+        4189
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": null,
+      "jp": "　丁寧な指導と実績で定評のあるちびっ子祭り太鼓サークル「蕉風会」が飛び入り参加を募集しています。",
+      "en": "The renowned \"Li'l Festival Drum Dancers\" group known for its careful choreography, The Shoufu Society, is taking last minute participants.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4553,
+        4696
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": null,
+      "jp": "　小学生から中学生の目立ちたがり屋さんを待ってます！",
+      "en": "We're looking for any showboat elementary and middle schoolers!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5016,
+        5081
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": null,
+      "jp": "　担当：公由　Ｔｅｌ（Ｘ）ＸＸＸＸ",
+      "en": "Management: Kimiyoshi - Tel (X) XXXX",
+      "flag": "Line_Normal",
+      "span": [
+        5383,
+        5421
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": null,
+      "jp": "（３）義援金募集中！！",
+      "en": "3. Taking donations!!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5725,
+        5748
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": null,
+      "jp": "　一口千円からの義援金を募集しています。",
+      "en": "We are accepting donations in multiples of 1,000 yen.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6055,
+        6110
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": null,
+      "jp": "　一口につき模擬店券シートを１枚進呈しています！",
+      "en": "For every 1,000 yen donation, you'll be awarded a refreshment stand ticket!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6425,
+        6502
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": null,
+      "jp": "　担当：園崎　Ｔｅｌ（Ｘ）ＸＸＸＸ",
+      "en": "Management: Sonozaki - Tel (X) XXXX",
+      "flag": "Line_Normal",
+      "span": [
+        6804,
+        6841
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": null,
+      "jp": "　お祭りの楽しいアイデアも随時募集しています。",
+      "en": "We are always taking suggestions for ways to improve the festival.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7169,
+        7237
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": null,
+      "jp": "　おもしろいアイデアがありましたら村長宅　公由（Ｘ）ＸＸＸＸまでどうぞ！",
+      "en": "If you have an interesting idea, call Kimiyoshi at (X) XXXX!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7576,
+        7638
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": null,
+      "jp": "（キリトリ線の下に模擬店券が２００円分付いている。）",
+      "en": "(There is a 200 yen refreshment stand ticket attached below the cut line.)",
+      "flag": "Line_Normal",
+      "span": [
+        7960,
+        8036
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

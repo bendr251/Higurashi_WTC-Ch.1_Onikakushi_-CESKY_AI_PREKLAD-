@@ -1,0 +1,529 @@
+{
+  "file": "onik_tips_19.txt",
+  "has_bom": false,
+  "total_entries": 40,
+  "text_entries": 25,
+  "speaker_entries": 15,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Reporter",
+      "jp": "<color=#f5e6d3>リポーター</color>",
+      "en": "<color=#f5e6d3>Reporter</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        405,
+        438
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Reporter",
+      "jp": "「よく映画などに登場しますが、簡単にいうとどのようなものでしょうか。」",
+      "en": "\"I see it in movies quite often, but what is it, exactly?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        602,
+        664
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "speaker",
+      "speaker": "Professor",
+      "jp": "<color=#f5e6d3>教授</color>",
+      "en": "<color=#f5e6d3>Professor</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        918,
+        952
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Professor",
+      "jp": "「複数の人格を持つことによる逃避と考えられています。」",
+      "en": "\"Multiple personalities are thought to be escapism.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1108,
+        1164
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "speaker",
+      "speaker": "Reporter",
+      "jp": "<color=#f5e6d3>リポーター</color>",
+      "en": "<color=#f5e6d3>Reporter</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1413,
+        1446
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Reporter",
+      "jp": "「多重人格は逃避のひとつなのですか？」",
+      "en": "\"Multiple personality disorder is a form of escape?\"",
+      "flag": "Line_Normal",
+      "span": [
+        1594,
+        1650
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "speaker",
+      "speaker": "Professor",
+      "jp": "<color=#f5e6d3>教授</color>",
+      "en": "<color=#f5e6d3>Professor</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1831,
+        1865
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": "Professor",
+      "jp": "「左様です。",
+      "en": "\"Correct.",
+      "flag": "Line_Continue",
+      "span": [
+        2000,
+        2012
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Professor",
+      "jp": "そのメカニズムは完全には解明されていませんが、精神を守るために脳が行なう防御行動のひとつではないかと考えられています。」",
+      "en": " The exact mechanism is not fully understood, but it's believed to be a type of defense for the brain to retain mental stability.\"",
+      "flag": "Line_Normal",
+      "span": [
+        2137,
+        2270
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "speaker",
+      "speaker": "Reporter",
+      "jp": "<color=#f5e6d3>リポーター</color>",
+      "en": "<color=#f5e6d3>Reporter</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2445,
+        2478
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Reporter",
+      "jp": "「例えば、貧乏な人がお金持ちになった自分を想像するという現実逃避ってありますよね？",
+      "en": "\"Hypothetically, poor people imagining themselves as wealthy is a form of escapism, is it not?",
+      "flag": "Line_Continue",
+      "span": [
+        2648,
+        2745
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Reporter",
+      "jp": "　これも多重人格なわけですか？」",
+      "en": " Is this also a form of multiple personality disorder?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2826,
+        2884
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "speaker",
+      "speaker": "Professor",
+      "jp": "<color=#f5e6d3>教授</color>",
+      "en": "<color=#f5e6d3>Professor</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3155,
+        3189
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Professor",
+      "jp": "「極論はできませんが、広義的にはそう解釈できます。",
+      "en": "\"I wouldn't go that far, but broadly speaking, one could infer that.",
+      "flag": "Line_Continue",
+      "span": [
+        3343,
+        3414
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": "Professor",
+      "jp": "つまり誰にでもありえる現象なのです。」",
+      "en": " It's something that occurs in us all.\"",
+      "flag": "Line_Normal",
+      "span": [
+        3498,
+        3540
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "speaker",
+      "speaker": "Reporter",
+      "jp": "<color=#f5e6d3>リポーター</color>",
+      "en": "<color=#f5e6d3>Reporter</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3687,
+        3720
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": "Reporter",
+      "jp": "「その現実逃避の見境がなくなると二重人格になるのですか？」",
+      "en": "\"Does a split personality occur when one cannot tell which is reality and which is the escape?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3878,
+        3977
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "speaker",
+      "speaker": "Professor",
+      "jp": "<color=#f5e6d3>教授</color>",
+      "en": "<color=#f5e6d3>Professor</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4255,
+        4289
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": "Professor",
+      "jp": "「…ちょっと難しいですね。",
+      "en": "\"...That's difficult to say.",
+      "flag": "Line_Continue",
+      "span": [
+        4431,
+        4462
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Professor",
+      "jp": "…そう提唱する説もありますし、否定する説もあります。",
+      "en": " There are some who agree with that, and some who disagree.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        4553,
+        4614
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": "Professor",
+      "jp": "諸説紛々です。」",
+      "en": " There is no consensus.\"",
+      "flag": "Line_Normal",
+      "span": [
+        4736,
+        4763
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "speaker",
+      "speaker": "Reporter",
+      "jp": "<color=#f5e6d3>リポーター</color>",
+      "en": "<color=#f5e6d3>Reporter</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4925,
+        4958
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": "Reporter",
+      "jp": "「では精神医学の世界ではまだ、多重人格というのは未知の解明されていない現象なんですか？」",
+      "en": "\"Then is the occurrence of multiple personalities still an unknown phenomenon... something not fully comprehended in the psychiatric field?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5131,
+        5275
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "speaker",
+      "speaker": "Professor",
+      "jp": "<color=#f5e6d3>教授</color>",
+      "en": "<color=#f5e6d3>Professor</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5529,
+        5563
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": "Professor",
+      "jp": "「残念ながらそうなります。",
+      "en": "\"Unfortunately, that is the current state of things.",
+      "flag": "Line_Continue",
+      "span": [
+        5705,
+        5760
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": "Professor",
+      "jp": "今後の研究が期待されます。」",
+      "en": " We can only put our hope in future research.\"",
+      "flag": "Line_Normal",
+      "span": [
+        5839,
+        5888
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "speaker",
+      "speaker": "Reporter",
+      "jp": "<color=#f5e6d3>リポーター</color>",
+      "en": "<color=#f5e6d3>Reporter</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6056,
+        6089
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": "Reporter",
+      "jp": "「でもでも〜、二重人格なんて何だかカッコイイですよね〜！",
+      "en": "\"But, but~ It's sorta cool having a split personality~!",
+      "flag": "Line_Continue",
+      "span": [
+        6246,
+        6304
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": "Reporter",
+      "jp": "　どういう人が二重人格になれるんですかぁ？」",
+      "en": " What kind of people get split personalities?\"",
+      "flag": "Line_Normal",
+      "span": [
+        6391,
+        6440
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "speaker",
+      "speaker": "Professor",
+      "jp": "<color=#f5e6d3>教授</color>",
+      "en": "<color=#f5e6d3>Professor</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6642,
+        6676
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": "Professor",
+      "jp": "「なれるといいますか…、なりやすいといいますか…。",
+      "en": "\"Recent studies find that those who develop it... or rather, those who are more susceptible to developing it,",
+      "flag": "Line_Continue",
+      "span": [
+        6830,
+        6942
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": "Professor",
+      "jp": "最近の研究では、遺伝と心因が複雑に絡み合い…。",
+      "en": " may be genetically predisposed or may have had abnormal mental development... ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7030,
+        7111
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "speaker",
+      "speaker": "Professor",
+      "jp": "<color=#f5e6d3>教授</color>",
+      "en": "<color=#f5e6d3>Professor</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7220,
+        7254
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": "Professor",
+      "jp": "中でも幼少期の虐待が大きく作用するのではないかと言われています。」",
+      "en": "Some say that childhood abuse increases the chances.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7416,
+        7472
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "speaker",
+      "speaker": "Reporter",
+      "jp": "<color=#f5e6d3>リポーター</color>",
+      "en": "<color=#f5e6d3>Reporter</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7740,
+        7773
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": "Reporter",
+      "jp": "「そう言えば、このＡ君も幼児虐待を受けてるんですよね〜。カワイソ〜…。」",
+      "en": "\"Speaking of which, Person A here experienced abuse as a child, didn't he~ How sad~...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7938,
+        8029
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "speaker",
+      "speaker": "Reporter",
+      "jp": "<color=#f5e6d3>リポーター</color>",
+      "en": "<color=#f5e6d3>Reporter</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8287,
+        8320
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": "Reporter",
+      "jp": "「７つの人格を持つ青年Ａ。",
+      "en": "\"Person A has seven different personalities.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        8462,
+        8509
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "speaker": "Reporter",
+      "jp": "ではＶＴＲの続きをどうぞ。",
+      "en": " Let's watch a video of him...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        8636,
+        8668
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "speaker": "Reporter",
+      "jp": "…ですがその前にコマーシャル！！」",
+      "en": " Right after these commercials!!\"",
+      "flag": "Line_Normal",
+      "span": [
+        9125,
+        9161
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

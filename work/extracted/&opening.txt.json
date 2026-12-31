@@ -1,0 +1,48 @@
+{
+  "file": "&opening.txt",
+  "has_bom": false,
+  "total_entries": 3,
+  "text_entries": 3,
+  "speaker_entries": 0,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "オープニング動画は多少のネタバレ要素を含んでいますが、再生を有効にしますか？",
+      "en": "Video opening might contain minor spoilers. Do you want to enable it anyway?",
+      "flag": "Line_Normal",
+      "span": [
+        157,
+        235
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "select",
+      "speaker": null,
+      "jp": "",
+      "en": "Enable opening",
+      "flag": "SelectItem",
+      "span": [
+        321,
+        337
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "select",
+      "speaker": null,
+      "jp": "",
+      "en": "Disable opening",
+      "flag": "SelectItem",
+      "span": [
+        352,
+        369
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

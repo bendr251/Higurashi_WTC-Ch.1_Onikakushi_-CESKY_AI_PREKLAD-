@@ -1,0 +1,48 @@
+{
+  "file": "zonik_012_vm0x_n01.txt",
+  "has_bom": false,
+  "total_entries": 3,
+  "text_entries": 2,
+  "speaker_entries": 1,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        198,
+        229
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「３日間の謹慎が明けた後も復学しなかったようです。",
+      "en": "\"It seems that, after her three day suspension, she didn't return to school.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        383,
+        462
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "その間に神経科に通院し、何週間かの間、投薬と医師によるカウンセリングを受けています。」",
+      "en": " She went to a neurologist and was given weeks of counseling and medication.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        619,
+        699
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

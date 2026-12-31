@@ -1,0 +1,1699 @@
+{
+  "file": "onik_tips_01.txt",
+  "has_bom": false,
+  "total_entries": 130,
+  "text_entries": 95,
+  "speaker_entries": 35,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        467,
+        499
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「……レナってさ、俺と同い年だったよな？」",
+      "en": "\"... So, Rena, we're the same age?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        648,
+        687
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1113,
+        1142
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「うん。",
+      "en": "\"Yes.",
+      "flag": "Line_Continue",
+      "span": [
+        1274,
+        1282
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "そうだよ？",
+      "en": " That's right.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1352,
+        1368
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　干支もおんなじだよね。」",
+      "en": " We're the same zodiac animal, too.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1494,
+        1533
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　おいおい、年が同じで干支が違ったらおかしいだろうが…。",
+      "en": "Hey, now, it would be weird if we were the same age but not the same zodiac animal.",
+      "flag": "Line_Normal",
+      "span": [
+        1857,
+        1942
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2279,
+        2308
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「そんなことないよ。",
+      "en": "\"That's not true.",
+      "flag": "Line_Continue",
+      "span": [
+        2446,
+        2466
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "誕生日の違いがあれば、年齢が同じでも干支が違うこともありえるって！」",
+      "en": " If your birthday isn't the same then you can have different animals even if you're the same age!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2566,
+        2667
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2918,
+        2950
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「あれ？",
+      "en": "\"Huh?",
+      "flag": "Line_Continue",
+      "span": [
+        3082,
+        3090
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　あ、そーか。",
+      "en": " Oh, I see~",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3162,
+        3175
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "魅音、頭いいじゃねぇか！」",
+      "en": " Mion, you're pretty smart!\"",
+      "flag": "Line_Normal",
+      "span": [
+        3301,
+        3332
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3615,
+        3644
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あははははは。",
+      "en": "\"Ahahahahaha.",
+      "flag": "Line_Continue",
+      "span": [
+        3780,
+        3796
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "ところで圭一くんは何月生まれなのかな？",
+      "en": " What month were you born, by the way, Keiichi-kun?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3881,
+        3934
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　レナは７月なんだよ！」",
+      "en": " I'm July!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4059,
+        4073
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナがえっへんと胸を張る。",
+      "en": "Rena smirked and puffed up with pride.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4368,
+        4408
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…おいおい、そりゃどういう意味だよ。",
+      "en": "... Hey, now, what's the meaning of this?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4715,
+        4758
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": null,
+      "jp": "　まさか、俺よりちょっとでも誕生日が早かったら威張ろうってつもりじゃないだろうな…。",
+      "en": "She's not planning to be all high and mighty if her birthday is a wee bit sooner than mine, is she...",
+      "flag": "Line_Normal",
+      "span": [
+        5112,
+        5215
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5745,
+        5774
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「え？",
+      "en": "\"Huh?",
+      "flag": "Line_Continue",
+      "span": [
+        5905,
+        5913
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　え？！",
+      "en": " Huh!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        5982,
+        5990
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　なんでだろ？",
+      "en": " Why?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        6110,
+        6117
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　なんでだろ？！」",
+      "en": " Why!?\"",
+      "flag": "Line_Normal",
+      "span": [
+        6239,
+        6249
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": null,
+      "jp": "　しかし…、たかだか誕生日程度でこうもうろたえてくれると、楽しくて仕方がないぞ。",
+      "en": "It's just... Sending her into a panic about something as simple as a birthday is so fun, I can't help myself.",
+      "flag": "Line_Normal",
+      "span": [
+        6713,
+        6824
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7126,
+        7155
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「ってことは圭ちゃん、ひょっとして４月生まれ？」",
+      "en": "\"So that means you were born in April, Kei-chan?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7307,
+        7360
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7626,
+        7658
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「そーゆうこったな！",
+      "en": "\"Right on!",
+      "flag": "Line_Continue",
+      "span": [
+        7796,
+        7809
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　残念だなレナ！",
+      "en": " Too bad, Rena!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        7883,
+        7900
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　俺、もーとっくにレナより年上なんだよ。」",
+      "en": " I'm already far older than Rena.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8034,
+        8071
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8493,
+        8522
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「へぇー！",
+      "en": "\"Oh!",
+      "flag": "Line_Continue",
+      "span": [
+        8655,
+        8662
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　そうなんだ！",
+      "en": " I see!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        8734,
+        8743
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　じゃあ魅ぃちゃんと同い年なんだね！」",
+      "en": " Then you're the same age as Mii-chan!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8875,
+        8917
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9306,
+        9335
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「まぁ、ほんの何ヶ月かはね〜！",
+      "en": "\"Well, it's just a few months~.",
+      "flag": "Line_Continue",
+      "span": [
+        9478,
+        9512
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　すぐにまた差を開いてあげるけどさ！」",
+      "en": " That gap will open up again soon enough~!\"",
+      "flag": "Line_Normal",
+      "span": [
+        9597,
+        9643
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": null,
+      "jp": "　魅音が鼻でヘヘンと笑う。",
+      "en": "Mion snickered through her nose.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9824,
+        9858
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…おいおい、威張ることじゃねーぞ…。",
+      "en": "... Hey, now, that's not something to get all high and mighty about.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        10178,
+        10248
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "text",
+      "speaker": null,
+      "jp": "って俺のことか（苦笑）",
+      "en": " As if I'm one to talk (heh).",
+      "flag": "Line_Normal",
+      "span": [
+        10314,
+        10345
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10491,
+        10523
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「……そう言えば…、魅音って上級生なんだよなぁ。」",
+      "en": "\"... Now that you mention it... You're in a higher grade, right, Mion?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10676,
+        10751
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11141,
+        11170
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「下級生の方が萌えるってんなら、今日から下級生ってことでもいいけどー？」",
+      "en": "\"If you're into underclassmen, then I can be an underclassman from now on!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11334,
+        11413
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11794,
+        11823
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「魅ぃちゃん、よくわかんないこと言ってる……。」",
+      "en": "\"Mii-chan, you're not making any sense to me...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11975,
+        12027
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナの赤面具合を見れば、ばっちり理解できてることがわかるんだけどな…。",
+      "en": "Just by seeing Rena's blushing face, you could tell she knew exactly what she meant by it, though...",
+      "flag": "Line_Normal",
+      "span": [
+        12368,
+        12470
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        12631,
+        12663
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「んで、沙都子と梨花ちゃんが下級生と。",
+      "en": "\"Then Satoko and Rika-chan are underclassmen.",
+      "flag": "Line_Continue",
+      "span": [
+        12810,
+        12858
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "……どころか学校が違うくらいの下級生だよな？」",
+      "en": " ... Their grade is so different that they should be in a different school, shouldn't they?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12947,
+        13042
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        13316,
+        13345
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「け……圭一くんは、ちょっと好みの年齢が低すぎると思うな…。",
+      "en": "\"Ke... Keiichi-kun, your tastes are a bit too young, I think...",
+      "flag": "Line_Continue",
+      "span": [
+        13503,
+        13569
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "思うな……。」",
+      "en": " I think...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13642,
+        13657
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナこそよくわかんないこと言ってるぞ…。",
+      "en": "You're not making any sense yourself, Rena...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13968,
+        14015
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 57,
+      "type": "text",
+      "speaker": null,
+      "jp": "　とりあえず、頭部を鷲掴みにして、ぐしゃぐしゃと乱暴に撫でる。",
+      "en": "I'll just grab onto her head and scruff it up a bit.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14345,
+        14399
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 58,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        14778,
+        14807
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 59,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「はぅ〜〜〜！！　やーめーてーー……！」",
+      "en": "\"Hau~~~!! S~t~o~p~ i~t~~...!\"",
+      "flag": "Line_Normal",
+      "span": [
+        14955,
+        14988
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 60,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        15359,
+        15391
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 61,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「前から思ってたんだけどさ。",
+      "en": "\"I wondered about it before, yeah.",
+      "flag": "Line_Continue",
+      "span": [
+        15533,
+        15570
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 62,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "なんでこの学校って、クラスが学年混在なんだ？」",
+      "en": " I was wondering why this school has different school years all mixed up.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15659,
+        15736
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 63,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        16148,
+        16177
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 64,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「教室の数が足りないからだよ。",
+      "en": "\"There aren't enough classrooms.",
+      "flag": "Line_Continue",
+      "span": [
+        16320,
+        16355
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 65,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "仕方ないじゃん？",
+      "en": " Can't help it.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        16429,
+        16446
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 66,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　営林署の建物を間借りしてんだからさー。」",
+      "en": " This building is being rented from the forestry services, after all~.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16580,
+        16654
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 67,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…そう言えばそうだよな。",
+      "en": "... When she says it like that, it makes sense.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        16968,
+        17017
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 68,
+      "type": "text",
+      "speaker": null,
+      "jp": "うちの学校って前々から変だと思ってた。",
+      "en": " I've thought our school was strange for a while now.",
+      "flag": "Line_Normal",
+      "span": [
+        17091,
+        17146
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 69,
+      "type": "text",
+      "speaker": null,
+      "jp": "　校庭は砂利だし、学校とは無関係な部屋はあるし、変な建設重機みたいのは止まってるし。",
+      "en": "The school yard is gravel, there are rooms that aren't for classes, and there's some strange sort of construction machinery parked here.",
+      "flag": "Line_Normal",
+      "span": [
+        17460,
+        17598
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 70,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        17796,
+        17828
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 71,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「何で借りてるんだよ。",
+      "en": "\"Why is it being borrowed?",
+      "flag": "Line_Continue",
+      "span": [
+        17967,
+        17996
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 72,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "本当の学校はどうしちゃったんだよ？」",
+      "en": " What happened to the real school?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18079,
+        18117
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 73,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        18492,
+        18521
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 74,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「戦前からずーっと立ってたらしいからねぇ…。",
+      "en": "\"There was one here forever from before the war...",
+      "flag": "Line_Continue",
+      "span": [
+        18671,
+        18724
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 75,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "老朽化でね。",
+      "en": " It got dilapidated.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        18796,
+        18818
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 76,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "廃校ってわけよ。」",
+      "en": " They closed it down.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18940,
+        18965
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 77,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それは…さぞや趣のある渋い校舎だったんだろうな。",
+      "en": "It probably was a grand old school house.",
+      "flag": "Line_Normal",
+      "span": [
+        19284,
+        19327
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 78,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        19478,
+        19507
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 79,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「まーそれで、生徒は町の学校に通うことになったんだけどさ、遠いでしょ？」",
+      "en": "\"Well, because of that, the students would have to attend the school in the city.  That's pretty far, though, you know?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19671,
+        19795
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 80,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        20176,
+        20205
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 81,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「どこの学校だったの？」",
+      "en": "\"Which school would that be?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        20345,
+        20378
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 82,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        20771,
+        20800
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 83,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「興宮の駅前通りを抜けて病院に曲がって、小児科の向かいに学校あるのわかる？」",
+      "en": "\"Did you know there's a school if you pass by the Okinomiya train station, turn at the hospital, and head towards the pediatrics department?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        20966,
+        21111
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 84,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        21494,
+        21523
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 85,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「え、えーーーーーッ？！？！",
+      "en": "\"W-Whaaaa!?!?",
+      "flag": "Line_Continue",
+      "span": [
+        21665,
+        21681
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 86,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　と、遠いよぅ…！」",
+      "en": " S-So far...!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        21757,
+        21774
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 87,
+      "type": "text",
+      "speaker": null,
+      "jp": "　地理的なものはさっぱりだが、レナの驚きようからかなり遠いことがわかる。",
+      "en": "I couldn't tell where that was by the location, but I understood it was pretty far from Rena's reaction.",
+      "flag": "Line_Normal",
+      "span": [
+        22113,
+        22219
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 88,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        22524,
+        22553
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 89,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「まぁ、そんなわけでさ。",
+      "en": "\"Well, that's why.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        22693,
+        22714
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 90,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　興宮の学校に通いたくない連中は、こうして営林署の建物を間借りした仮校舎に通ってるってわけさ。」",
+      "en": " The guys that didn't want to commute to Okinomiya rented out the building from the forestry services, and are attending this pseudo school house here.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22875,
+        23030
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 91,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        23423,
+        23452
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 92,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「雛見沢の子供の半分くらいかな？",
+      "en": "\"About half the children in Hinamizawa go here.",
+      "flag": "Line_Continue",
+      "span": [
+        23596,
+        23646
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 93,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　朝早くに自転車で通ってる子たちも結構いるよ。」",
+      "en": " There are quite a lot of kids that come here on bike.\"",
+      "flag": "Line_Normal",
+      "span": [
+        23736,
+        23794
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 94,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        24079,
+        24108
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 95,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「まぁ、こんなハチャメチャな学校に通ってたら、進学校とかはちょっと無理だろうからねぇ。」",
+      "en": "\"Well, since they're attending this really messed-up school, it might be pretty hard for them to get into higher education.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        24280,
+        24408
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 96,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        24802,
+        24831
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 97,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「そんなことないよ魅ぃちゃん。",
+      "en": "\"That's not true, Mii-chan.",
+      "flag": "Line_Continue",
+      "span": [
+        24974,
+        25004
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 98,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "ちゃんと頑張ればどこでだってお勉強はできるよ。」",
+      "en": " If you study properly, you can go anywhere you want.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        25094,
+        25151
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 99,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        25405,
+        25437
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 100,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「お、そうだぞそうだぞ！",
+      "en": "\"Yeah, that's right, that's right!",
+      "flag": "Line_Continue",
+      "span": [
+        25577,
+        25614
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 101,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　レナとは意見が一致したな！」",
+      "en": " I totally agree with Rena on this one!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        25695,
+        25738
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 102,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        26114,
+        26143
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 103,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「うん、そうだね。",
+      "en": "\"Yes, that's right.",
+      "flag": "Line_Continue",
+      "span": [
+        26280,
+        26302
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 104,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "そうだね！",
+      "en": " That's right!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        26372,
+        26388
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 105,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　がんばろ！」",
+      "en": " Let's try our best!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        26508,
+        26532
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 106,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        26921,
+        26950
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 107,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「せーぜー頑張って下さいな。",
+      "en": "\"All of you, try your best.",
+      "flag": "Line_Continue",
+      "span": [
+        27092,
+        27122
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 108,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "おじさんはささやかに応援しとりますわ。」",
+      "en": " This old man will be rooting for you.\"",
+      "flag": "Line_Normal",
+      "span": [
+        27208,
+        27250
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 109,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        27411,
+        27443
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 110,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「俺たちがじゃないぞ、魅音がだぞ！",
+      "en": "\"Not just us! You, too!",
+      "flag": "Line_Continue",
+      "span": [
+        27588,
+        27614
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 111,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　お前、受験生だろ？！",
+      "en": " You should be preparing for exams, shouldn't you!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        27691,
+        27744
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 112,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　こんな成績じゃお先真っ暗だぞ？！」",
+      "en": " Your future is bleak with grades like this!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        27875,
+        27923
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 113,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        28316,
+        28345
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 114,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「いーもんいーもん。",
+      "en": "\"Fine, just fine.",
+      "flag": "Line_Continue",
+      "span": [
+        28483,
+        28503
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 115,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "路頭に迷ったら永久就職して圭ちゃんに食わせてもらうから☆」",
+      "en": " If I get stuck, then I'll just mooch off Kei-chan as he works forever.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        28598,
+        28673
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 116,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        29049,
+        29078
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 117,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「え、え、永久就職って何だろ？！",
+      "en": "\"Wh-wh-what do you mean by mooch off Kei-chan!?",
+      "flag": "Line_Continue",
+      "span": [
+        29222,
+        29272
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 118,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　何だろ？！」",
+      "en": " What do you mean!?\"",
+      "flag": "Line_Normal",
+      "span": [
+        29345,
+        29368
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 119,
+      "type": "speaker",
+      "speaker": "Chie",
+      "jp": "<color=#68aee5>知恵</color>",
+      "en": "<color=#68aee5>Chie</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        29585,
+        29614
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 120,
+      "type": "text",
+      "speaker": "Chie",
+      "jp": "「こら！",
+      "en": "\"Hey!",
+      "flag": "Line_Continue",
+      "span": [
+        29747,
+        29755
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 121,
+      "type": "text",
+      "speaker": "Chie",
+      "jp": "　そこ、うるさいですよ！",
+      "en": " You're too loud!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        29833,
+        29852
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 122,
+      "type": "text",
+      "speaker": "Chie",
+      "jp": "　自習は静かに！」",
+      "en": " Be quiet during self study!\"",
+      "flag": "Line_Normal",
+      "span": [
+        29975,
+        30007
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 123,
+      "type": "text",
+      "speaker": null,
+      "jp": "　３人そろってばっさりと先生に怒られる。",
+      "en": "The teacher yelled at all three of us.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        30202,
+        30242
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 124,
+      "type": "text",
+      "speaker": null,
+      "jp": "　いやまったく申し訳ない…。",
+      "en": "It was completely our fault...",
+      "flag": "Line_Normal",
+      "span": [
+        30539,
+        30571
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 125,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それを見て沙都子がケタケタと笑う。",
+      "en": "Satoko saw it and chortled haughtily.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        30893,
+        30932
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 126,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それに俺はあかんべー、と舌を出して応えてやる。",
+      "en": "I stuck out my tongue at her in response.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        31247,
+        31290
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 127,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……確かに魅音の言うとおりだな。",
+      "en": "... It is just as Mion says.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        31609,
+        31639
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 128,
+      "type": "text",
+      "speaker": null,
+      "jp": "この学校は進学とは無縁だ。",
+      "en": " This school has nothing to do with higher education.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        31707,
+        31762
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 129,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その代り、どこの学校にもない貴重なものがたくさんあるのだろうけど。",
+      "en": "But it makes up for that by having lots of valuable things other schools don't.",
+      "flag": "Line_Normal",
+      "span": [
+        32097,
+        32178
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

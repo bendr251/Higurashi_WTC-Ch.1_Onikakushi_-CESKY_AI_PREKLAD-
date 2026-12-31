@@ -1,0 +1,1634 @@
+{
+  "file": "onik_tips_20.txt",
+  "has_bom": false,
+  "total_entries": 125,
+  "text_entries": 121,
+  "speaker_entries": 4,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　セブンスマートは市内にある、酒類食料品の安売量販店だ。",
+      "en": "The Seventh Mart was a bargain supermarket with food and alcohol.",
+      "flag": "Line_Normal",
+      "span": [
+        496,
+        563
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        943,
+        975
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「最近のカップめんは凝ってて種類も多いんだよ。",
+      "en": "\"Cup noodles have gotten so elaborate recently, and there are a bunch of different types.",
+      "flag": "Line_Continue",
+      "span": [
+        1126,
+        1218
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "どれも一通りは食ってみたいし。」",
+      "en": " I want to try each of them at least once.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1299,
+        1345
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "　半ばわがままだとはわかっていたが、一応はと思っての挑戦だった。",
+      "en": "I knew it was pretty selfish of me, but I thought I'd at least give it a try.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1676,
+        1755
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "　まぁこういう展開は読めていた。",
+      "en": "Well, I had a feeling it'd end up like this.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2280,
+        2326
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　親父が出てきたらどうしようもない。",
+      "en": "Now that Dad had thrown his hat into the ring, I'd have to compromise.",
+      "flag": "Line_Normal",
+      "span": [
+        2628,
+        2700
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2841,
+        2873
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「それじゃ１種類しか食えないよ！",
+      "en": "\"Then I'd only get to eat one kind!",
+      "flag": "Line_Continue",
+      "span": [
+        3017,
+        3055
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　飽きちゃうって！」",
+      "en": " I'd get bored with it!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3130,
+        3157
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": null,
+      "jp": "　形式だけの抵抗だ。",
+      "en": "I was resisting as a formality.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3443,
+        3476
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": null,
+      "jp": "　心の中では早々に諦め、どのラーメンの箱を買うか迷っていた。",
+      "en": "I had already given up inside and wasn't sure which case of noodles to get.",
+      "flag": "Line_Normal",
+      "span": [
+        3804,
+        3881
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": null,
+      "jp": "　お袋に選ばせると醤油味だと塩味だの、手堅いチョイスに固まる傾向がある。",
+      "en": "If I let Mom pick, she'd err on the side of safety and get soy sauce or salt flavored.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4335,
+        4423
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4911,
+        4943
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「豚骨はうまいんだよ！",
+      "en": "\"Pork-bone is good!",
+      "flag": "Line_Continue",
+      "span": [
+        5082,
+        5104
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　大盛りだけど大味ってわけじゃないし…！！」",
+      "en": " You get a large serving, but the flavor isn't too strong...!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5191,
+        5257
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": null,
+      "jp": "　回想の中の俺が、自らの選択したラーメンの正当性を主張している。",
+      "en": "I remembered insisting that the noodles I picked were the right kind.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5589,
+        5660
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": null,
+      "jp": "　この、すでにラミネートでパッキングされてしまった、終わってしまった時間の世界で振り返るなんてことができるわけがない…。",
+      "en": "In this frozen memory in time, this encapsulated world, I didn't have the power to look around my surroundings.",
+      "flag": "Line_Normal",
+      "span": [
+        6266,
+        6379
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だから…俺にできるのは、この時間の俺の視覚と聴覚、気配をさらに鋭敏にすることだけだ。",
+      "en": "So... I did what I could and reached out with my hearing and vision, sharpening my senses to find the presence I overlooked.",
+      "flag": "Line_Normal",
+      "span": [
+        6622,
+        6748
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": null,
+      "jp": "　どんなに視界内を探しても……レナは見つけられない。",
+      "en": "No matter how much I search through my field of vision... I couldn't see Rena.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6958,
+        7038
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": null,
+      "jp": "　時間を遡らせて探す。",
+      "en": "I rewound the situation, searching.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7326,
+        7363
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だがもちろん見つけられない。",
+      "en": "But of course, I couldn't find her.",
+      "flag": "Line_Normal",
+      "span": [
+        7661,
+        7698
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": null,
+      "jp": "　では…俺の視界外、死角から俺を伺っていた…？",
+      "en": "Then... was she spying at me from my blind spot...?",
+      "flag": "Line_Normal",
+      "span": [
+        8030,
+        8083
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": null,
+      "jp": "　聴覚や気配を遡り、探りなおす。",
+      "en": "I go through the sound and presences again, looking.",
+      "flag": "Line_Normal",
+      "span": [
+        8270,
+        8324
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": null,
+      "jp": "　他の買い物客の気配。",
+      "en": "I could sense the other customers.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8534,
+        8570
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": null,
+      "jp": "　どれも雑多で…好き勝手に動いている。",
+      "en": "They were all mixed about... moving as they please.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8877,
+        8930
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": null,
+      "jp": "　じっと伺うものもいなければ、俺の背後を付回す気配もない。",
+      "en": "There was nobody looking over this way and no one trying to get behind me.",
+      "flag": "Line_Normal",
+      "span": [
+        9256,
+        9332
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ない。",
+      "en": "Not here.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        9505,
+        9516
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": null,
+      "jp": "ないはず。",
+      "en": " Couldn't be here.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        9576,
+        9596
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "text",
+      "speaker": null,
+      "jp": "多分ない。",
+      "en": " Probably wasn't here.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9656,
+        9680
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": null,
+      "jp": "　いくら無警戒な当時の俺でも…ぴったり後ろを付けられれば絶対に気付くはず。",
+      "en": "I would definitely notice if someone was right behind me... even when I wasn't on my guard.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10024,
+        10117
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": null,
+      "jp": "　多分という曖昧な表現を使いながら、絶対という矛盾した形容詞を使ってしまうことに苦笑する…。",
+      "en": "I smiled wryly at the thought of using a vague word like \"probably\" right before contradicting it with \"definitely.\"",
+      "flag": "Line_Normal",
+      "span": [
+        10478,
+        10600
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その時、ぞくりとして時間の再生を止めた。",
+      "en": "Then, I paused my mental replay as a chill ran down my spine.",
+      "flag": "Line_Normal",
+      "span": [
+        10890,
+        10953
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": null,
+      "jp": "　………確かに後ろに影の気配があった。",
+      "en": "...There was definitely a presence like a shadow behind me.",
+      "flag": "Line_Normal",
+      "span": [
+        11152,
+        11213
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それは…例えようもない恐怖だった。",
+      "en": "That was... a terror unlike any other.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11406,
+        11446
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": null,
+      "jp": "　本当の俺の後ろに現れた気配なら、振り返って確かめることもできる。",
+      "en": "If a presence really had manifested behind me, I would definitely have turned around to check for it.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11779,
+        11882
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが、すでに終わってしまった時間の世界にいる俺には振り向くことはできない…。",
+      "en": "But the world had moved on, and there was no way for me to turn around...",
+      "flag": "Line_Normal",
+      "span": [
+        12230,
+        12305
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そんな恐ろしい影を背負いながら…俺は嬉々として店内を走り回り、カップめんの箱探しをしていた…？",
+      "en": "While carrying that frightening shadow on my back, I was gleefully running around the store searching for a case of noodles...?",
+      "flag": "Line_Normal",
+      "span": [
+        12560,
+        12689
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "speaker": null,
+      "jp": "　お袋への悪態をつきながら、インスタントのコーナーを駆け回る俺…。",
+      "en": "Running through the instant noodle section, bad-mouthing my mom...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12945,
+        13013
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが…その背後には常に気配がぴったりと。影のように付きまとっていたのだ。",
+      "en": "But... There was that presence constantly at my back. Sticking to me like a shadow.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13356,
+        13441
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それを……確かめようもない、今になって自覚することが……これほど恐ろしく、おぞましいものなのか……。",
+      "en": "No way to see what it was. Realizing it now after the fact was horrifying and repulsive...",
+      "flag": "Line_Normal",
+      "span": [
+        13823,
+        13915
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "text",
+      "speaker": null,
+      "jp": "　終わった時間の世界を……俺が嬉々として走り抜けている。",
+      "en": "In that moment of time, I was running around gleefully...",
+      "flag": "Line_Normal",
+      "span": [
+        14130,
+        14189
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ダンボールを抱えて。",
+      "en": "Carrying that cardboard box.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14366,
+        14396
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "speaker": null,
+      "jp": "　パタパタと。",
+      "en": "Tip-tap.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14677,
+        14687
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……だが、その足音はよく聞きなおすと……ぺたぺたという、俺の足音以外の何かを確かに含んでいた。",
+      "en": "...But listening to that moment again... I could hear footsteps other than mine going pit-pat with every step.",
+      "flag": "Line_Normal",
+      "span": [
+        15059,
+        15171
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": null,
+      "jp": "　パタパタパタ。",
+      "en": "Tip-tap tip-tap tip-tap.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        15349,
+        15375
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": null,
+      "jp": "ぺたぺたぺた。",
+      "en": " Pit-pat pit-pat pit-pat.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15437,
+        15464
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "text",
+      "speaker": null,
+      "jp": "　パタパタ。",
+      "en": "Tip-tap tip-tap.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        15747,
+        15765
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": null,
+      "jp": "ぺたぺた。",
+      "en": " Pit-pat pit-pat.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15825,
+        15844
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "speaker": null,
+      "jp": "　パタパタパタ。",
+      "en": "Tip-tap tip-tap.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        16133,
+        16151
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "text",
+      "speaker": null,
+      "jp": "ぺたぺたぺた。",
+      "en": " Pit-pat pit-pat.",
+      "flag": "Line_Normal",
+      "span": [
+        16213,
+        16232
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺が走るのとまったく同じように、そのぺたぺたというまるで素足のような足音が、俺の後ろをつけていた。",
+      "en": "While I was running, the sound of those barefoot footsteps going pit-pat were right behind mine.",
+      "flag": "Line_Normal",
+      "span": [
+        16487,
+        16585
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "text",
+      "speaker": null,
+      "jp": "　終わった時間の世界を……俺が嬉々として走り抜けている。",
+      "en": "Me running around gleefully... In that closed-off moment in time.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16800,
+        16867
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だがそれは……聞こえていないから。",
+      "en": "But I... didn't hear it.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17174,
+        17200
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "text",
+      "speaker": null,
+      "jp": "　いや。聞こえていたからこうして思い出せる。",
+      "en": "No. I heard it. That's why I remembered it.",
+      "flag": "Line_Normal",
+      "span": [
+        17512,
+        17557
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…聞こえていたが気にしなかった。",
+      "en": "...I didn't think I had heard anything.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17748,
+        17789
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だから振り返らなかった。",
+      "en": "That's why I didn't turn around.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18082,
+        18116
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 57,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だから、俺は振り返られない…！！！",
+      "en": "That is why... I didn't turn around...!!!",
+      "flag": "Line_Normal",
+      "span": [
+        18421,
+        18464
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 58,
+      "type": "text",
+      "speaker": null,
+      "jp": "　終わった時間の世界を、俺はぺたぺたと付ける足音にずっと追われている。",
+      "en": "In that moment, the pit-pat of those footsteps were following me the entire time.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18690,
+        18773
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 59,
+      "type": "text",
+      "speaker": null,
+      "jp": "　もっと早く走って逃げることもできない。",
+      "en": "I couldn't run faster and escape.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19080,
+        19115
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 60,
+      "type": "text",
+      "speaker": null,
+      "jp": "　終わった時間の俺は、すでに決められた速度でしか走れない。",
+      "en": "I couldn't run any faster than I had ran at that time.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19440,
+        19496
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 61,
+      "type": "text",
+      "speaker": null,
+      "jp": "　振り返ることもできない。",
+      "en": "I couldn't turn around.",
+      "flag": "Line_Normal",
+      "span": [
+        19789,
+        19814
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 62,
+      "type": "text",
+      "speaker": null,
+      "jp": "　終わった時間の俺は、一度も後ろなんか振り返らなかったから。",
+      "en": "I hadn't turned around before. Not once.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        20029,
+        20071
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 63,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そして、両親の元にたどり着き、会話を始めるのだ。",
+      "en": "Then I returned to my parents and started talking.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        20403,
+        20455
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 64,
+      "type": "text",
+      "speaker": null,
+      "jp": "影のような気配を背負ったまま。",
+      "en": " The shadow-like presence was right at my back.",
+      "flag": "Line_Normal",
+      "span": [
+        20525,
+        20574
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 65,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺が動かないから、影も動かない。",
+      "en": "Since I didn't move, the shadow didn't move.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        20780,
+        20826
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 66,
+      "type": "text",
+      "speaker": null,
+      "jp": "だから音がしない。",
+      "en": " That is why it made no sound.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        20890,
+        20922
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 67,
+      "type": "text",
+      "speaker": null,
+      "jp": "それだけのこと。",
+      "en": " That was all.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        20985,
+        21001
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 68,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その時、俺は一歩も歩かずに両親と会話をしていたはずだった。",
+      "en": "At that time, I hadn't taken a single step while talking with my parents.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        21328,
+        21403
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 69,
+      "type": "text",
+      "speaker": null,
+      "jp": "　立ち尽くしたままだった。",
+      "en": "I was just standing there.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        21703,
+        21731
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 70,
+      "type": "text",
+      "speaker": null,
+      "jp": "間違いなく。",
+      "en": " This was undeniable.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        21792,
+        21815
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 71,
+      "type": "text",
+      "speaker": null,
+      "jp": "　なのに、",
+      "en": "And yet...",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        22093,
+        22105
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 72,
+      "type": "text",
+      "speaker": null,
+      "jp": "……ぺた。",
+      "en": " I heard it...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        22325,
+        22341
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 73,
+      "type": "text",
+      "speaker": null,
+      "jp": "…と音がした。",
+      "en": " A pit-pat...",
+      "flag": "Line_Normal",
+      "span": [
+        22403,
+        22418
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 74,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そんなはずはない。",
+      "en": "That shouldn't be.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22593,
+        22613
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 75,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺が３歩駆けたら、３歩追う。",
+      "en": "If I took three steps, it followed three steps.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        22925,
+        22974
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 76,
+      "type": "text",
+      "speaker": null,
+      "jp": "それがルールのはずだろ…？",
+      "en": " Wasn't that the rule...?",
+      "flag": "Line_Normal",
+      "span": [
+        23042,
+        23069
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 77,
+      "type": "text",
+      "speaker": null,
+      "jp": "　もうそれ以上は音はしなかった。",
+      "en": "There was no sound other than that.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        23318,
+        23355
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 78,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その時、世界中が停電になった。",
+      "en": "At that time, the entire world had gone dark...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        23667,
+        23716
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 79,
+      "type": "text",
+      "speaker": null,
+      "jp": "…突然の真っ暗だった。",
+      "en": " A sudden darkness.",
+      "flag": "Line_Normal",
+      "span": [
+        23782,
+        23803
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 80,
+      "type": "text",
+      "speaker": null,
+      "jp": "　もう回想の旅は終わりだ。",
+      "en": "It was the end of my reflective journey.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        23984,
+        24026
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 81,
+      "type": "text",
+      "speaker": null,
+      "jp": "　今日はもう眠い。",
+      "en": "I was tired.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        24311,
+        24325
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 82,
+      "type": "text",
+      "speaker": null,
+      "jp": "　やめにしたい。",
+      "en": "I wanted to end it.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        24608,
+        24629
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 83,
+      "type": "text",
+      "speaker": null,
+      "jp": "　誰か明かりを付けてくれ。",
+      "en": "Someone turn on the light.",
+      "flag": "Line_Normal",
+      "span": [
+        24922,
+        24950
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 84,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが体は動かない。",
+      "en": "Except my body couldn't move.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        25125,
+        25156
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 85,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…終わった時間の世界に…縫い止められたように。",
+      "en": "...As if I was sewn into... that moment in time.",
+      "flag": "Line_Normal",
+      "span": [
+        25475,
+        25525
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 86,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ぺた。",
+      "en": "Pit-pat",
+      "flag": "Line_Normal",
+      "span": [
+        25688,
+        25697
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 87,
+      "type": "text",
+      "speaker": null,
+      "jp": "　前身の毛が逆立つ。",
+      "en": "My past self's hair stood on end.",
+      "flag": "Line_Normal",
+      "span": [
+        25872,
+        25907
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 88,
+      "type": "text",
+      "speaker": null,
+      "jp": "　こんなバカな…？！",
+      "en": "That's impossible...!?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        26084,
+        26108
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 89,
+      "type": "text",
+      "speaker": null,
+      "jp": "　さっきからルール違反ばかりだ！！",
+      "en": "Now that's just breaking the rules!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        26409,
+        26446
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 90,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺は歩いてない！",
+      "en": "I haven't moved!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        26731,
+        26749
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 91,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だからお前も歩いちゃだめなんだ！！",
+      "en": "So you shouldn't be moving, either!!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        27052,
+        27090
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 92,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺は動けない！",
+      "en": "I couldn't move!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        27401,
+        27419
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 93,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だからお前も動けないんだぞ！！",
+      "en": " So you shouldn't be able to move either!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        27490,
+        27534
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 94,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ルールを守れッ！！！",
+      "en": " Follow the rules!!!",
+      "flag": "Line_Normal",
+      "span": [
+        27600,
+        27622
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 95,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ぺた。",
+      "en": "Pit-pat",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        27818,
+        27827
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 96,
+      "type": "text",
+      "speaker": null,
+      "jp": "　なのにもう一回、その音が暗闇に響き渡った。",
+      "en": "Yet that sound echoed in the darkness once again.",
+      "flag": "Line_Normal",
+      "span": [
+        28138,
+        28189
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 97,
+      "type": "text",
+      "speaker": null,
+      "jp": "　後頭部の髪の毛がチリチリとざわめく。",
+      "en": "The hair on the back of my neck pricked up on end.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        28382,
+        28434
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 98,
+      "type": "text",
+      "speaker": null,
+      "jp": "　髪の毛が触れるか触れないか、というくらいすぐ後ろに、……来ているのだ。",
+      "en": "It was so close... that it was hard to tell whether it was touching the hair or not.",
+      "flag": "Line_Normal",
+      "span": [
+        28777,
+        28863
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 99,
+      "type": "text",
+      "speaker": null,
+      "jp": "　後ろの気配が動けるように、どうして俺は動けないんだ？！？！",
+      "en": "Why couldn't I move... like how the presence was moving behind me!?!?",
+      "flag": "Line_Normal",
+      "span": [
+        29078,
+        29149
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 100,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…すぐに気付いた。",
+      "en": "...I quickly realized.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        29326,
+        29350
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 101,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺は動けるのだ。",
+      "en": "I could move.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        29635,
+        29650
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 102,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……怖くて振り返れないだけなのだ。",
+      "en": "...It's just that I was scared and didn't want to.",
+      "flag": "Line_Normal",
+      "span": [
+        29957,
+        30009
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 103,
+      "type": "text",
+      "speaker": null,
+      "jp": "　振り向けるのは今しかない。",
+      "en": "But now was the only time I could turn around.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        30192,
+        30240
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 104,
+      "type": "text",
+      "speaker": null,
+      "jp": "　終わった時間の世界では絶対に許されぬ行為…。",
+      "en": "It was something unforgivable in this moment in time...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        30581,
+        30638
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 105,
+      "type": "text",
+      "speaker": null,
+      "jp": "だが……今、振り返らなければ……！！",
+      "en": " But... I needed to turn around immediately...!!",
+      "flag": "Line_Normal",
+      "span": [
+        30711,
+        30761
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 106,
+      "type": "text",
+      "speaker": null,
+      "jp": "　体中の全細胞が、許されざる行為を止めようと、毛穴という毛穴に針を突き立てたような痛みを訴え始める…。",
+      "en": "As if my entire being was trying to force me to stop, it began to administer a pain like a needle being stuck into my every pore...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        31020,
+        31153
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 107,
+      "type": "text",
+      "speaker": null,
+      "jp": "　振り向いてやる！",
+      "en": "I'll turn around!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        31439,
+        31458
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 108,
+      "type": "text",
+      "speaker": null,
+      "jp": "　振り向いてやる！",
+      "en": "I'll turn around!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        31743,
+        31762
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 109,
+      "type": "text",
+      "speaker": null,
+      "jp": "　怖くなんかないぞ！！",
+      "en": "I'm not scared at all!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        32051,
+        32075
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 110,
+      "type": "text",
+      "speaker": null,
+      "jp": "　振り向いてやる！",
+      "en": "I'll turn around!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        32360,
+        32379
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 111,
+      "type": "text",
+      "speaker": null,
+      "jp": "　振り向いてやる！",
+      "en": "I'll turn around!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        32664,
+        32683
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 112,
+      "type": "text",
+      "speaker": null,
+      "jp": "　怖くなんかないぞ！！！！",
+      "en": "I'm not scared at all!!",
+      "flag": "Line_Normal",
+      "span": [
+        32976,
+        33001
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 113,
+      "type": "text",
+      "speaker": null,
+      "jp": "　声に出せぬ、胸の中での雄叫びだった。",
+      "en": "A scream I was unable to vocalize.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        33194,
+        33230
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 114,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ぉおぉおぉおおおおおぉおぉおおぉ！！！！",
+      "en": "RoOoOoOOOOOOoOoOOh!!!!!",
+      "flag": "Line_Normal",
+      "span": [
+        33539,
+        33564
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 115,
+      "type": "text",
+      "speaker": null,
+      "jp": "　後ろを振り向いた。",
+      "en": "I turned around!",
+      "flag": "Line_Normal",
+      "span": [
+        33739,
+        33757
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 116,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……そこには、………始めそれの意味はわからなかった。",
+      "en": "...At first... I couldn't understand the meaning of it.",
+      "flag": "Line_Normal",
+      "span": [
+        33976,
+        34033
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 117,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        34181,
+        34213
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 118,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「………え、………………え？」",
+      "en": "\"...Wha... what?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        34356,
+        34377
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 119,
+      "type": "text",
+      "speaker": null,
+      "jp": "　これって……………え？",
+      "en": "What... is this?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        34678,
+        34696
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 120,
+      "type": "text",
+      "speaker": null,
+      "jp": "　自分の目の前の状況を、まるで人の口がリンゴをかじって汁を啜り、リンゴであることを知るように………脳がリンゴを食べ始める。",
+      "en": "Just as a person's mouth might bite into an apple, slurp the juices, and finally discover that it was an apple... my mind began to process the scene before my eyes by 'eating the apple.'",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        35092,
+        35280
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 121,
+      "type": "text",
+      "speaker": null,
+      "jp": "　しゃりしゃりと咀嚼し始める…。",
+      "en": "Munch munch, chew chew...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        35582,
+        35609
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 122,
+      "type": "text",
+      "speaker": null,
+      "jp": "　汁を啜り………リンゴであることを知る。",
+      "en": "Slurp the juices... and discover the apple.",
+      "flag": "Line_Normal",
+      "span": [
+        35922,
+        35967
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 123,
+      "type": "text",
+      "speaker": null,
+      "jp": "　つまり……俺の目の前のそれは、",
+      "en": "Meaning... what was in front of me was...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        36158,
+        36201
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 124,
+      "type": "text",
+      "speaker": null,
+      "jp": "ぎゃああああぁあぁあぁああああぁあぁああぁああぁあああぁあぁぁぁ………",
+      "en": "GwAAAAaAaAaAAAAAaAaAAaAAaAAAAaAah...",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        36671,
+        36709
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

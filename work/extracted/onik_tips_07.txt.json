@@ -1,0 +1,1543 @@
+{
+  "file": "onik_tips_07.txt",
+  "has_bom": false,
+  "total_entries": 118,
+  "text_entries": 88,
+  "speaker_entries": 30,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        560,
+        589
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……レナがいないです。",
+      "en": "\"...Rena's not here.",
+      "flag": "Line_Continue",
+      "span": [
+        729,
+        752
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "圭一は知りませんですか？」",
+      "en": " Do you know where she is, Keiichi?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        831,
+        870
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1137,
+        1169
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「あれ？",
+      "en": "\"Huh?",
+      "flag": "Line_Continue",
+      "span": [
+        1301,
+        1309
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　たった今までそこにいたのにな。",
+      "en": " She was just there, actually...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1390,
+        1424
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "…おい魅音。",
+      "en": " Hey, Mion.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1543,
+        1556
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "レナはどこ行ったんだ？」",
+      "en": " Where did Rena go?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1681,
+        1704
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そんなことは一言も聞いてない！",
+      "en": "I hadn't heard anything about that!",
+      "flag": "Line_Normal",
+      "span": [
+        2408,
+        2445
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2584,
+        2613
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……沙都子。",
+      "en": "\"...Satoko,",
+      "flag": "Line_Continue",
+      "span": [
+        2748,
+        2762
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "レナを知りませんですか？」",
+      "en": " do you know where Rena went?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2839,
+        2872
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3331,
+        3362
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「レナさんですの？",
+      "en": "\"Rena-san, you say?",
+      "flag": "Line_Continue",
+      "span": [
+        3499,
+        3521
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　さっき廊下ですれ違いましてよ。",
+      "en": " I just passed her in the hallway.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3601,
+        3637
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "レナさんは日直だから、花壇にお水をやらないといけませんので。」",
+      "en": " Rena-san has class duties today, so she's off to water the flower bed.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3781,
+        3856
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4273,
+        4302
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「あーレナが日直かぁ。",
+      "en": "\"Ah~ It was Rena's turn for class duty.",
+      "flag": "Line_Continue",
+      "span": [
+        4441,
+        4483
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "そりゃお疲れ様なことで。」",
+      "en": " Sounds like a drag.\"",
+      "flag": "Line_Normal",
+      "span": [
+        4560,
+        4584
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…レナレナレナ。",
+      "en": "...Rena, Rena, Rena.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4836,
+        4858
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…とレナの名が乱発され、ふと疑問に思った。",
+      "en": "...Upon hearing it repeated, a thought came to mind.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5171,
+        5225
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": null,
+      "jp": "　人の名前にこんなこと言っちゃ失礼だが、……変わった名前だよな。",
+      "en": "It's rude to say this about someone's name... but it was a weird name.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        5573,
+        5645
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": null,
+      "jp": "外人さんみたいな名前だ。",
+      "en": " It was like some foreigner's name.",
+      "flag": "Line_Normal",
+      "span": [
+        5712,
+        5749
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5901,
+        5933
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「レナってどういう名前なんだろうな。",
+      "en": "\"What kind of name is Rena, I wonder...",
+      "flag": "Line_Continue",
+      "span": [
+        6079,
+        6121
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "…レナって漢字だとどうなるんだ？」",
+      "en": " What kind of kanji does her name use?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6204,
+        6246
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6650,
+        6679
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……レナはあだ名なのです。",
+      "en": "\"...Rena is her nickname.",
+      "flag": "Line_Continue",
+      "span": [
+        6821,
+        6849
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "ちゃんとした名前がありますですよ。」",
+      "en": " She has a proper name as well.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6931,
+        6966
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7227,
+        7259
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「え、そうなのか？！",
+      "en": "\"What, really!?",
+      "flag": "Line_Continue",
+      "span": [
+        7397,
+        7415
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　俺はてっきり竜宮レナってのが本名だと思ってたよ。」",
+      "en": " I was sure that Rena Ryuugu was her actual name.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7505,
+        7558
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8000,
+        8031
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「まぁ確かに。",
+      "en": "\"Well...",
+      "flag": "Line_Continue",
+      "span": [
+        8166,
+        8177
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "レナさんとしか呼んでませんから間違えるのも無理はないですわね。」",
+      "en": " I can understand you making that mistake since we only call her Rena-san.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8260,
+        8338
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": null,
+      "jp": "　しかも、習字の名前も「レナ」になってるしな。",
+      "en": "She even signs her name as \"Rena.\"",
+      "flag": "Line_WaitForInput",
+      "span": [
+        8665,
+        8703
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": null,
+      "jp": "学校では本名同然のようだ。",
+      "en": " It's like it's her real name in school.",
+      "flag": "Line_Normal",
+      "span": [
+        8771,
+        8813
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8966,
+        8998
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「本当の名前は何て言うんだろうな。",
+      "en": "\"I wonder what her real name is...",
+      "flag": "Line_Continue",
+      "span": [
+        9143,
+        9180
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "…レナが戻ってきたら聞いてみるかな！」",
+      "en": " Let's ask her when she comes back!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9263,
+        9302
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": null,
+      "jp": "　沙都子と梨花ちゃんが顔を向かい合わせる。",
+      "en": "Satoko and Rika-chan looked at each other.",
+      "flag": "Line_Normal",
+      "span": [
+        9609,
+        9653
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9930,
+        9959
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……聞かなくてもいいですよ。",
+      "en": "\"...You don't need to ask her.",
+      "flag": "Line_Continue",
+      "span": [
+        10102,
+        10135
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "ボクたちが教えてあげますです。」",
+      "en": " We'll tell you what it is.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10215,
+        10246
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10630,
+        10661
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「お礼の礼に、奈良の奈。",
+      "en": "\"It's the 'rei' from 'orei' and the 'na' from 'nara.'",
+      "flag": "Line_Continue",
+      "span": [
+        10801,
+        10857
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "…竜宮礼奈が本名ですのよ！」",
+      "en": " Her real name is Reina Ryuugu!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10935,
+        10970
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11245,
+        11277
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「礼奈か。",
+      "en": "\"Reina, is it?",
+      "flag": "Line_Continue",
+      "span": [
+        11410,
+        11427
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "………ふーん。",
+      "en": " ...Hmm.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11500,
+        11510
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "それでレイナじゃなくてレナって読むのか？",
+      "en": " So it's read out as Rena instead of Reina?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11643,
+        11688
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　面白い読み方だよな。」",
+      "en": " That's a pretty interesting reading.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11813,
+        11854
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        12111,
+        12140
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……いいえ、違いますです。レイナで正しいのです。」",
+      "en": "\"...No, that's not it. 'Reina' is the correct way.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12294,
+        12349
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        12739,
+        12770
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「レナさんが言ったのですわ。レナと呼んで欲しいって。",
+      "en": "\"Rena-san had told us that she wanted us to call her 'Rena.'",
+      "flag": "Line_WaitForInput",
+      "span": [
+        12924,
+        12987
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "だからレナさんなのですわ。」",
+      "en": " So we call her Rena-san.\"",
+      "flag": "Line_Normal",
+      "span": [
+        13114,
+        13143
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 57,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        13504,
+        13533
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 58,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「圭ちゃん。",
+      "en": "\"Kei-chan...",
+      "flag": "Line_Continue",
+      "span": [
+        13667,
+        13682
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 59,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "…レナはレナだよ？",
+      "en": " Rena is Rena, you know?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        13755,
+        13781
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 60,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　礼奈って呼ぶのは他人だけ。",
+      "en": " Only strangers call her Reina.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        13908,
+        13941
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 61,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "そこんとこ、わかってるよね？」",
+      "en": " You get where this is going?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14069,
+        14102
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 62,
+      "type": "text",
+      "speaker": null,
+      "jp": "　魅音の言いたいことはわかる。",
+      "en": "I understood what Mion was saying.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14399,
+        14435
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 63,
+      "type": "text",
+      "speaker": null,
+      "jp": "　本名が何だって、俺たちの間の通り名が全てに決まってる！",
+      "en": "It didn't matter what her real name was, only what names we used between us!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14758,
+        14836
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 64,
+      "type": "text",
+      "speaker": null,
+      "jp": "　竜宮レナはレナだ。それ以外の誰でもないさ。",
+      "en": "Rena Ryuugu is Rena.  She's nobody other than that.",
+      "flag": "Line_Normal",
+      "span": [
+        15148,
+        15201
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 65,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        15351,
+        15383
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 66,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「思ったんだけどさ、自己申請すれば俺も今日からあだ名で呼ばれるのか？」",
+      "en": "\"So I was thinking, if I had a nickname, would you call me by that?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15546,
+        15618
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 67,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        15973,
+        16002
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 68,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「面白けりゃね。",
+      "en": "\"If it's good.",
+      "flag": "Line_Continue",
+      "span": [
+        16138,
+        16155
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 69,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "何て呼ばれたいわけ？」",
+      "en": " So what do you want to be called?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16230,
+        16268
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 70,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        16547,
+        16579
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 71,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「越後屋。」",
+      "en": "\"Con man.\"",
+      "flag": "Line_Normal",
+      "span": [
+        16713,
+        16727
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 72,
+      "type": "text",
+      "speaker": null,
+      "jp": "　やがてレナが教室に戻ってきた。",
+      "en": "Rena then came back into the classroom.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17111,
+        17152
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 73,
+      "type": "text",
+      "speaker": null,
+      "jp": "　入り口で後輩が、レナを探している人がいたことを教えている。",
+      "en": "One of the juniors near the door told Rena people were looking for her.",
+      "flag": "Line_Normal",
+      "span": [
+        17479,
+        17552
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 74,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        17819,
+        17848
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 75,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あれあれ？",
+      "en": "\"What's this now?",
+      "flag": "Line_Continue",
+      "span": [
+        17982,
+        18002
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 76,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　誰かレナの事を探してたかな？",
+      "en": " Who is looking for me, I wonder?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        18081,
+        18116
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 77,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　かな？」",
+      "en": " I wonder?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18234,
+        18248
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 78,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それを見てにんまりと笑う俺と魅音。",
+      "en": "Seeing that, both Mion and I sneered.",
+      "flag": "Line_Normal",
+      "span": [
+        18549,
+        18588
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 79,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        18834,
+        18866
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 80,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「お代官様、竜宮めがまんまと現れましたぞ！！」",
+      "en": "\"Bailiff, Ryuugu doth show herself!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19017,
+        19058
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 81,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        19456,
+        19485
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 82,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「越後屋、主も悪よのぅ。",
+      "en": "\"Con man, you're quite sinister...",
+      "flag": "Line_Continue",
+      "span": [
+        19625,
+        19662
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 83,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "…ふぉっふぉっふぉ！！！」",
+      "en": " Hwah hwah hwah!!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19739,
+        19761
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 84,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        20227,
+        20256
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 85,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「なな、何かな何かな？！",
+      "en": "\"Wh-What is this, what is this!?",
+      "flag": "Line_Continue",
+      "span": [
+        20396,
+        20431
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 86,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　圭一くんと魅ぃちゃんが悪代官だよ？",
+      "en": " Keiichi-kun and Mii-chan are an evil bailiff and...?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        20513,
+        20568
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 87,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　越後屋だよ？！」",
+      "en": " a con man!?\"",
+      "flag": "Line_Normal",
+      "span": [
+        20690,
+        20706
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 88,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        20857,
+        20889
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 89,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「おのれ竜宮レナの助！",
+      "en": "\"Damn you, Renanosuke Ryuugu!",
+      "flag": "Line_Continue",
+      "span": [
+        21028,
+        21060
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 90,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　ここで会ったが百年目でおじゃる。",
+      "en": " Today doth be when thou meetest thy maker.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        21141,
+        21186
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 91,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "いざ覚悟〜！！」",
+      "en": " Have at thee~!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        21307,
+        21327
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 92,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        21707,
+        21736
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 93,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「わ！",
+      "en": "\"Wah!",
+      "flag": "Line_Continue",
+      "span": [
+        21867,
+        21875
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 94,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　わ！",
+      "en": " Wah!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        21929,
+        21936
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 95,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　助さん角さん、こらしめてやりなさーい！！」",
+      "en": " Suke-san, Kaku-san, show them what-for!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22071,
+        22115
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 96,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        22505,
+        22536
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 97,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「アイアイサーですわー！！！」",
+      "en": "\"Aye aye, sir!!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22679,
+        22700
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 98,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        23094,
+        23123
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 99,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……報酬はスイス銀行に入れて欲しいのです。」",
+      "en": "\"...I expect my fee to be paid to my Swiss bank account.\"",
+      "flag": "Line_Normal",
+      "span": [
+        23274,
+        23335
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 100,
+      "type": "text",
+      "speaker": null,
+      "jp": "　こうなっては仕方ない！　あとは５人入り乱れての大乱闘…！！！",
+      "en": "Since it's come to this, we have no choice! We'll just have a grand battle with five people...!",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        23555,
+        23652
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 101,
+      "type": "text",
+      "speaker": null,
+      "jp": "　印籠のタイミングでレナの必殺パンチが炸裂する。",
+      "en": "Rena's fierce punches exploded just as soon as she had shown her seal.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        24815,
+        24887
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 102,
+      "type": "text",
+      "speaker": null,
+      "jp": "　結局、悪は滅びる俺と魅音…。",
+      "en": "The evil that was Mion and myself was vanquished in the end...",
+      "flag": "Line_Normal",
+      "span": [
+        25187,
+        25251
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 103,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        25407,
+        25439
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 104,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「…レナにはぜひ世直しの旅に出てもらいたいもんだ。",
+      "en": "\"...I do hope that Rena does go on a journey to make the world a better place.",
+      "flag": "Line_Continue",
+      "span": [
+        25592,
+        25673
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 105,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "…永田町なんかどうだ？」",
+      "en": " How about heading to parliament first?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        25749,
+        25792
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 106,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        26050,
+        26079
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 107,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「……ダメだよ。",
+      "en": "\"...Spare me.",
+      "flag": "Line_Continue",
+      "span": [
+        26215,
+        26231
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 108,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "旅先でかぁいいものをチョロまかすから。」",
+      "en": " I'll get kyute stuff for you on my travels.\"",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        26316,
+        26364
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 109,
+      "type": "text",
+      "speaker": null,
+      "jp": "　振鈴が休み時間の終わりを告げる。",
+      "en": "The toll of the bell signaled that break time was over.",
+      "flag": "Line_Normal",
+      "span": [
+        26732,
+        26789
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 110,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        27129,
+        27158
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 111,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「ほらほら、圭一くんも魅ぃちゃんも。",
+      "en": "\"Come on, come on Keiichi-kun, Mii-chan.",
+      "flag": "Line_Continue",
+      "span": [
+        27304,
+        27347
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 112,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "先生来るよ！」",
+      "en": " The teacher's coming!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        27405,
+        27431
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 113,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナに手を借りて起き上がる。",
+      "en": "I took Rena's hand and stood up.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        27728,
+        27762
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 114,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ちょうど先生が教室に入ってきたところだった。",
+      "en": "It was just as the teacher had entered the classroom.",
+      "flag": "Line_Normal",
+      "span": [
+        28075,
+        28130
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 115,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……あと１時間か。",
+      "en": "...Just one more hour.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        28333,
+        28357
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 116,
+      "type": "text",
+      "speaker": null,
+      "jp": "やれやれ。",
+      "en": " Man, oh man.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        28417,
+        28432
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 117,
+      "type": "text",
+      "speaker": null,
+      "jp": "……もうひと踏ん張りするかな！",
+      "en": " ...Got to buckle down for one more!",
+      "flag": "Line_Normal",
+      "span": [
+        28502,
+        28540
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

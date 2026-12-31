@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "HJQQxlWZInHvnoqAYHA75nHDx9xSKcrqQL0dX1pr+Dh65+v1OEe5qykA63rWO+RKx7j3MiHWbQZYvRkx93W5ow==",
+  "success": true,
+  "projectFilePath": "E:\\Higurashi Překlad\\Překlad\\tools\\dll_patcher\\dll_patcher.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\bendr\\.nuget\\packages\\mono.cecil\\0.11.6\\mono.cecil.0.11.6.nupkg.sha512"
+  ],
+  "logs": []
+}

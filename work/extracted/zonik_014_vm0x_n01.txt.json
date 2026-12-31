@@ -1,0 +1,61 @@
+{
+  "file": "zonik_014_vm0x_n01.txt",
+  "has_bom": false,
+  "total_entries": 4,
+  "text_entries": 3,
+  "speaker_entries": 1,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        155,
+        184
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「…野球部の強い高校、教えよっか？",
+      "en": "\"...Want me to tell you the best high schools for baseball?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        329,
+        391
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "そこにいる左腕の、亀田くんがすごいピッチャーなんだけどさ。",
+      "en": " See Kameda-kun over there? He's a southpaw and an amazing pitcher.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        533,
+        602
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "…頑張ってね！」",
+      "en": " Good luck!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        723,
+        738
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

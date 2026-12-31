@@ -1,0 +1,4377 @@
+{
+  "file": "onik_015_03.txt",
+  "has_bom": false,
+  "total_entries": 336,
+  "text_entries": 285,
+  "speaker_entries": 51,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　喫煙スペースには紫煙が立ち込めていた。",
+      "en": "The smoking room was filled with a cloud of cigarette smoke.",
+      "flag": "Line_Normal",
+      "span": [
+        576,
+        638
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "　高額備品扱いの分煙機も、チリチリという何だか電気のはぜるみたいな音がうるさいだけで、ちっとも役に立っているようには見えない。",
+      "en": "The expensive smoke filter gave off some crackling electric noise, but it didn't seem like it was doing anything at all.",
+      "flag": "Line_Normal",
+      "span": [
+        918,
+        1040
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "　どうしてこんな日当たりの悪い廊下の奥に、喫煙家が押し込まれなければならないのか？",
+      "en": "Why do smokers have to be shoved so far down this corridor where the sun didn't even reach?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1276,
+        1369
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…たばこの税収ってのは確か、自治体の税収の１割くらいはあるって聞いたことがあるような…。",
+      "en": "...I recalled hearing that the tax revenue from tobacco was about a tenth of the municipality's revenue...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1726,
+        1834
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "　私たちは地方自治体を支える高額納税者なんですから、もう少しいい待遇にはならんもんですかねぇ…。",
+      "en": "We were the most heavily-taxed members of this municipality, so I really wished they'd show us a little more respect...",
+      "flag": "Line_Normal",
+      "span": [
+        2198,
+        2319
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2762,
+        2794
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「……うーん、どうしてこれが五萬切りなんすか？",
+      "en": "\"...Hrm, why would you discard the 5 manzu there?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2946,
+        2998
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "　待ちが狭くなっちゃうっすよ？」",
+      "en": " It's just decreasing your options.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3128,
+        3167
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "　後輩の青年が麻雀雑誌の「次の一手」のコーナーとにらめっこをしている。",
+      "en": "One of the younger detectives was having a staring contest with the Mahjong magazine called \"Next Turn.\"",
+      "flag": "Line_Normal",
+      "span": [
+        3505,
+        3613
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3748,
+        3780
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「五萬切ってもテンパイ崩れませんから。」",
+      "en": "\"You're still in tenpai if you cut the 5 manzu.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3999,
+        4051
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4313,
+        4345
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「ハイテーに賭けるなら、両面で受けた方がチャンスあるんじゃないすか？」",
+      "en": "\"If you're betting on a Haitei, then shouldn't you be going into it with a Mangan?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4509,
+        4596
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5292,
+        5323
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「熊ちゃん、河を見て下さい。",
+      "en": "\"Kuma-chan, look at the pond.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        5466,
+        5498
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "五萬は全員切ってますから安牌なんですよ。",
+      "en": " They all discarded a 5 manzu. It's a safe tile.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        5632,
+        5682
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "終盤で形テンに走った誰かがダマで待ってたら嫌でしょ。」",
+      "en": " You'd hate if, at end game, someone was sitting on a tenpai on the last turn, wouldn't you?\"",
+      "flag": "Line_Normal",
+      "span": [
+        5823,
+        5919
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": null,
+      "jp": "　青年はうーんと唸りながら、タバコを捻り、もう一本を取り出す。",
+      "en": "The kid let out another groan, put out his cigarette, then took out another one.",
+      "flag": "Line_Normal",
+      "span": [
+        6136,
+        6218
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6367,
+        6399
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「…納得いかないっすねぇ…。",
+      "en": "\"...I just don't agree...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        6542,
+        6570
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "わざわざ自分で当たり牌減らすなんて。」",
+      "en": " Why would you reduce your own options?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6703,
+        6746
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7126,
+        7157
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「ちなみに、ハイテーで当たり牌出してもロンしちゃダメですよ。」",
+      "en": "\"By the way, you can't call ron with your winning tile in that haitei.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7317,
+        7392
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7634,
+        7666
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「え？！　どうしてっすか？！」",
+      "en": "\"What!? Why is that!?\"",
+      "flag": "Line_Normal",
+      "span": [
+        7810,
+        7836
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その時、廊下の向こうから声が聞こえてきた。",
+      "en": "Just then, I heard a voice coming from down the hall.",
+      "flag": "Line_Normal",
+      "span": [
+        8034,
+        8089
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "speaker",
+      "speaker": "Detective",
+      "jp": "<color=#f5e6d3>刑事</color>",
+      "en": "<color=#f5e6d3>Detective</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8230,
+        8264
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": "Detective",
+      "jp": "「大石さん、いますかー？",
+      "en": "\"Are you here, Ooishi-san?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        8403,
+        8432
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": "Detective",
+      "jp": "　一般の方から外線でーす。」",
+      "en": " You have a call from a civilian.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8558,
+        8595
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8969,
+        9000
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「ありゃ、こりゃどうも。それじゃ、ちょいと失礼！」",
+      "en": "\"Whoa, ain't that something? Welp, see ya soon!\"",
+      "flag": "Line_Normal",
+      "span": [
+        9154,
+        9206
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9428,
+        9460
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「ど、どうしてロンしちゃダメなんすかぁ？！",
+      "en": "\"W-Why can't you call ron on it!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        9610,
+        9646
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "　あ、待ってくださいよ大石さぁん！」",
+      "en": " H-Hold on for a second, Ooishi-san!\"",
+      "flag": "Line_Normal",
+      "span": [
+        9778,
+        9818
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": null,
+      "jp": "　大石の向かいの席の男が受話器を振っている。",
+      "en": "The man sitting in the seat Ooishi-san was heading towards waved at the telephone receiver.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10187,
+        10280
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "speaker",
+      "speaker": "Detective",
+      "jp": "<color=#f5e6d3>刑事</color>",
+      "en": "<color=#f5e6d3>Detective</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10519,
+        10553
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": "Detective",
+      "jp": "「外線です。",
+      "en": "\"Outside line.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        10686,
+        10703
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": "Detective",
+      "jp": "公衆から。」",
+      "en": " From a payphone.\"",
+      "flag": "Line_Normal",
+      "span": [
+        10821,
+        10842
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11070,
+        11101
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「あーどうもすみません！",
+      "en": "\"Oh, why thank you!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11242,
+        11264
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　……お待たせしました、大石です。",
+      "en": " ...Sorry to keep you waiting, this is Ooishi.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11395,
+        11443
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "もしもし？」",
+      "en": " Who is it?\"",
+      "flag": "Line_Normal",
+      "span": [
+        11563,
+        11578
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11713,
+        11745
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「お、大石さんですか？！",
+      "en": "\"Ah, Ooishi-san!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11885,
+        11905
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　もしもし？！」",
+      "en": " Hello!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12026,
+        12038
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        12293,
+        12324
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「前原さんじゃありませんか。",
+      "en": "\"If it isn't Maebara-san.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        12467,
+        12495
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "どうもどうもこんにちは…！」",
+      "en": " Why, good evening...!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12623,
+        12649
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": null,
+      "jp": "　前原くんの声色から、すぐに異常事態を察する。",
+      "en": "From the tone Maebara-kun's voice, I already knew he was in a predicament.",
+      "flag": "Line_Normal",
+      "span": [
+        12962,
+        13038
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…前原くんからこちらに電話をかけてくるのは初めて。",
+      "en": "...This was the first time Maebara-kun had phoned me.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13278,
+        13333
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そしてかけてきたのは公衆電話。",
+      "en": "And he was calling from a payphone.",
+      "flag": "Line_Normal",
+      "span": [
+        13632,
+        13669
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        13803,
+        13834
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「落ち着いて下さい。",
+      "en": "\"Please calm down.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        13973,
+        13994
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "何がありました？」",
+      "en": " Did something happen?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14117,
+        14143
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        14400,
+        14432
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「えっと、",
+      "en": "\"Uh,",
+      "flag": "Line_Continue",
+      "span": [
+        14565,
+        14572
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "その、",
+      "en": " well",
+      "flag": "Line_Continue",
+      "span": [
+        14725,
+        14732
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 57,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "……あぁぁ…ッ！！！」",
+      "en": " ...Ahh...!!!\"",
+      "flag": "Line_Normal",
+      "span": [
+        14894,
+        14911
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 58,
+      "type": "text",
+      "speaker": null,
+      "jp": "　電話口の声は混乱し、完全に冷静さを失っていた。",
+      "en": "His voice was erratic over the line, he had completely lost his sense of composure.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15114,
+        15199
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 59,
+      "type": "text",
+      "speaker": null,
+      "jp": "　他の連中に聞かれないか確認してから、受話器の口元をかばい小声で先を促す。",
+      "en": "After checking that nobody else could hear, I prompted him in a hushed tone.",
+      "flag": "Line_Normal",
+      "span": [
+        15540,
+        15618
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 60,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        15745,
+        15776
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 61,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「何があったんです？！」",
+      "en": "\"What happened!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15917,
+        15938
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 62,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        16186,
+        16218
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 63,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「あぁぁあぁあの…お、…ぉぉ……俺……、」",
+      "en": "\"UhhhUhhm... I... I... I...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16367,
+        16399
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 64,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        16670,
+        16701
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 65,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「…落ち着いて前原さん！",
+      "en": "\"...Calm down, Maebara-san!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        16842,
+        16872
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 66,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　今そこに近場の警官を行かせます。",
+      "en": " I can have the local officers head to your location.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        17003,
+        17058
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 67,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "私もすぐそっちに行きますよ！」",
+      "en": " I'll be there soon, too!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17187,
+        17216
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 68,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        17477,
+        17509
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 69,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「………あ、その",
+      "en": "\"...Ah, um...",
+      "flag": "Line_Continue",
+      "span": [
+        17645,
+        17661
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 70,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "……",
+      "en": " ...",
+      "flag": "Line_Continue",
+      "span": [
+        17754,
+        17760
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 71,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "多分",
+      "en": " I think that's",
+      "flag": "Line_Continue",
+      "span": [
+        17854,
+        17871
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 72,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "……無理です。」",
+      "en": " ...impossible.\"",
+      "flag": "Line_Normal",
+      "span": [
+        18030,
+        18049
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 73,
+      "type": "text",
+      "speaker": null,
+      "jp": "　声に怯えと達観…。",
+      "en": "His voice was quivering and hoarse...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18224,
+        18263
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 74,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……まさか、電話をかけながら、すでに何者かに囲まれている？！",
+      "en": "...He wasn't surrounded by people even as he was making this call, was he!?",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        18631,
+        18708
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 75,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        19066,
+        19097
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 76,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「前原さんは今、公衆電話からかけてますよね？",
+      "en": "\"Maebara-san, you're calling from a payphone right now, right?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        19248,
+        19313
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 77,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　どこの公衆電話ですか？！」",
+      "en": " Where is that payphone!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19441,
+        19470
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 78,
+      "type": "text",
+      "speaker": null,
+      "jp": "　前原くんの声以外の環境音がまったくない。",
+      "en": "There were no other sounds besides Maebara-kun's voice.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19779,
+        19836
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 79,
+      "type": "text",
+      "speaker": null,
+      "jp": "　電話ボックスからか。",
+      "en": "It had to be a phone booth.",
+      "flag": "Line_Normal",
+      "span": [
+        20125,
+        20154
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 80,
+      "type": "text",
+      "speaker": null,
+      "jp": "　メモに殴り書きをし、対面の同僚に突きつける。",
+      "en": "I scratched out a note and thrust it at my colleague sitting across from me.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        20354,
+        20432
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 81,
+      "type": "text",
+      "speaker": null,
+      "jp": "（ヒナミザワ、デンワボックス！！）",
+      "en": "(Hinamizawa, phone booth!!)",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        20734,
+        20763
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 82,
+      "type": "text",
+      "speaker": null,
+      "jp": "　同僚がすぐに事態を呑み込み、慌しく内線を回す。",
+      "en": "He understood quickly and hastily started on the internal lines.",
+      "flag": "Line_Normal",
+      "span": [
+        21079,
+        21145
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 83,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        21382,
+        21413
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 84,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「…落ち着いて前原さん！",
+      "en": "\"...Calm down, Maebara-san!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        21554,
+        21584
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 85,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　今はどういう状況なんです…？！」",
+      "en": " What is your current situation...!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        21715,
+        21755
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 86,
+      "type": "text",
+      "speaker": null,
+      "jp": "　混乱した相手に余計あおるような言い方はよくないのだが…、今回はそういうケースじゃない。",
+      "en": "It was best practice to avoid flustering someone panicking... but this was an urgent case.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22110,
+        22202
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 87,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…前原くんは危機に襲われ、逃げて電話をかけてるんじゃない。",
+      "en": "...Maebara-kun didn't just get in trouble, get away, and then call me.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22530,
+        22602
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 88,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……今この瞬間も何らかの危機にさらされている…！",
+      "en": "...He was in the midst of something dangerous right now...!",
+      "flag": "Line_Normal",
+      "span": [
+        22918,
+        22979
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 89,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが…こっちがまくしたてたって、前原くんは余計に焦るだけなのだ。",
+      "en": "But... yelling at Maebara-kun right now would just needlessly cause him to be even more frantic.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        23199,
+        23297
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 90,
+      "type": "text",
+      "speaker": null,
+      "jp": "　前原くんは助けを求めるためだけに電話をしてきたんじゃない。",
+      "en": "Maebara-kun wasn't just calling to seek help.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        23625,
+        23672
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 91,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…それ以上の何かを伝えたくて電話をしてきてるのだ。",
+      "en": "...He was trying to tell us something more than that.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        23993,
+        24048
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 92,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そしてその何かは、",
+      "en": "And whatever that was...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        24376,
+        24402
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 93,
+      "type": "text",
+      "speaker": null,
+      "jp": "……この電話の機会を逃すと、もう二度と伝えられないという確信に基づいている…！",
+      "en": " If I didn't get it from this call, I was certain there would never be another chance...!",
+      "flag": "Line_Normal",
+      "span": [
+        24496,
+        24587
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 94,
+      "type": "text",
+      "speaker": null,
+      "jp": "　同僚がメモを回してきた。",
+      "en": "My colleague pushed a note in front of me.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        24847,
+        24891
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 95,
+      "type": "text",
+      "speaker": null,
+      "jp": "（雛見沢にボックスは１ヶ所。",
+      "en": "(There's only one booth in Hinamizawa.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        25203,
+        25243
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 96,
+      "type": "text",
+      "speaker": null,
+      "jp": "パトを向かわせました。",
+      "en": " A patrol car is on the way.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        25309,
+        25339
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 97,
+      "type": "text",
+      "speaker": null,
+      "jp": "５分です。）",
+      "en": " Five minutes.)",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        25400,
+        25417
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 98,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        25666,
+        25697
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 99,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「かかり過ぎです。",
+      "en": "\"That's too long.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        25835,
+        25855
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 100,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "警邏には何人乗ってます？」",
+      "en": " How many officers are in there?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        25982,
+        26018
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 101,
+      "type": "speaker",
+      "speaker": "Detective",
+      "jp": "<color=#f5e6d3>刑事</color>",
+      "en": "<color=#f5e6d3>Detective</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        26252,
+        26286
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 102,
+      "type": "text",
+      "speaker": "Detective",
+      "jp": "「２人です。」",
+      "en": "\"Two.\"",
+      "flag": "Line_Normal",
+      "span": [
+        26420,
+        26430
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 103,
+      "type": "text",
+      "speaker": null,
+      "jp": "　足りない。",
+      "en": "Not enough.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        26596,
+        26609
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 104,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……もしも私の想像通りなら…前原くんは多人数に囲まれている。",
+      "en": "...If it was as I imagined... there were likely quite a few people surrounding Maebara-kun.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        26939,
+        27032
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 105,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それに５分じゃ遅すぎる！",
+      "en": "Five minutes was too long!",
+      "flag": "Line_Normal",
+      "span": [
+        27325,
+        27353
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 106,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        27488,
+        27519
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 107,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「雛見沢の駐在さんには電話しました？！」",
+      "en": "\"Did you call the officer stationed in Hinamizawa!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        27668,
+        27724
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 108,
+      "type": "speaker",
+      "speaker": "Detective",
+      "jp": "<color=#f5e6d3>刑事</color>",
+      "en": "<color=#f5e6d3>Detective</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        27974,
+        28008
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 109,
+      "type": "text",
+      "speaker": "Detective",
+      "jp": "「定時巡回の時間です。",
+      "en": "\"He's scheduled to be on patrol.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        28146,
+        28181
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 110,
+      "type": "text",
+      "speaker": "Detective",
+      "jp": "家人は留守で連絡不能。」",
+      "en": " They're currently out, and it'll be impossible to contact them.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        28305,
+        28373
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 111,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        28622,
+        28653
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 112,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「くそッ！！",
+      "en": "\"God damn!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        28788,
+        28801
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 113,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　熊ちゃん、車を回して下さい。」",
+      "en": " Kuma-chan, bring the car around.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        28931,
+        28968
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 114,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        29380,
+        29412
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 115,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「了解っす！！！」",
+      "en": "\"Understood!!!\"",
+      "flag": "Line_Normal",
+      "span": [
+        29550,
+        29569
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 116,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        29789,
+        29821
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 117,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「…もしもし？",
+      "en": "\"...Hello?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        29956,
+        29969
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 118,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　大石さん…？",
+      "en": " Ooishi-san...?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        30089,
+        30106
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 119,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　ごほっごぼッ！！」",
+      "en": " *Cough cough*!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        30229,
+        30249
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 120,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        30502,
+        30533
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 121,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「もしもし！",
+      "en": "\"Hello!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        30668,
+        30678
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 122,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　大丈夫です。",
+      "en": " It's all right.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        30799,
+        30817
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 123,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "ちゃんと聞こえてますよ！」",
+      "en": " I can hear you loud and clear!\"",
+      "flag": "Line_Normal",
+      "span": [
+        30944,
+        30979
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 124,
+      "type": "text",
+      "speaker": null,
+      "jp": "　前原くんの様子がおかしい…。",
+      "en": "There was something wrong with Maebara-kun...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        31164,
+        31211
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 125,
+      "type": "text",
+      "speaker": null,
+      "jp": "　今の咳の音は普通じゃない。",
+      "en": "That wasn't a normal coughing sound.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        31506,
+        31544
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 126,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……嘔吐？",
+      "en": "...Vomiting?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        31824,
+        31838
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 127,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それともまさか…血？！",
+      "en": "Or was it... blood!?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        32129,
+        32151
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 128,
+      "type": "text",
+      "speaker": null,
+      "jp": "　すでに襲われ負傷している？！",
+      "en": "Had he already been attacked!? Was he injured!?",
+      "flag": "Line_Normal",
+      "span": [
+        32448,
+        32497
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 129,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        32760,
+        32791
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 130,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「前原さん、今そこに警官が向かってます。",
+      "en": "\"Maebara-san, the police are on their way.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        32940,
+        32985
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 131,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "２〜３分で到着しますから何とか持ちこたえて下さい！",
+      "en": " They'll be there in a couple of minutes, so hold on somehow!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        33124,
+        33187
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 132,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　もしもし？！",
+      "en": " Hello!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        33308,
+        33318
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 133,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　聞こえてますか？！",
+      "en": " Can you hear me!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        33442,
+        33462
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 134,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　前原さん？！」",
+      "en": " Maebara-san!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        33584,
+        33602
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 135,
+      "type": "text",
+      "speaker": null,
+      "jp": "　受話器の向こうで咳き込むのが聞こえた。",
+      "en": "I could hear on the other end of the line that he was having a coughing fit.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        33909,
+        33987
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 136,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……脳裏に最悪の予感が過ぎる。",
+      "en": "...The worst possible situation popped into my head.",
+      "flag": "Line_Normal",
+      "span": [
+        34380,
+        34434
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 137,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        34576,
+        34607
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 138,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「前原さん！！",
+      "en": "\"Maebara-san!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        34743,
+        34760
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 139,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　犯人は誰です？！",
+      "en": " Who is the culprit!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        34883,
+        34906
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 140,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　何人なんですッ？！」",
+      "en": " How many are there!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        35031,
+        35056
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 141,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        35337,
+        35369
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 142,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「……お、",
+      "en": "\"...I...",
+      "flag": "Line_Continue",
+      "span": [
+        35502,
+        35513
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 143,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "…俺も",
+      "en": " I thought...",
+      "flag": "Line_Continue",
+      "span": [
+        35667,
+        35682
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 144,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "……最初はニンゲンが犯人なんだと思いまし……",
+      "en": " at first the culprit was human...",
+      "flag": "Line_Continue",
+      "span": [
+        35855,
+        35891
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 145,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "げぼッ！！」",
+      "en": " *hack*!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        36048,
+        36061
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 146,
+      "type": "text",
+      "speaker": null,
+      "jp": "　咳とも嘔吐ともつかない呻き。",
+      "en": "I couldn't tell if that was a cough or vomiting.",
+      "flag": "Line_Normal",
+      "span": [
+        36358,
+        36408
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 147,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        36540,
+        36571
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 148,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「大丈夫ですか！！　前原さん！！」",
+      "en": "\"Are you all right!? Maebara-san!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        36717,
+        36756
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 149,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        37082,
+        37114
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 150,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「犯人はニンゲンなんだって、",
+      "en": "\"I thought that",
+      "flag": "Line_Continue",
+      "span": [
+        37256,
+        37274
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 151,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "オヤシロさまの祟りなんかないんだって、",
+      "en": " the culprit was a person",
+      "flag": "Line_Continue",
+      "span": [
+        37444,
+        37471
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 152,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "そう思ってました…。",
+      "en": " and not Oyashiro-sama's curse...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        37632,
+        37667
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 153,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "ついさっきまで。",
+      "en": " Up until right now.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        37788,
+        37810
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 154,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "……だけど",
+      "en": " But...",
+      "flag": "Line_Continue",
+      "span": [
+        37928,
+        37937
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 155,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "……",
+      "en": " ...",
+      "flag": "Line_Continue",
+      "span": [
+        38030,
+        38036
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 156,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "やっぱり…、",
+      "en": " I guess... in the end...",
+      "flag": "Line_Continue",
+      "span": [
+        38179,
+        38206
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 157,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "げほげほ…ッ！！」",
+      "en": " *hack hack*...!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        38366,
+        38387
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 158,
+      "type": "text",
+      "speaker": null,
+      "jp": "　激しい咳。",
+      "en": "It was an intense bout of coughing.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        38675,
+        38712
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 159,
+      "type": "text",
+      "speaker": null,
+      "jp": "それに続いて嘔吐。",
+      "en": " Then vomiting.",
+      "flag": "Line_Normal",
+      "span": [
+        38776,
+        38793
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 160,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        38968,
+        39000
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 161,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「……でも",
+      "en": "\"...But...",
+      "flag": "Line_Continue",
+      "span": [
+        39133,
+        39146
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 162,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "…やっぱり",
+      "en": " I guess...",
+      "flag": "Line_Continue",
+      "span": [
+        39301,
+        39314
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 163,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "…オヤシロさまってのは",
+      "en": " Oyashiro-sama",
+      "flag": "Line_Continue",
+      "span": [
+        39475,
+        39491
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 164,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "……いるんだと思います……。",
+      "en": " does exist...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        39656,
+        39672
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 165,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "いや、います。",
+      "en": " No, he's...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        39792,
+        39806
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 166,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "今。」",
+      "en": " here.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        39922,
+        39932
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 167,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        40180,
+        40211
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 168,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「前原さん、どうか、どうか落ち着いて…、」",
+      "en": "\"Maebara-san, please, just please calm down...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        40361,
+        40412
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 169,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        40678,
+        40710
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 170,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「なんかさっきからおかしいと思ってたんです…。",
+      "en": "\"I had been thinking it was strange for a while now...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        40861,
+        40918
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 171,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "ずーっとつけてくるんですよ…！！",
+      "en": " It's been following me this whole time...!!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        41047,
+        41093
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 172,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        41395,
+        41427
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 173,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　走っても走っても、走っても走っても…！！！",
+      "en": "I run and run and run and run...!!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        41577,
+        41614
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 174,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　影みたいにぴったりくっついて！！",
+      "en": " But it just sticks to me like my shadow!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        41744,
+        41788
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 175,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　だけども少しずつ…少しずつ…。",
+      "en": " But slowly... so slowly...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        41917,
+        41946
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 176,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "俺の背中ににじり寄ってくるんです……。」",
+      "en": " It's digging itself into my back...\"",
+      "flag": "Line_Normal",
+      "span": [
+        42079,
+        42119
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 177,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        42294,
+        42325
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 178,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「……前原さん、",
+      "en": "\"...Maebara-san...",
+      "flag": "Line_Continue",
+      "span": [
+        42462,
+        42483
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 179,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…そいつは",
+      "en": " Are they...",
+      "flag": "Line_Continue",
+      "span": [
+        42672,
+        42686
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 180,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "………今",
+      "en": " right now...",
+      "flag": "Line_Continue",
+      "span": [
+        42842,
+        42857
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 181,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "、ひょっとして…、",
+      "en": " perhaps...",
+      "flag": "Line_Continue",
+      "span": [
+        42958,
+        42971
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 182,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "………前原さんの…後ろに？」",
+      "en": " right behind you...?\"",
+      "flag": "Line_Normal",
+      "span": [
+        43136,
+        43161
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 183,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        43301,
+        43333
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 184,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「……………後ろに。",
+      "en": "\"...Behind me.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        43471,
+        43488
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 185,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "……すぐ、……後ろに………。」",
+      "en": " Right... behind me...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        43616,
+        43642
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 186,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        43925,
+        43956
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 187,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「お願いです前原さん。",
+      "en": "\"Please, Maebara-san...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        44096,
+        44122
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 188,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "……怖いのはわかります。",
+      "en": " I can tell you're scared.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        44248,
+        44276
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 189,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "ですがお願いです！！",
+      "en": " But please!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        44400,
+        44415
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 190,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　……あなたの後ろに……誰がいるんですッ？！」",
+      "en": " ...Who is it... that's right behind you!?\"",
+      "flag": "Line_Normal",
+      "span": [
+        44552,
+        44598
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 191,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        44753,
+        44785
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 192,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「振り向けるわけ…ないじゃないですか…。",
+      "en": "\"I can't just... look behind me...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        44933,
+        44970
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 193,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "振り向いたら……俺",
+      "en": " If I do... I'll...",
+      "flag": "Line_Continue",
+      "span": [
+        45092,
+        45113
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 194,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "……俺…、」",
+      "en": " I'll...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        45269,
+        45281
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 195,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        45580,
+        45611
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 196,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「怖いのはわかります！！",
+      "en": "\"I understand that you're scared!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        45752,
+        45789
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 197,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　でも教えて欲しい！！",
+      "en": " But please tell me!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        45914,
+        45937
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 198,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　ちょっと振り返るだけでいいんです！！",
+      "en": " You just need to turn around a bit!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        46070,
+        46109
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 199,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　前原さんの後ろに……",
+      "en": " Who is it...?",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        46175,
+        46191
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 200,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "誰がいるんですッ？！？！」",
+      "en": " Who is behind you, Maebara-san!?!?\"",
+      "flag": "Line_Normal",
+      "span": [
+        46401,
+        46440
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 201,
+      "type": "text",
+      "speaker": null,
+      "jp": "　直後に激しい嘔吐が聞こえる。",
+      "en": "Right after I said that, I could hear him vomiting intensely.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        46635,
+        46698
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 202,
+      "type": "text",
+      "speaker": null,
+      "jp": "それから何か嫌な音。",
+      "en": " What followed was a nightmarish sound.",
+      "flag": "Line_Normal",
+      "span": [
+        46763,
+        46804
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 203,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        46958,
+        46989
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 204,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「…前原さん、",
+      "en": "\"...Maebara-san...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        47125,
+        47146
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 205,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "……あんたまさか、",
+      "en": " It couldn't be that you're...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        47269,
+        47301
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 206,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…喉を引っ掻いてたりは…しないでしょうね…？」",
+      "en": " clawing out... your own throat...?\"",
+      "flag": "Line_Normal",
+      "span": [
+        47438,
+        47477
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 207,
+      "type": "text",
+      "speaker": null,
+      "jp": "　返事はない。",
+      "en": "There was no answer.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        47646,
+        47668
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 208,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…ばりばりと…掻きむしるような音……。",
+      "en": "But... I could hear something like scratching...",
+      "flag": "Line_Normal",
+      "span": [
+        47975,
+        48025
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 209,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ガタンガシャン！　とぶつかり合う音がした。",
+      "en": "There was a bang, as if something was being hit!",
+      "flag": "Line_Normal",
+      "span": [
+        48269,
+        48319
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 210,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…前原くんが受話器を落としたのだろう。",
+      "en": "...Maebara-kun had probably dropped the receiver.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        48514,
+        48565
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 211,
+      "type": "text",
+      "speaker": null,
+      "jp": "　電話の向こうからは唸りと嘔吐、そして繰り返される……異音。",
+      "en": "I could hear groaning and vomiting over on the other end, and a repeating... abnormal noise.",
+      "flag": "Line_Normal",
+      "span": [
+        48892,
+        48986
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 212,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        49172,
+        49203
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 213,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「もしもし！",
+      "en": "\"Hello?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        49338,
+        49348
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 214,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　もしもし？！",
+      "en": " Hello!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        49469,
+        49479
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 215,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　前原さん？！",
+      "en": " Maebara-san!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        49600,
+        49616
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 216,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　もしもーしッ？！？！」",
+      "en": " Helloooo!?!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        49742,
+        49759
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 217,
+      "type": "text",
+      "speaker": null,
+      "jp": "　離された受話器の声がどんなに遠いかよくわかってる。",
+      "en": "I knew how far away my voice would sound on the other end.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        50078,
+        50138
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 218,
+      "type": "text",
+      "speaker": null,
+      "jp": "　でも…叫ばずにはいられないのだ。",
+      "en": "But... I couldn't help but shout.",
+      "flag": "Line_Normal",
+      "span": [
+        50440,
+        50475
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 219,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その時、受話器の向こうから…つぶやきが聞こえた。",
+      "en": "At that moment, I heard whispering... coming from the other end.",
+      "flag": "Line_Normal",
+      "span": [
+        50680,
+        50746
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 220,
+      "type": "text",
+      "speaker": null,
+      "jp": "　何を言っているのかはわからない。",
+      "en": "I couldn't tell what he was saying.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        50935,
+        50972
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 221,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……口調からして…独り言？",
+      "en": "...From the way he was saying it, was he... talking to himself?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        51267,
+        51332
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 222,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それとも…そこにいる誰かに言っているのか？",
+      "en": "Or was he... talking to someone there?",
+      "flag": "Line_Normal",
+      "span": [
+        51643,
+        51683
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 223,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        51824,
+        51855
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 224,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「もしもし…？",
+      "en": "\"Hello...?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        51991,
+        52004
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 225,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　………………………前原…さん…？」",
+      "en": " ...Maebara...san...?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        52136,
+        52161
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 226,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それはつぶやきというより……お経みたいな、単調な何かの繰り返しだった。",
+      "en": "Rather than whispering... it was some kind of mantra he was chanting over and over.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        52500,
+        52585
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 227,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その何かを聞き取ろうと…神経を研ぎ澄ます…。",
+      "en": "I focused my senses... trying to pick up what he was saying...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        52898,
+        52962
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 228,
+      "type": "text",
+      "speaker": null,
+      "jp": "　何を繰り返してるんだ彼は……。",
+      "en": "What was he repeating...?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        53262,
+        53289
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 229,
+      "type": "text",
+      "speaker": null,
+      "jp": "　一体……何を………！！！",
+      "en": "What... exactly...!?",
+      "flag": "Line_Normal",
+      "span": [
+        53582,
+        53604
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 230,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ぶつん！",
+      "en": "Beep!",
+      "flag": "Line_Normal",
+      "span": [
+        53856,
+        53863
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 231,
+      "type": "text",
+      "speaker": null,
+      "jp": "　あまりに唐突に切れた。",
+      "en": "Suddenly, the line went dead.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        54055,
+        54086
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 232,
+      "type": "text",
+      "speaker": null,
+      "jp": "……１０円が切れたのか？！",
+      "en": " Did he use up his time...!?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        54154,
+        54184
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 233,
+      "type": "text",
+      "speaker": null,
+      "jp": "　公衆電話だったから…！！",
+      "en": "It was because it was a payphone...!!",
+      "flag": "Line_Normal",
+      "span": [
+        54477,
+        54516
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 234,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        54639,
+        54670
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 235,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「…………あ。」",
+      "en": "\"...Ah.\"",
+      "flag": "Line_Normal",
+      "span": [
+        54807,
+        54819
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 236,
+      "type": "text",
+      "speaker": null,
+      "jp": "　唐突に切られたから。",
+      "en": "It was because it cut out so abruptly...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        54996,
+        55038
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 237,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…むしろ最後の一言は鮮明に脳裏に戻った。",
+      "en": "The last thing he said came out so clearly in my mind.",
+      "flag": "Line_Normal",
+      "span": [
+        55347,
+        55403
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 238,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        55689,
+        55721
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 239,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「大石さん、車はＯＫっす！！！",
+      "en": "\"Ooishi-san, the car is good to go!!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        55865,
+        55905
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 240,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "　大石さん…？！」",
+      "en": " Ooishi-san...!?\"",
+      "flag": "Line_Normal",
+      "span": [
+        56028,
+        56048
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 241,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        56176,
+        56207
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 242,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「……ごめんなさい、だ。」",
+      "en": "\"...It was... I'm sorry.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        56349,
+        56378
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 243,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        56615,
+        56647
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 244,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「大石さん……？？」",
+      "en": "\"Ooishi-san...??\"",
+      "flag": "Line_Normal",
+      "span": [
+        56786,
+        56807
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 245,
+      "type": "text",
+      "speaker": null,
+      "jp": "　前原くんはずっと繰り返してたんだ。",
+      "en": "That's what he was repeating over and over.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        56998,
+        57043
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 246,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…ごめんなさい、って………。",
+      "en": "...He said, \"I'm sorry\"...",
+      "flag": "Line_Normal",
+      "span": [
+        57341,
+        57371
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 247,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その時、直感した。",
+      "en": "I had a gut feeling...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        57639,
+        57663
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 248,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…………もう、そんなに急ぐことがないことに。",
+      "en": "There was no longer a need to hurry.",
+      "flag": "Line_Normal",
+      "span": [
+        57976,
+        58014
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 249,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……その時、開け放たれた窓の向こうから…ひぐらしの声が聞こえてきた。",
+      "en": "...I could hear the chirp of the higurashi... spilling in from the open window.",
+      "flag": "Line_Normal",
+      "span": [
+        58272,
+        58353
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 250,
+      "type": "text",
+      "speaker": null,
+      "jp": "　カナカナカナカナカナ……。",
+      "en": "Kwee, kwee, kwee, kwee, kwee...",
+      "flag": "Line_Normal",
+      "span": [
+        58536,
+        58569
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 251,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ずっと聞こえていたはずだった。",
+      "en": "I should have been able to hear them this entire time...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        58766,
+        58824
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 252,
+      "type": "text",
+      "speaker": null,
+      "jp": "…特に気にも留めず。",
+      "en": " I just wasn't paying any attention.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        58889,
+        58927
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 253,
+      "type": "text",
+      "speaker": null,
+      "jp": "　どうして今になって急に気になったのか。",
+      "en": "Why did I focus on them all of a sudden?",
+      "flag": "Line_Normal",
+      "span": [
+        59234,
+        59276
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 254,
+      "type": "text",
+      "speaker": null,
+      "jp": "　カナカナカナカナカナ……。",
+      "en": "Kwee, kwee, kwee, kwee, kwee...",
+      "flag": "Line_Normal",
+      "span": [
+        59459,
+        59492
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 255,
+      "type": "text",
+      "speaker": null,
+      "jp": "　何か、伝えようとしている？",
+      "en": "Were they trying to tell me something?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        59675,
+        59715
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 256,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ひぐらしだけが知っている。",
+      "en": "Only the higurashi knew.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        60020,
+        60046
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 257,
+      "type": "text",
+      "speaker": null,
+      "jp": "……そんな気がした。",
+      "en": " ...That's how I felt.",
+      "flag": "Line_Normal",
+      "span": [
+        60111,
+        60135
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 258,
+      "type": "text",
+      "speaker": null,
+      "jp": "昭和５８年６月。",
+      "en": "June, 1983",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        60774,
+        60786
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 259,
+      "type": "text",
+      "speaker": null,
+      "jp": "　某県鹿骨市の寒村、雛見沢で女子生徒殺人事件が起こった。",
+      "en": "In Hinamizawa, a remote village near Shishibone city, there was a murder involving two female students.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        61257,
+        61362
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 260,
+      "type": "text",
+      "speaker": null,
+      "jp": "　容疑者は、前原圭一（１Ｘ歳）",
+      "en": "The suspect is: Keiichi Maebara (Aged 1x)",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        61775,
+        61818
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 261,
+      "type": "text",
+      "speaker": null,
+      "jp": "　容疑者は自宅にクラスメートの女子２名",
+      "en": "The suspect called over his two female classmates",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        62202,
+        62253
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 262,
+      "type": "text",
+      "speaker": null,
+      "jp": "（竜宮礼奈・園崎魅音）を呼び寄せ、金属バットで撲殺。",
+      "en": " (Rena Ryuugu, Mion Sonozaki) to his house, and beat them to death with a metal bat.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        62479,
+        62565
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 263,
+      "type": "text",
+      "speaker": null,
+      "jp": "　犯行現場は自宅２階の容疑者の自室だった。",
+      "en": "The scene of the crime was the suspect's room on the second floor of his house.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        63124,
+        63205
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 264,
+      "type": "text",
+      "speaker": null,
+      "jp": "　室内は凄まじい返り血に彩られ、被害者ともみ合った形跡が認められた。",
+      "en": "The inside of the room was covered with a significant quantity of splattered blood, and there were signs of a struggle with the victims.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        63654,
+        63792
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 265,
+      "type": "text",
+      "speaker": null,
+      "jp": "　また、犯行現場とは別に、玄関、居間、台所でも荒らされた形跡が認められた。",
+      "en": "In addition to the scene of the crime, the entryway, living room, and kitchen, all had traces of a struggle.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        64247,
+        64357
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 266,
+      "type": "text",
+      "speaker": null,
+      "jp": "　玄関では、靴箱と壁に激しい打撲の痕跡。",
+      "en": "At the entryway, the shoe rack and wall had evidence of being impacted by a strong blunt force.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        64835,
+        64932
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 267,
+      "type": "text",
+      "speaker": null,
+      "jp": "　凶器のバットによるものと断定。",
+      "en": "It is believed to have been the same bat as the murder weapon.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        65346,
+        65410
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 268,
+      "type": "text",
+      "speaker": null,
+      "jp": "　痕跡に血液反応が出なかったことから、犯行以前に破壊したものと推定。",
+      "en": " Having no traces of blood, it is believed the destruction occurred before the murders.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        65860,
+        65949
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 269,
+      "type": "text",
+      "speaker": null,
+      "jp": "　被害者の逃走を阻止するため、容疑者が威圧行為を行なった可能性がある。",
+      "en": "There is the possibility that the suspect overpowered his victims to keep them from fleeing.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        66401,
+        66495
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 270,
+      "type": "text",
+      "speaker": null,
+      "jp": "　居間では絨毯が剥がされ、投げ捨てられていた。",
+      "en": "In the living room, the rug had been pulled back, then thrown aside.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        66960,
+        67030
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 271,
+      "type": "text",
+      "speaker": null,
+      "jp": "　これは被害者ともみ合った際のものとは考え難く、その真意は不明。",
+      "en": "It is hard to believe that this had a connection to the struggle with the victims, and thus the reason for this remains unknown.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        67475,
+        67605
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 272,
+      "type": "text",
+      "speaker": null,
+      "jp": "　台所ではゴミ袋が破かれ、その中身が床にばら撒かれていた。",
+      "en": "In the kitchen, the garbage bag was torn apart, and its contents were spread out on the floor.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        68099,
+        68195
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 273,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ゴミは周囲に飛散し、容疑者のものと思われる手形も発見された。",
+      "en": "Garbage was strewn about in the surrounding area, and handprints believed to belong to the suspect were discovered.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        68638,
+        68755
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 274,
+      "type": "text",
+      "speaker": null,
+      "jp": "　容疑者は何らかの理由でゴミを出し、それを掌で叩いたものと考えられる。",
+      "en": "It is believed that the suspect had for some reason taken out the garbage and struck it with his fists.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        69206,
+        69311
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 275,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その真意は不明。",
+      "en": "The reason for this remains unknown.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        69710,
+        69748
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 276,
+      "type": "text",
+      "speaker": null,
+      "jp": "　また、冷蔵庫に貼り付けられていたメモには「針がなかった？」と記されていた。",
+      "en": "In addition, there was a note stuck to the fridge. The words \"Was there a needle?\" were written on it.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        70180,
+        70286
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 277,
+      "type": "text",
+      "speaker": null,
+      "jp": "　意味不明。",
+      "en": "The meaning behind this remains unclear.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        70679,
+        70721
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 278,
+      "type": "text",
+      "speaker": null,
+      "jp": "　念のためゴミを探すが、針は発見できなかった。",
+      "en": " Just in case, the garbage was searched, but a needle was not discovered.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        70940,
+        71015
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 279,
+      "type": "text",
+      "speaker": null,
+      "jp": "　荒らされてはいなかったが、引越し以来、開放したままになっているガレージのシャッターが閉じられていた。",
+      "en": "Though the garage door was functional, it had been left open ever since the suspect moved in. The garage door was found closed.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        71518,
+        71647
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 280,
+      "type": "text",
+      "speaker": null,
+      "jp": "　シャッターからは容疑者の指紋を検出。",
+      "en": "The suspect's fingerprints were discovered on the garage door.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        72067,
+        72131
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 281,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その真意は不明。",
+      "en": "The reason behind this remains unknown.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        72530,
+        72571
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 282,
+      "type": "text",
+      "speaker": null,
+      "jp": "　容疑者は犯行現場から逃走したが、",
+      "en": "The suspect fled the scene of the crime.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        72968,
+        73010
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 283,
+      "type": "text",
+      "speaker": null,
+      "jp": "警邏中の警察官（雛見沢駐在所）が電話ボックス内で倒れているのを発見する。",
+      "en": " However, a patrolling officer (Hinamizawa Local PD) found the suspect collapsed inside a phone booth.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        73256,
+        73360
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 284,
+      "type": "text",
+      "speaker": null,
+      "jp": "　発見時、容疑者は意識不明の重体。",
+      "en": "At the time of discovery, the suspect was unconscious in critical condition.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        73749,
+        73827
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 285,
+      "type": "text",
+      "speaker": null,
+      "jp": "　直ちに村内の診療所に搬送し手当てをしたが、意識は戻らず２４時間後に死亡した。",
+      "en": "He was rushed to the local hospital for treatment, but did not regain consciousness and died 24 hours later.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        74286,
+        74396
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 286,
+      "type": "text",
+      "speaker": null,
+      "jp": "　検死の結果、直接の死因は出血性ショック死。",
+      "en": "The results of the autopsy indicate the immediate cause of death to have been hypovolemic shock.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        74861,
+        74959
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 287,
+      "type": "text",
+      "speaker": null,
+      "jp": "　自らの爪で喉を引き裂き、その結果の出血で死に至ったと断定した。",
+      "en": "It was determined that the suspect had clawed at his own throat with his fingernails, and the resulting bleeding caused his death.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        75404,
+        75536
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 288,
+      "type": "text",
+      "speaker": null,
+      "jp": "　先週に発生した富竹氏事件の異常な死に方との酷似に、警察は関連性があるものとして捜査を開始する。",
+      "en": "With the similarity to the death of Tomitake-san the prior week, the police believe there to be a connection and have opened an investigation.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        75988,
+        76132
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 289,
+      "type": "text",
+      "speaker": null,
+      "jp": "（ただし、地元からの強い要望により非公開捜査）",
+      "en": "(However, due to the wishes of the local authorities, it will be a confidential investigation.)",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        76559,
+        76656
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 290,
+      "type": "text",
+      "speaker": null,
+      "jp": "　異常な死に方に何らかの薬物の使用を疑うが、富竹氏事件と同様に一切検出されない。",
+      "en": "Due to the abnormal nature of the death, it was suspected that drugs were involved. But as with Tomitake-san, no traces were discovered.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        77117,
+        77255
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 291,
+      "type": "text",
+      "speaker": null,
+      "jp": "　当初はあまりの不可解さに、衝動的な突発的犯行と断定していた。",
+      "en": "What prompted all this remains inexplicable. As such, this case is being treated as an act committed on impulse.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        77672,
+        77786
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 292,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが、容疑者の犯行直前までの奇行が次々と露呈するに従い、その方針は変更されることとなる。",
+      "en": "However, with several accounts of the suspect's bizarre behavior leading up to the incident, it is possible that this was premeditated.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        78257,
+        78394
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 293,
+      "type": "text",
+      "speaker": null,
+      "jp": "　親しかったグループとの離縁。孤立。意味不明の言動。",
+      "en": "Separated from his group of friends. Isolation. Inexplicable behavior.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        78801,
+        78873
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 294,
+      "type": "text",
+      "speaker": null,
+      "jp": "　犯行の数日前からは金属バットを持ち歩くようになっていた。",
+      "en": "Several days before the incident, the suspect began carrying around a metal bat.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        79312,
+        79394
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 295,
+      "type": "text",
+      "speaker": null,
+      "jp": "　攻撃的な言動、独り言は学校でもしばしば見られ、クラスメートが実際にその一部を聞いている。",
+      "en": "The suspect was observed displaying aggressive behavior, as well as talking to himself at school. His classmates have actually heard portions of what he was saying.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        79865,
+        80031
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 296,
+      "type": "text",
+      "speaker": null,
+      "jp": "　犯行の前々日には、両親に自らの死をほのめかす発言もしていた。",
+      "en": "Two days before the incident, the suspect declared to his parents the possibility of his death.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        80448,
+        80545
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 297,
+      "type": "text",
+      "speaker": null,
+      "jp": "　警察は、これらの状況から、この事件が突発的なものでなく、数日前から予定された計画的犯行の可能性があるとして捜査を開始する。",
+      "en": "Due to these circumstances, the police have begun an investigation on the possibility that this crime was not committed on impulse, but was instead planned several days in advance.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        81050,
+        81232
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 298,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その後、",
+      "en": "Afterwards...",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        81656,
+        81671
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 299,
+      "type": "text",
+      "speaker": null,
+      "jp": "　容疑者の自室から直筆のメモが発見された。",
+      "en": " A note was found in the suspect's room that he had written himself.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        81885,
+        81955
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 300,
+      "type": "text",
+      "speaker": null,
+      "jp": "　メモはＢ５の大学ノートを半分に裂いたもの２枚で構成され、",
+      "en": "The note was written on two sheets from a B5 college-ruled notebook that had each been torn in half.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        82435,
+        82537
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 301,
+      "type": "text",
+      "speaker": null,
+      "jp": "まるで隠蔽するかのように、",
+      "en": "And as if trying to conceal it",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        82934,
+        82966
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 302,
+      "type": "text",
+      "speaker": null,
+      "jp": "壁時計の裏に貼られ、隠されていた。",
+      "en": " was stuck hidden behind a clock on the wall.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        83163,
+        83210
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 303,
+      "type": "text",
+      "speaker": null,
+      "jp": "　内容は別添の通り。",
+      "en": "The contents are as written in the appendix.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        83499,
+        83545
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 304,
+      "type": "text",
+      "speaker": null,
+      "jp": "　警察は事件と密接に関係するものとして重視。",
+      "en": "The police believe it to be strongly related to the incident.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        84007,
+        84070
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 305,
+      "type": "text",
+      "speaker": null,
+      "jp": "　容疑者が、何らかの事件に巻き込まれていた可能性があるとして再び捜査方針を転換した。",
+      "en": "The police changed their line of investigation based on the possibility that the suspect was involved in some sort of incident himself.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        84536,
+        84673
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 306,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが、その後なんの手がかりも掴めず、メモそのものの信憑性も疑われるようになる。",
+      "en": "However, no further clues were found, casting doubt on the credibility of the note.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        85135,
+        85220
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 307,
+      "type": "text",
+      "speaker": null,
+      "jp": "　この事件は突発的なものなのか、計画的なものなのか。",
+      "en": "Was the crime impulsive or premeditated?",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        85654,
+        85696
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 308,
+      "type": "text",
+      "speaker": null,
+      "jp": "　真相もわからず進展もなく、事件は文字通り迷宮入りの様相となった。",
+      "en": " With the situation unclear and no further developments, the case has been labeled as 'Unresolved.'",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        85936,
+        86037
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 309,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが……後年。",
+      "en": "However... the following year,",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        86486,
+        86518
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 310,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そのメモにひとつの不審が浮上した。",
+      "en": " suspicion arose regarding the nature of the note.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        86727,
+        86779
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 311,
+      "type": "text",
+      "speaker": null,
+      "jp": "　２枚のメモは、Ｂ５のページを半分にしたものが１枚ずつではなく…。",
+      "en": "The note was not written on two halves of B5 paper from two separate sheets...",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        87200,
+        87280
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 312,
+      "type": "text",
+      "speaker": null,
+      "jp": "　元はＢ５の１ページに書かれたものを…何者かが、",
+      "en": "but was originally a single sheet of B5 paper.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        87502,
+        87550
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 313,
+      "type": "text",
+      "speaker": null,
+      "jp": "　“真ん中の数行を削除するために”",
+      "en": "In order to erase several lines from the middle, someone had...",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        87967,
+        88032
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 314,
+      "type": "text",
+      "speaker": null,
+      "jp": "破り捨てたのではないか…というのだ。",
+      "en": " torn them out.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        88241,
+        88258
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 315,
+      "type": "text",
+      "speaker": null,
+      "jp": "　文字の大きさと、破かれた部分から推定して、削除されたのは２〜３行。",
+      "en": "Judging from the size of the letters, the missing section is estimated to be 2-3 lines.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        88680,
+        88769
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 316,
+      "type": "text",
+      "speaker": null,
+      "jp": "　削除した人物は容疑者以外である可能性が高い。",
+      "en": "It is highly probable that the person who eliminated the lines in question is not the suspect.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        89198,
+        89294
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 317,
+      "type": "text",
+      "speaker": null,
+      "jp": "　また、時計裏に付着していた大量のセロテープ跡から、",
+      "en": "In addition, judging from traces of large quantities of cellophane tape being stuck to the back of the clock,",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        89729,
+        89840
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 318,
+      "type": "text",
+      "speaker": null,
+      "jp": "“メモ以外にも何かが貼り付けられていたのではないか”との憶測も出た。",
+      "en": " speculation that something other than the note was stuck there, has arisen.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        90081,
+        90159
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 319,
+      "type": "text",
+      "speaker": null,
+      "jp": "　第一発見者は、かねてから事件との関係を噂される疑惑の刑事。大石蔵人。",
+      "en": "The person who first discovered the crime was a detective rumored to have a connection with the incident: Kuraudo Ooishi.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        90584,
+        90707
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 320,
+      "type": "text",
+      "speaker": null,
+      "jp": "　任意で事情聴取をしたが、メモの破損については否定する………。",
+      "en": "He underwent voluntary questioning, but denies involvement in any damages to the note.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        91152,
+        91240
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 321,
+      "type": "text",
+      "speaker": null,
+      "jp": "容疑者のメモ",
+      "en": "The suspect's note:",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        91806,
+        91827
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 322,
+      "type": "text",
+      "speaker": null,
+      "jp": "　私、前原圭一は命を狙われています",
+      "en": "I, Keiichi Maebara, am in fear for my life.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        92129,
+        92174
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 323,
+      "type": "text",
+      "speaker": null,
+      "jp": "　なぜ、誰に、命を狙われているのかはわかりません。",
+      "en": "I do not know why they are after my life.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        92603,
+        92646
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 324,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ただひとつ判る事は、オヤシロさまの祟りと関係があるということです。",
+      "en": "The only thing I do know is that it has to do with Oyashiro-sama's curse.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        93096,
+        93171
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 325,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナと魅音は犯人の一味。",
+      "en": "Rena and Mion are conspirators of the perpetrators.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        93580,
+        93633
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 326,
+      "type": "text",
+      "speaker": null,
+      "jp": "他にも大人が４〜５人以上。",
+      "en": " There are four or five adults, maybe more.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        93832,
+        93877
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 327,
+      "type": "text",
+      "speaker": null,
+      "jp": "白いワゴン車を所有。",
+      "en": " They have a white van.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        94069,
+        94094
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 328,
+      "type": "text",
+      "speaker": null,
+      "jp": "（ここまでが１枚目。ここから下は真横に破られている。）",
+      "en": "(This is all on the first sheet. The section below this has been ripped out.)",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        94530,
+        94609
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 329,
+      "type": "text",
+      "speaker": null,
+      "jp": "（ここからが２枚目。ここから上が真横に破られている。）",
+      "en": "(This is from the second sheet. The section above this has been ripped out.)",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        95077,
+        95155
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 330,
+      "type": "text",
+      "speaker": null,
+      "jp": "どうしてこんなことになったのか、私にはわかりません。",
+      "en": "I have no idea why it has become like this.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        95590,
+        95635
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 331,
+      "type": "text",
+      "speaker": null,
+      "jp": "これをあなたが読んだなら、その時、私は死んでいるでしょう。",
+      "en": "If you are reading this, then I am probably already dead.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        96077,
+        96136
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 332,
+      "type": "text",
+      "speaker": null,
+      "jp": "…死体があるか、ないかの違いはあるでしょうが。",
+      "en": " ...Though you may or may not find my body.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        96356,
+        96401
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 333,
+      "type": "text",
+      "speaker": null,
+      "jp": "これを読んだあなた。どうか真相を暴いてください。",
+      "en": "You, who are reading this. Please uncover the truth.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        96806,
+        96860
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 334,
+      "type": "text",
+      "speaker": null,
+      "jp": "それだけが私の望みです。",
+      "en": " That is my only desire.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        97057,
+        97083
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 335,
+      "type": "text",
+      "speaker": null,
+      "jp": "前原圭一",
+      "en": "Keiichi Maebara",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        97569,
+        97586
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

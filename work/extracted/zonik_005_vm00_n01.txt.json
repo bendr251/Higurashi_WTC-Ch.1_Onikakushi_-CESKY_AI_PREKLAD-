@@ -1,0 +1,282 @@
+{
+  "file": "zonik_005_vm00_n01.txt",
+  "has_bom": false,
+  "total_entries": 21,
+  "text_entries": 16,
+  "speaker_entries": 5,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　浮かしてから弱弱中強？！",
+      "en": "Following the launcher with a jab, jab, strong, fierce combo!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        203,
+        267
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "　しかもゲージ技まで持ってやがるッ！！！",
+      "en": " He's even using meter!",
+      "flag": "Line_Normal",
+      "span": [
+        342,
+        367
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        576,
+        608
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「音からして…校長の空中強は多段ヒット技だな？」",
+      "en": "\"From how it sounded... the principal's jumping fierce sounds like a multi-hit combo.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        762,
+        852
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それはみんなケンタくん同様、町を歩けばどこかで見かけるようなものばかりだった。",
+      "en": "They were all the same as Colonel Sanders: stuff you'd see while walking around in town.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1220,
+        1310
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1577,
+        1606
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「…校長先生のエアリアル起動技です。」",
+      "en": "\"...That's the principal's aerial opener!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1753,
+        1799
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2076,
+        2105
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あははは〜圭一くん、前屈みだぁぁ……かぁいいかぁいいッ！！」",
+      "en": "\"Ahahaha~ Keiichi-kun is bending forward... kyute kyute!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2264,
+        2326
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2612,
+        2643
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「圭一さんは気付きませんの？！！",
+      "en": "\"Keiichi-san, do you not understand!?!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2787,
+        2828
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　校長先生はハゲ頭を恥ずかしがってますの！！」",
+      "en": " The principal is balding and ashamed of it!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2964,
+        3013
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": null,
+      "jp": "　第一感想。…胴回りがキツイ。",
+      "en": "My first thought... It's tight around the waist.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3361,
+        3411
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": null,
+      "jp": "第二感想。胸だけは割りとラク…。",
+      "en": " Second thought. The chest area was pretty loose...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3482,
+        3535
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": null,
+      "jp": "第三感想。股間が……………はぅ。",
+      "en": " Third thought. The crotch area was... hau.",
+      "flag": "Line_Normal",
+      "span": [
+        3606,
+        3651
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3835,
+        3867
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「校",
+      "en": "\"Princi",
+      "flag": "Line_Continue",
+      "span": [
+        3999,
+        4009
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "長ぉぉおおおおぉおおおッ！！！　",
+      "en": "paaaAaaAal!!!",
+      "flag": "Line_Continue",
+      "span": [
+        4118,
+        4133
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "勝負",
+      "en": " I challenge you...",
+      "flag": "Line_Continue",
+      "span": [
+        4195,
+        4216
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "ぅううぅううッ！！！！！」",
+      "en": " hurRrk!!!!!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4321,
+        4338
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": null,
+      "jp": "　きゅぴーんという音が３回した。３ゲージ技かッ？！",
+      "en": "I heard what sounded like a \"zhazhing\" three times.  His 3-gauge super!?",
+      "flag": "Line_Normal",
+      "span": [
+        4835,
+        4911
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

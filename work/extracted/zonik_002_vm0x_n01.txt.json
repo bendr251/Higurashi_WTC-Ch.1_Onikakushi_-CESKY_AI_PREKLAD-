@@ -1,0 +1,282 @@
+{
+  "file": "zonik_002_vm0x_n01.txt",
+  "has_bom": false,
+  "total_entries": 21,
+  "text_entries": 15,
+  "speaker_entries": 6,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        153,
+        185
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「さぁねぇ。",
+      "en": "\"Dunno.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        321,
+        331
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "昔起こった、殺人事件の死体でも捜してるんじゃないすか？」",
+      "en": " Maybe she's searching for the corpse from an old murder?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        474,
+        535
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        820,
+        849
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「うん聞いて聞いて！",
+      "en": "\"Oh, yes~ So listen!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        987,
+        1010
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　あ、…あのね！",
+      "en": " Ah ...um, you see!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1131,
+        1152
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　あったの！",
+      "en": " There was...!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1271,
+        1287
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　ランディーくん人形ッ♪！！」",
+      "en": " A Colonel Randy doll!♪\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1415,
+        1442
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1731,
+        1763
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「ランディーくん人形？！",
+      "en": "\"A Colonel Randy doll!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1905,
+        1931
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　…ってあれか、ランディーくんフライドチキンの店の前に必ず置いてある…",
+      "en": " ...Oh, that thing. Those statues they always have out in front of that fried chicken place...",
+      "flag": "Line_Continue",
+      "span": [
+        2081,
+        2177
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "あの等身大人形の？」",
+      "en": " That life-sized dummy?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2253,
+        2280
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2546,
+        2575
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「…そう！　ランディーくん☆",
+      "en": "\"...Yes! Colonel Randy.☆",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2717,
+        2744
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　……はぅ……かぁいい……お持ち帰りしたいぃ…☆」",
+      "en": " ...Hau... kyute... I want to take it hooome...☆\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2882,
+        2934
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3223,
+        3252
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「圭一くんが手伝ってくれる☆",
+      "en": "\"Keiichi-kun is going to help.☆",
+      "flag": "Line_Continue",
+      "span": [
+        3394,
+        3428
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "…ランディーくんをお持ち帰りできる……はぅ…。」",
+      "en": " ...I can take Colonel Randy home... hau...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3518,
+        3565
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3849,
+        3882
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「……嫌な事件だったね。……………まだ見つかってないんだろ？」",
+      "en": "\"...It was quite a disturbing incident... They still haven't found it, have they?\"",
+      "flag": "Line_Continue",
+      "span": [
+        4041,
+        4127
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "“……嫌な事件だったね。……………まだ見つかってないんだろ？”",
+      "en": "\"...It was quite a disturbing incident... They still haven't found it, have they?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4356,
+        4442
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

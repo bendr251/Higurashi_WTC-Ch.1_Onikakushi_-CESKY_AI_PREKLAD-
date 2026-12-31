@@ -1,0 +1,763 @@
+{
+  "file": "onik_tips_06.txt",
+  "has_bom": false,
+  "total_entries": 58,
+  "text_entries": 58,
+  "speaker_entries": 0,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　雛見沢ダムで悪夢の惨劇！",
+      "en": "Nightmare befalls the Hinamizawa dam!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        555,
+        594
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "　リンチ・バラバラ殺人！",
+      "en": "Lynching and murder/dismemberment!",
+      "flag": "Line_Normal",
+      "span": [
+        973,
+        1009
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "　Ｘ月Ｘ日、ＸＸ県鹿骨市の雛見沢ダム建設作業現場で起こった血も凍るバラバラ殺人。",
+      "en": "On X day of X month in XX prefecture at the Hinamizawa dam construction work site in Shishibone City, a bone-chillingly gruesome murder/dismemberment.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1309,
+        1461
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "　列島を震撼させたショッキングな事件でありながら、警察はその細部を語ろうとしていない…。",
+      "en": "Even though this case has shocked the archipelago, the police will give no details on the case...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1833,
+        1932
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "一体、雛見沢ダムで何が…？",
+      "en": " Exactly what happened at the Hinamizawa dam...?",
+      "flag": "Line_Normal",
+      "span": [
+        2000,
+        2050
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "「始めは殺すつもりはなかったのでしょう。",
+      "en": "\"They probably didn't mean to kill him at first,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2245,
+        2296
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ですが被害者がシャベルを振り回して抵抗を始めると、加害者たちも一斉に得物を手にし、一気に殺し合いにエスカレートしたのです。」",
+      "en": " but as the victim resisted by swinging around a shovel, the rest of the perpetrators armed themselves in return, and it quickly escalated to homicide.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2414,
+        2569
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": null,
+      "jp": "と前述の捜査関係者Ａ氏は語る。",
+      "en": "So said the aforementioned Investigator A.",
+      "flag": "Line_Normal",
+      "span": [
+        2929,
+        2973
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "　血の惨劇が終われば、そこには誰の眼にも生きているとは思えない無残な屍…。",
+      "en": "After this bloody tragedy was over, they were left with a body which nobody could have mistaken as alive...",
+      "flag": "Line_Normal",
+      "span": [
+        3204,
+        3313
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": null,
+      "jp": "　日頃から粗暴な振る舞いで容疑者たちをいじめていたＸＸさん。",
+      "en": "XX-san had tormented the suspects daily with his rough behavior.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3528,
+        3594
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": null,
+      "jp": "　始めはちょっとした仕返しのつもりだった…。",
+      "en": "At first it was meant to be payback...",
+      "flag": "Line_Normal",
+      "span": [
+        3907,
+        3947
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": null,
+      "jp": "「加害者たちは皆、自らの罪深さに恐れおののきました。",
+      "en": "\"All the perpetrators were horrified by their deed",
+      "flag": "Line_WaitForInput",
+      "span": [
+        4176,
+        4229
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": null,
+      "jp": "警察へ出頭しようと言い出す者もいたのです。」",
+      "en": " and one even turned himself in to the police.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4306,
+        4356
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だがリーダー格のＸＸだけは、死体を隠そうと提案した。",
+      "en": "It was the de facto leader of this group, XX, who suggested hiding the body.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4678,
+        4756
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": null,
+      "jp": "　始めは渋った彼らも、次第に捕まりたくないと思い始めるようになる。",
+      "en": "Reluctantly at first, they soon began to think they did not wish to be caught.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5087,
+        5167
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": null,
+      "jp": "　人数は６人いて死体を隠す方法がいくらでもある建設現場…。",
+      "en": "The construction site had numerous places to hide the body with six people...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5493,
+        5572
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": null,
+      "jp": "　彼らは揚々と死体を隠し、その場を離れるはずだった…。",
+      "en": "They were originally supposed to hide the body and leave the area...",
+      "flag": "Line_Normal",
+      "span": [
+        5895,
+        5965
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": null,
+      "jp": "「しかしリーダー格のＸＸは、他の５人が良心の呵責に耐えられなくなり、",
+      "en": "But the de facto leader feared that the consciences of the other five wouldn't be able to bear the burden",
+      "flag": "Line_WaitForInput",
+      "span": [
+        6226,
+        6333
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": null,
+      "jp": "自首して事件が発覚することを恐れ、恐るべき方法でその口封じを図ったのです。」",
+      "en": " and came up with a horrifying method to keep them from turning him in to the police...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6426,
+        6515
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": null,
+      "jp": "　なんとＸＸは死体を人数分に切断し、それぞれの責任で隠すという悪魔の方法を思いついたのである。",
+      "en": "He devised the heinous method of splitting up the body among them and making each of them responsible for hiding a piece.",
+      "flag": "Line_Normal",
+      "span": [
+        6877,
+        7000
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": null,
+      "jp": "「ＸＸは、単なる暴行致死でなくもっと恐ろしいバラバラ殺人に仕立て上げ、ひとりひとりを深く関与させることで結束を固めようとしたのです。」",
+      "en": "\"XX had turned a simple manslaughter into a gruesome dismemberment and forcibly involved each perpetrator in order to create a sense of unity between them.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7289,
+        7449
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ひとりひとりを深く関与。",
+      "en": "Each one participated.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        7770,
+        7794
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": null,
+      "jp": "…これが意味するのは何なのか。",
+      "en": " But what does this mean?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        7864,
+        7891
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": null,
+      "jp": "Ａ氏は重い口を開く。",
+      "en": " Person A spoke out reluctantly:",
+      "flag": "Line_Normal",
+      "span": [
+        7956,
+        7990
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": null,
+      "jp": "「ＸＸは、ひとりひとりに自らの手で遺体を切断するよう命じたのです。",
+      "en": "\"XX had ordered each and every one of them to dissect a piece for themselves.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        8272,
+        8352
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": null,
+      "jp": "彼らは始めは渋りましたが、結局誰も逆らえませんでした。」",
+      "en": " They were hesitant at first, but nobody refused.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8435,
+        8488
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": null,
+      "jp": "　毒食らわば皿まで…ということなのか。",
+      "en": "In for a penny, in for a pound... was what it meant.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8796,
+        8850
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": null,
+      "jp": "　かくして、想像するのも躊躇われる恐るべき血の儀式が始まったのである。",
+      "en": "Thus, an unimaginable bloody ceremony began.",
+      "flag": "Line_Normal",
+      "span": [
+        9187,
+        9233
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": null,
+      "jp": "「被害者たちは泣きながら嘔吐しながら、死体を切断しました。",
+      "en": "\"The perpetrators wept and vomited as they performed the gruesome task. ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9504,
+        9579
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "text",
+      "speaker": null,
+      "jp": "頑強に抵抗する者もいましたが、ＸＸに「今さらもうひとり死んでも同じことだぞ。」と凄まれ、結局は抗えなかったのです。」",
+      "en": "There was one person who stubbornly refused, but XX threatened them, saying, \"Nothing would change if someone else ended up dead,\" and he gave up in his objections.",
+      "flag": "Line_Normal",
+      "span": [
+        9786,
+        9954
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だがＸＸの目論見はわずか一晩で崩れた。",
+      "en": "But XX's plan collapsed in the span of one night.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10149,
+        10200
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": null,
+      "jp": "　死体の切断に最後まで抵抗したＸＸＸが、乱闘時の傷の治療に訪れた病院で、泣き崩れながら告白したのである…。",
+      "en": "XXX, who had refused to dissect the corpse up until the last moment, had broken down into tears at the hospital where he was being treated for an injury sustained during the scuffle and confessed...",
+      "flag": "Line_Normal",
+      "span": [
+        10575,
+        10775
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "speaker": null,
+      "jp": "　犯人たちは芋づる式に逮捕されたが、リーダー格のＸＸの行方だけは掴めていない。",
+      "en": "The criminals were arrested one after the other, but the de facto leader XX's whereabouts are still unknown.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11008,
+        11118
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": null,
+      "jp": "　また、ＸＸが隠した右腕部分も発見されていない。",
+      "en": "Also, the right arm hidden by XX has yet to be found.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11433,
+        11488
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": null,
+      "jp": "　警察の連日の捜査にも関わらず、悪魔のような男が未だ法の手を逃れているのである。",
+      "en": "Despite an ongoing search, this horrible individual has so far managed to elude law enforcement.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11835,
+        11933
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": null,
+      "jp": "　警察は何をしているのか…。",
+      "en": "What could the police be doing...?",
+      "flag": "Line_Normal",
+      "span": [
+        12230,
+        12266
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": null,
+      "jp": "「ＸＸが死体（右腕）を沼に捨てに行くと言っていたらしいのです。",
+      "en": "\"It appears that XX had said he was going to throw the body (right arm) into the swamp.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        12531,
+        12621
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": null,
+      "jp": "実際、沼の近くにＸＸの乗用車が乗り捨ててあったのですが、その後の足取りはまったくわかりません。」",
+      "en": " XX's car was discovered abandoned near the swamp, but there were no clues to his whereabouts.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12724,
+        12822
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "speaker": null,
+      "jp": "　仲間の裏切りを最後まで疑っていたＸＸ。",
+      "en": "XX didn't trust his companions.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13130,
+        13163
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "speaker": null,
+      "jp": "　仲間が警察に自供することを見越して、沼以外の場所に逃れた可能性は拭いきれない。",
+      "en": "One cannot deny the possibility that he had expected his companions to confess to the police and used his car as a decoy.",
+      "flag": "Line_Normal",
+      "span": [
+        13510,
+        13633
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": null,
+      "jp": "「もちろんそれも疑っています。",
+      "en": "\"Of course, I doubt that theory.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        13903,
+        13938
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "text",
+      "speaker": null,
+      "jp": "…車はないはずなので、逃げられる範囲にも限度があると思うのですが…。",
+      "en": " Since he has no car, one would expect him to have a limited area to which he could have escaped to. ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14027,
+        14130
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "text",
+      "speaker": null,
+      "jp": "署内では、死体を捨てる時に誤って自分も沼に溺れてしまったのではないかと囁かれています…。」",
+      "en": "But within the station there were rumors going around that he had accidentally slipped and drowned in the swamp when he went to throw away the body.\"",
+      "flag": "Line_Normal",
+      "span": [
+        14324,
+        14476
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "speaker": null,
+      "jp": "　この沼、地元では底なし沼と恐れられ、",
+      "en": "To the locals, that swamp is believed to be bottomless.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        14706,
+        14763
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "text",
+      "speaker": null,
+      "jp": "その名を鬼ヶ淵と言い、沼の底の底は地獄の鬼の国につながっているのだという。",
+      "en": " It's known as Onigafuchi, the Demon's Abyss, and it's said that the bottom of the swamp is connected to the hellish world of demons.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14855,
+        14990
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": null,
+      "jp": "　まさに地獄の鬼とも言える残虐非道のＸＸ。",
+      "en": "The atrocious demon from hell that was XX.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        15320,
+        15364
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": null,
+      "jp": "まさか沼から元の地獄へ帰ったのでは…？",
+      "en": " Could it be that he had returned to hell through the swamp...?",
+      "flag": "Line_Normal",
+      "span": [
+        15438,
+        15503
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "text",
+      "speaker": null,
+      "jp": "　超運と勝利を招く紫金龍！",
+      "en": "The Zijin Dragon, bringer of luck and fortune!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15749,
+        15797
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": null,
+      "jp": "　金運将来",
+      "en": "-Prosperous future!-",
+      "flag": "Line_WaitForInput",
+      "span": [
+        16099,
+        16121
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "speaker": null,
+      "jp": "・女運飛躍",
+      "en": " -Ladies leaping into your arms!-",
+      "flag": "Line_WaitForInput",
+      "span": [
+        16181,
+        16216
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "text",
+      "speaker": null,
+      "jp": "・事業発展",
+      "en": " -Business success!-",
+      "flag": "Line_WaitForInput",
+      "span": [
+        16276,
+        16298
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "text",
+      "speaker": null,
+      "jp": "・立身出世",
+      "en": " -Promotions!-",
+      "flag": "Line_WaitForInput",
+      "span": [
+        16358,
+        16374
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "text",
+      "speaker": null,
+      "jp": "・権力掌握",
+      "en": " -Ambition!-",
+      "flag": "Line_WaitForInput",
+      "span": [
+        16434,
+        16448
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "text",
+      "speaker": null,
+      "jp": "・厄除護身",
+      "en": " -Protection from harm!-",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16508,
+        16534
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "text",
+      "speaker": null,
+      "jp": "　パチンコや競馬などの賭け事はもとより、ビジネスから恋愛まで…。",
+      "en": "Not just with pachinko and horse races, but business and even love...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16867,
+        16938
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "text",
+      "speaker": null,
+      "jp": "　効果がなければ全額お返しします！",
+      "en": "Guaranteed or your money back!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17239,
+        17271
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "text",
+      "speaker": null,
+      "jp": "　紫金龍ブレスレットＤＸ（一括）",
+      "en": "Zijin Dragon Bracelet DX (One piece)",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17571,
+        17609
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 57,
+      "type": "text",
+      "speaker": null,
+      "jp": "　２７，８００円",
+      "en": "27,800 Yen",
+      "flag": "Line_Normal",
+      "span": [
+        17892,
+        17904
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

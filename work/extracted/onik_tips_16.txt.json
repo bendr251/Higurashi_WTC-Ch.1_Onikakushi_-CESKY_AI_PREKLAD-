@@ -1,0 +1,607 @@
+{
+  "file": "onik_tips_16.txt",
+  "has_bom": false,
+  "total_entries": 46,
+  "text_entries": 30,
+  "speaker_entries": 16,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        566,
+        597
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「単刀直入に…自殺させる薬ってないんですか？」",
+      "en": "\"Let's cut to the chase... is there a drug that causes someone to kill themselves?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        749,
+        836
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1073,
+        1119
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「直接的にはない。」",
+      "en": "\"Not directly, no.\"",
+      "flag": "Line_Normal",
+      "span": [
+        1257,
+        1280
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1425,
+        1456
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「遠回しですねぇ。",
+      "en": "\"That's quite a roundabout response.",
+      "flag": "Line_Continue",
+      "span": [
+        1594,
+        1633
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…では間接的にはあるってことですか？」",
+      "en": " You mean that there's one that does it indirectly?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1719,
+        1774
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2040,
+        2086
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「自殺したくなる精神状態を誘発することはできる、",
+      "en": "\"It's possible to induce a suicidal mental state,",
+      "flag": "Line_Continue",
+      "span": [
+        2238,
+        2290
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "っちゅうことだ。」",
+      "en": " is what I mean.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2450,
+        2470
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2861,
+        2892
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「…難しい言い方になりましたねぇ。",
+      "en": "\"...That's hard to say.",
+      "flag": "Line_Continue",
+      "span": [
+        3038,
+        3064
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "何ですかその、自殺したくなる精神状態ってのは。」",
+      "en": " What would 'a suicidal mental state' be?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3155,
+        3200
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": null,
+      "jp": "　躁鬱（そううつ）病というのは鬱（うつ）病とは異なる。",
+      "en": "Clinical depression and bipolar disorder are different.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3842,
+        3899
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": null,
+      "jp": "　鬱病は鬱状態という非常にネガティブな精神状態のみを引き起こすが、",
+      "en": "Clinical depression indicates a prolonged state of depression,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        4272,
+        4336
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": null,
+      "jp": "躁鬱病は、このネガティブな鬱状態と交互に、非常にアクティブな躁状態を引き起こす。",
+      "en": " whereas bipolar disorder is characterized by a passive depressed state accompanied by a very active manic state.",
+      "flag": "Line_Normal",
+      "span": [
+        4431,
+        4546
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4977,
+        5008
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「つまり、薬によらなくても異常な精神状態に陥る可能性があると。」",
+      "en": "\"Basically, even without a drug, one can succumb to an irregular mental state.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5169,
+        5252
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5504,
+        5550
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「仏は犯人に囲まれて命に危険が迫っとったんじゃろ？",
+      "en": "\"The deceased was surrounded after being chased, and his life was in danger, right?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5703,
+        5789
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6083,
+        6129
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "　極度の緊張が続いて、それに分泌異常が重なって、さらに打ち所が悪くて脳に障害が起こり自虐行動に走った…可能性もあるかもしれんの。」",
+      "en": "All that stress could have messed with his brain chemistry, he could have hit his head, and those factors combined might have caused him to mutilate himself. It's a possibility.\"",
+      "flag": "Line_Normal",
+      "span": [
+        6322,
+        6503
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6661,
+        6692
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「……………もうちょっと省略して言ってくれませんかねぇ…。」",
+      "en": "\"...Could you explain it to me in simpler terms...?\"",
+      "flag": "Line_Normal",
+      "span": [
+        6851,
+        6907
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7326,
+        7357
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「なっはっはっはっはっはっは！！！",
+      "en": "\"Nahahahahahahah!!!",
+      "flag": "Line_Continue",
+      "span": [
+        7503,
+        7525
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　じゃあホシには殺意はなかったってことですかねぇ。",
+      "en": " Guess this means the assailants didn't have any intent to kill.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        7617,
+        7683
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "ちょいと小銭を巻き上げようと殴ったら、たまたま殴り所が悪かったと！」",
+      "en": " They smacked him hoping to nick some change, and just happened to hit a bad place!\"",
+      "flag": "Line_Normal",
+      "span": [
+        7831,
+        7918
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": null,
+      "jp": "　でっぷりした中年が二人してげらげらと下品に笑い合う。",
+      "en": "The two plump men laughed hoarsely.",
+      "flag": "Line_Normal",
+      "span": [
+        8127,
+        8164
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8304,
+        8335
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「………なんてわけはありませんねぇ。」",
+      "en": "\"...But of course, it's not like that.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8483,
+        8526
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8767,
+        8813
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「こほん。",
+      "en": "\"Ahem.",
+      "flag": "Line_Continue",
+      "span": [
+        8946,
+        8955
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "…いかにも。」",
+      "en": " Undoubtedly...\"",
+      "flag": "Line_Normal",
+      "span": [
+        9029,
+        9048
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9213,
+        9259
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「薬物の常用にせよ、精神的なものにせよ、仏の身元がカギを握っとるぞい。",
+      "en": "\"Whether it was habitual drug use, or something mental, the deceased's background holds the key.",
+      "flag": "Line_Continue",
+      "span": [
+        9422,
+        9521
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "そっちはどうなっとるんじゃ？」",
+      "en": " How's your investigation going?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9603,
+        9639
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9902,
+        9933
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「ありゃぁこんな時間！",
+      "en": "\"Oh my goodness, look at the time!",
+      "flag": "Line_Continue",
+      "span": [
+        10073,
+        10110
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　そろそろ戻らないと熊ちゃん、怒っちゃいますねぇ。」",
+      "en": " I need to get back soon or Kuma-chan will get angry with me.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10187,
+        10252
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10498,
+        10544
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「おう！",
+      "en": "\"Yeah!",
+      "flag": "Line_Continue",
+      "span": [
+        10676,
+        10685
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "　頑張れよ！",
+      "en": " Good luck!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        10742,
+        10755
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "　いいお年をの！」",
+      "en": " Best wishes!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10877,
+        10894
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11129,
+        11160
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「いいお年を！」",
+      "en": "\"Best wishes!\"",
+      "flag": "Line_Normal",
+      "span": [
+        11297,
+        11315
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

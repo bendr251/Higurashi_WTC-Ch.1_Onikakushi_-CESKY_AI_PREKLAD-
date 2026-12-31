@@ -1,0 +1,100 @@
+{
+  "file": "zonik_tips_01_vm0x_n01.txt",
+  "has_bom": false,
+  "total_entries": 7,
+  "text_entries": 6,
+  "speaker_entries": 1,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        185,
+        217
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「…ふ！",
+      "en": "\"...Heh!",
+      "flag": "Line_Continue",
+      "span": [
+        349,
+        360
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　だが諦めろ。",
+      "en": " Don't even.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        433,
+        447
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "俺に誕生日で挑もうったって無駄なことだ！！",
+      "en": " It's impossible to challenge me by birthday!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        581,
+        629
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　……何ならどっちが年上か、罰ゲームつきで勝負してもいいぜー！」",
+      "en": " ... We can compete over who's the oldest if you like, with punishment, of course!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        774,
+        860
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "　突然、勝負を挑まれて狼狽するレナ。",
+      "en": "Rena panicked at suddenly being challenged.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1181,
+        1226
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…うろたえ具合からそれほど勝算に自信がないものと断定する。",
+      "en": "... Given how panicked she is, I can be sure she isn't confident in winning.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1554,
+        1632
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

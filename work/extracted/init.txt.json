@@ -1,0 +1,152 @@
+{
+  "file": "init.txt",
+  "has_bom": false,
+  "total_entries": 11,
+  "text_entries": 11,
+  "speaker_entries": 0,
+  "entries": [
+    {
+      "id": 0,
+      "type": "mod_ui",
+      "speaker": null,
+      "jp": "ゲーム機",
+      "en": "Console",
+      "flag": "ModAddArtset",
+      "span": [
+        3413,
+        3422
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "mod_ui",
+      "speaker": null,
+      "jp": "リメーク",
+      "en": "Remake",
+      "flag": "ModAddArtset",
+      "span": [
+        3453,
+        3461
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "mod_ui",
+      "speaker": null,
+      "jp": "オリジナル",
+      "en": "Original",
+      "flag": "ModAddArtset",
+      "span": [
+        3498,
+        3508
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "mod_ui",
+      "speaker": null,
+      "jp": "Placeholder",
+      "en": "New BGM",
+      "flag": "ModAddBGMset",
+      "span": [
+        3614,
+        3623
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "mod_ui",
+      "speaker": null,
+      "jp": "Placeholder",
+      "en": "Original BGM",
+      "flag": "ModAddBGMset",
+      "span": [
+        3662,
+        3676
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "mod_ui",
+      "speaker": null,
+      "jp": "Placeholder",
+      "en": "New SE",
+      "flag": "ModAddSEset",
+      "span": [
+        3769,
+        3777
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "mod_ui",
+      "speaker": null,
+      "jp": "Placeholder",
+      "en": "Original SE",
+      "flag": "ModAddSEset",
+      "span": [
+        3814,
+        3827
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "mod_ui",
+      "speaker": null,
+      "jp": "",
+      "en": "New BGM/SE",
+      "flag": "ModAddAudioset_name",
+      "span": [
+        3967,
+        3979
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "mod_ui",
+      "speaker": null,
+      "jp": "",
+      "en": "Use the new BGM/SE introduced by MangaGamer in the April 2019 update, played with the Console timings.",
+      "flag": "ModAddAudioset_desc",
+      "span": [
+        3983,
+        4087
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "mod_ui",
+      "speaker": null,
+      "jp": "",
+      "en": "Original BGM/SE",
+      "flag": "ModAddAudioset_name",
+      "span": [
+        4315,
+        4332
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "mod_ui",
+      "speaker": null,
+      "jp": "",
+      "en": "Use the original BGM/SE from the Japanese version of the game, with the original game's timings. This option was previously known as 'BGM/SE fix'.\n\n\t\tNote that this not only changes which audio files are played, but also when BGM starts to play/stops playing, in certain cases.",
+      "flag": "ModAddAudioset_desc",
+      "span": [
+        4336,
+        4615
+      ],
+      "raw_newlines": true
+    }
+  ]
+}

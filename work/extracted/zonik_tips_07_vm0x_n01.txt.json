@@ -1,0 +1,61 @@
+{
+  "file": "zonik_tips_07_vm0x_n01.txt",
+  "has_bom": false,
+  "total_entries": 4,
+  "text_entries": 3,
+  "speaker_entries": 1,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        152,
+        181
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「レナー？",
+      "en": "\"Rena~?",
+      "flag": "Line_Continue",
+      "span": [
+        314,
+        324
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　トイレじゃない？",
+      "en": " Didn't she go to the washroom?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        396,
+        429
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　除きたいなら止めないけど、通報するからねぇ〜」",
+      "en": " If you're planning to peep, I won't stop you. I'll call the cops, though~!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        566,
+        645
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

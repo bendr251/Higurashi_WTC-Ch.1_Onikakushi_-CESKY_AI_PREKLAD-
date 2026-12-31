@@ -1,0 +1,373 @@
+{
+  "file": "onik_tips_05.txt",
+  "has_bom": false,
+  "total_entries": 28,
+  "text_entries": 28,
+  "speaker_entries": 0,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　昭和五十年十月。",
+      "en": "October, 1975.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        418,
+        434
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "　総理府告示第ＸＸＸ号を以て、雛見沢発電所電源開発基本計画が発表された。",
+      "en": "In accordance with the Prime Minister's bulletin number XXX, Hinamizawa's electrical development master plan was announced.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        774,
+        899
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "　計画された「雛見沢ダム」の規模は甚大で、雛見沢村の受ける影響は余りに重大だった。",
+      "en": "The vast scope of the projected Hinamizawa dam was to have an incredibly heavy impact on the village of Hinamizawa.",
+      "flag": "Line_Normal",
+      "span": [
+        1250,
+        1367
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "　雛見沢ダムにより水没する地域は雛見沢、高津戸、清津、松本、谷河内の五ヶ部落に及び、",
+      "en": "The area to be flooded by the Hinamizawa dam would include the five areas of Hinamizawa, Takatsudo, Kiyotsu, Matsumoto, and Yagochi.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1663,
+        1797
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "　水没世帯は二九一戸、",
+      "en": "The submerged area would include 291 houses.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2176,
+        2222
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "人口一二五一人、",
+      "en": " Population: 1,251,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2285,
+        2306
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "小学校一、",
+      "en": " 1 elementary school,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2366,
+        2389
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": null,
+      "jp": "中学校一、",
+      "en": " 1 middle school,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2449,
+        2468
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "郵便局一、",
+      "en": " 1 post office,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2528,
+        2545
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": null,
+      "jp": "農協支所一、",
+      "en": " 1 agricultural cooperative,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2606,
+        2636
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": null,
+      "jp": "営林署貯木場一、",
+      "en": " 1 forestry department lumber yard,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2699,
+        2736
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": null,
+      "jp": "神社五、",
+      "en": " 5 shrines,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2795,
+        2808
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": null,
+      "jp": "寺院二、",
+      "en": " 2 temples, ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2867,
+        2881
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": null,
+      "jp": "魚族増殖場一、",
+      "en": "and 1 fishery.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3037,
+        3053
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": null,
+      "jp": "等多数の公共的文化的生産的施設と信仰の対象を永久に湖底に没するものである。",
+      "en": " All of these communal, cultural, agricultural areas, and places of worship were to be indefinitely submerged at the bottom of the artificial lake basin.",
+      "flag": "Line_Normal",
+      "span": [
+        3145,
+        3300
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": null,
+      "jp": "　この天恵豊かで住みよい郷土を、血と汗をもって築いてくれた父祖幾百年の艱難辛苦を思えば余りに痛ましいことであり、",
+      "en": "Forsaking the hundreds of years our ancestors poured their blood and sweat into this fertile, resource-rich land was just too painful to bear.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3624,
+        3768
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": null,
+      "jp": "　水没地域はもとより全部落は郷土死守の決意を固め次々に決起、団結し鬼ヶ淵死守同盟を結成。",
+      "en": "All the residents having homes that were to be submerged banded together, and created the Onigafuchi Guardians.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4124,
+        4237
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ダム建設の中止、又は支流への計画変更を強力に要請し続けたのである。",
+      "en": "The dam project was halted and petitions to alter the plan were circulated.",
+      "flag": "Line_Normal",
+      "span": [
+        4573,
+        4650
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": null,
+      "jp": "　平和的かつ民主的な話し合いを求めるも、政府とその傀儡である電源会社総裁ＸＸＸＸＸはこれを拒否。",
+      "en": "The citizens sought peaceful negotiations, but the government and its puppet company XXXXX openly refused.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4901,
+        5009
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": null,
+      "jp": "　筆舌に尽くし難い極悪非道を以て、村民の民主的運動と雛見沢の郷土を踏みにじったのである。",
+      "en": "Performing unspeakable, heinous acts, they quashed the democratic actions of the villagers.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5363,
+        5456
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが村民はこれに怯むことなく益々団結、郷土死守の決意をさらに強固にしていくのである。",
+      "en": "But the villagers did not falter. Instead, they banded together even more closely and steeled their resolve to protect their homes to the death.",
+      "flag": "Line_Normal",
+      "span": [
+        5810,
+        5956
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": null,
+      "jp": "　今日、恐るべき雛見沢ダム建設計画は、その再開が無期限に凍結されている。",
+      "en": "The continuation of that frightening Hinamizawa dam construction project is still stalled as of today.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6240,
+        6344
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": null,
+      "jp": "　村民はこの凍結が自らの団結の祟高な力によってなされていることを理解しており、",
+      "en": "The villagers understand that the stalling was caused by sublime power through unity",
+      "flag": "Line_WaitForInput",
+      "span": [
+        6726,
+        6812
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": null,
+      "jp": "そしてこの恐るべき計画が依然撤回されていないことも理解しているのである。",
+      "en": " and they understand that this fearsome plan has not yet been fully withdrawn.",
+      "flag": "Line_Normal",
+      "span": [
+        6903,
+        6983
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": null,
+      "jp": "　すでに鬼ヶ淵死守同盟はその役割を終え解散しているが、そこで育まれた団結の炎は消えていない。",
+      "en": "The Onigafuchi Guardians had been dissolved after it did its part, but the feelings of unity it garnered have not yet been extinguished.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7230,
+        7368
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": null,
+      "jp": "　村民の心にこの炎が灯り続ける限り、再び郷土が湖底に沈む災厄に見舞われることは断じてあり得ないのである。",
+      "en": "As long as that passion resides in the hearts of the residents, they'll be able to confront whomever next decides to sink their homes into a lake basin.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7739,
+        7893
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": null,
+      "jp": "　　　　　鬼ヶ淵死守同盟会長",
+      "en": "Onigafuchi Guardians Committee Chairman,",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8205,
+        8247
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": null,
+      "jp": "　公由喜一郎書",
+      "en": " Kiichirou Kimiyoshi",
+      "flag": "Line_Normal",
+      "span": [
+        8392,
+        8414
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

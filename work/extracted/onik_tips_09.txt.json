@@ -1,0 +1,113 @@
+{
+  "file": "onik_tips_09.txt",
+  "has_bom": false,
+  "total_entries": 8,
+  "text_entries": 8,
+  "speaker_entries": 0,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　昭和５５年６月ＸＸ日夕刊より",
+      "en": "From the June 1980 edition.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        475,
+        504
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ＸＸ日午後２時頃、鹿骨市雛見沢村Ｘ丁目、会社員ＸＸＸさんと妻ＸＸＸＸさんが、",
+      "en": "On the afternoon of XX at 2PM, office employee XXXX and his wife XXXX of Hinamizawa village in Shishibone prefecture",
+      "flag": "Line_WaitForInput",
+      "span": [
+        889,
+        1007
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "　県立白川自然公園内の展望台から２７ｍ下の渓流へ転落、行方不明になった。",
+      "en": " disappeared after falling 27 meters from the observatory platform in Shirakawa prefecture.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1098,
+        1191
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "　警察と消防で下流を捜索し、同日夜７時頃、ＸＸＸさんの遺体を発見した。",
+      "en": "Police and firefighters searched downstream and discovered the body of XXXX at around 7PM that evening.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1528,
+        1633
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "　妻のＸＸＸＸさんは依然見つかっていない。",
+      "en": "His wife, XXXXX has yet to be found.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1942,
+        1980
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "　渓流は先日の台風３号の影響で増水しており、捜索は難航している。",
+      "en": "The search has run into difficulties due to the effects of Typhoon 3 from the previous day.",
+      "flag": "Line_Normal",
+      "span": [
+        2312,
+        2405
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ＸＸさん夫妻は展望台で柵にもたれかかっていた所、柵が壊れ転落した模様。",
+      "en": "It appeared a railing at the observatory that the XXs leaned on had broken, causing them to fall.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2632,
+        2731
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": null,
+      "jp": "　柵は老朽化しており、警察は公園内の設備管理が適正だったか関係者から事情を聞いている。",
+      "en": "The grounds keeping staff was questioned by the police in regards to facility deterioration, and if park maintenance was performed properly.",
+      "flag": "Line_Normal",
+      "span": [
+        3084,
+        3226
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

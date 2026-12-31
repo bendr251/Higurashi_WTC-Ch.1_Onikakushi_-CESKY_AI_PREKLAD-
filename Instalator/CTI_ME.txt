@@ -1,0 +1,29 @@
+﻿========================================================================
+  ČESKÝ PŘEKLAD: Higurashi When They Cry Hou – Ch.1 Onikakushi
+  Autor: bendr251 | Verze: 1.3 | Vyžaduje 07th-Mod
+========================================================================
+
+CO PŘEKLAD OBSAHUJE:
+- Kompletní český překlad hlavního příběhu (Prolog, Den 0, Kapitoly 1–11)
+- Všech 20 Tipů (včetně názvů v menu a karet odemykání)
+- Omake (Závěrečná debata postav / All-Cast Review Session)
+- Plná podpora obou větví 07th-Modu (necenzurovaná PC verze vm00 i dabovaná PS3 verze vm0x)
+- Kompletně přeložené menu, rozhraní (UI), nastavení, ukládání a dialogová okna
+- Volitelný český překlad pokročilého F10 menu 07th-Modu (s kontrolou verze)
+- České textové grafiky (báseň Fredericy Bernkastel, úvodní obrazovky, monology, zkratky, "LŽEŠ!")
+- Japonský dabing, časování a pohyb rtů zůstávají 100 % zachovány
+
+POŽADAVKY:
+- Hra Higurashi When They Cry Hou – Ch.1 Onikakushi (Steam / MangaGamer / GOG)
+- Správně nainstalovaný 07th-Mod (https://07th-mod.com)
+
+JAK NAINSTALOVAT:
+1. Spusť soubor "Higurashi_Onikakushi_Cestina_Instalator.exe".
+2. Zkontroluj automaticky nalezenou složku se hrou (nebo ji vyber přes "Procházet...").
+3. Ověř, že obě světýlka "Hra Onikakushi" i "07th-Mod" svítí zeleně.
+   (Bez správně nainstalovaného 07th-Modu instalátor instalaci z bezpečnostních důvodů zruší.)
+4. Klikni na "Nainstalovat češtinu".
+5. Instalátor automaticky zazálohuje původní soubory a překompiluje české skripty.
+
+ODINSTALACE:
+Spusť znovu "Higurashi_Onikakushi_Cestina_Instalator.exe" a klikni na "Odinstalovat (originál)".

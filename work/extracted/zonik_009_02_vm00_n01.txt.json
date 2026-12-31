@@ -1,0 +1,74 @@
+{
+  "file": "zonik_009_02_vm00_n01.txt",
+  "has_bom": false,
+  "total_entries": 5,
+  "text_entries": 4,
+  "speaker_entries": 1,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        172,
+        205
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「さらに翌年。",
+      "en": "\"Then the next year.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        340,
+        363
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "綿流しの晩。",
+      "en": " The night of the Watanagashi.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        482,
+        514
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "今度は神社の神主が原因不明の奇病で急死した。",
+      "en": " The shrine's Shinto priest died suddenly from an unknown illness.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        649,
+        717
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "奥さんはその晩の内に沼に入水自殺した。」",
+      "en": " His wife drowned herself in the bog that night.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        850,
+        902
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

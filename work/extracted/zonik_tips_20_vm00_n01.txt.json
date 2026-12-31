@@ -1,0 +1,217 @@
+{
+  "file": "zonik_tips_20_vm00_n01.txt",
+  "has_bom": false,
+  "total_entries": 16,
+  "text_entries": 12,
+  "speaker_entries": 4,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Keiichi's mom",
+      "jp": "<color=#f5e6d3>圭一の母</color>",
+      "en": "<color=#f5e6d3>Keiichi's mom</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        116,
+        154
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Keiichi's mom",
+      "jp": "「なぁに、圭一。",
+      "en": "\"What's this, Keiichi?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        232,
+        257
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Keiichi's mom",
+      "jp": "こんなにたくさん！",
+      "en": " So many!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        321,
+        332
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Keiichi's mom",
+      "jp": "　全部違う種類にすることはないでしょ？！」",
+      "en": " There's no reason to get all the different kinds, is there!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        408,
+        473
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "　色とりどりのカップめんをどっさりとカートに載せたんだ。",
+      "en": "I flopped all the different colored cup noodle bowls into the cart.",
+      "flag": "Line_Normal",
+      "span": [
+        764,
+        833
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "speaker",
+      "speaker": "Keiichi's dad",
+      "jp": "<color=#f5e6d3>圭一の父</color>",
+      "en": "<color=#f5e6d3>Keiichi's dad</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        968,
+        1006
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Keiichi's dad",
+      "jp": "「圭一。",
+      "en": "\"Keiichi.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1080,
+        1092
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": "Keiichi's dad",
+      "jp": "箱売りしてるのにしなさい。安いから。」",
+      "en": " Buy them in the big case. It's cheaper.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1166,
+        1210
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "　親父が渋る。",
+      "en": "Dad faltered.",
+      "flag": "Line_Normal",
+      "span": [
+        1479,
+        1494
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "speaker",
+      "speaker": "Keiichi's mom",
+      "jp": "<color=#f5e6d3>圭一の母</color>",
+      "en": "<color=#f5e6d3>Keiichi's mom</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1629,
+        1667
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Keiichi's mom",
+      "jp": "「決められないならお母さんが決めちゃうわよ。」",
+      "en": "\"If you can't pick, then Mommy will pick for you.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1760,
+        1814
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そう急かされても困る…！",
+      "en": "You don't have to rush me...!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2090,
+        2121
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": null,
+      "jp": "　手早く目当てのラーメンの箱を探しに行く。",
+      "en": "I quickly search the cases of noodles for what I want.",
+      "flag": "Line_Normal",
+      "span": [
+        2404,
+        2460
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "speaker",
+      "speaker": "Keiichi's mom",
+      "jp": "<color=#f5e6d3>圭一の母</color>",
+      "en": "<color=#f5e6d3>Keiichi's mom</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2575,
+        2613
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": "Keiichi's mom",
+      "jp": "「豚骨ショウガ味、デカカップ？",
+      "en": "\"Pork -bone & Ginger, large cup?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2698,
+        2733
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": "Keiichi's mom",
+      "jp": "　ねぇ圭一、もう少し普通のにしない？」",
+      "en": " Hey, Keiichi, can't you get a more normal one?\"",
+      "flag": "Line_Normal",
+      "span": [
+        2807,
+        2858
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

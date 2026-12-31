@@ -1,0 +1,750 @@
+{
+  "file": "onik_tips_18.txt",
+  "has_bom": false,
+  "total_entries": 57,
+  "text_entries": 36,
+  "speaker_entries": 21,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        583,
+        612
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「最近、圭一くんの元気がないね。",
+      "en": "\"Keiichi-kun's been feeling down lately.",
+      "flag": "Line_Continue",
+      "span": [
+        756,
+        799
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "機嫌が悪いのかな。」",
+      "en": " Maybe he's in a bad mood.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        874,
+        904
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1718,
+        1747
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「うっひゃっひゃっひゃっひゃ！！」",
+      "en": "\"Uhyak hyak hyak hyak!!\"",
+      "flag": "Line_Normal",
+      "span": [
+        1892,
+        1920
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2146,
+        2175
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「……どう思う？」",
+      "en": "\"...What do you think?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2312,
+        2339
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2572,
+        2601
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「さーね。」",
+      "en": "\"Don't know.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2735,
+        2752
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2991,
+        3020
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「………。」",
+      "en": "\"...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3154,
+        3163
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3419,
+        3448
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「圭ちゃん、ひょっとして…。",
+      "en": "\"Could be that Kei-chan...",
+      "flag": "Line_Continue",
+      "span": [
+        3590,
+        3619
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "………かな？」",
+      "en": " Maybe...?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3691,
+        3705
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3945,
+        3974
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「……わかんない。」",
+      "en": "\"...I don't know.\"",
+      "flag": "Line_Normal",
+      "span": [
+        4112,
+        4134
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4286,
+        4315
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「あの日、圭ちゃんと車で話してたの、中年のでっぷりした男だったんでしょ？」",
+      "en": "\"That day, Kei-chan was in that car talking to some tubby middle-aged guy, right?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4480,
+        4566
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4803,
+        4832
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「うん。",
+      "en": "\"Yeah.",
+      "flag": "Line_Continue",
+      "span": [
+        4964,
+        4973
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "間違いない。」",
+      "en": " No mistake.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5044,
+        5060
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5315,
+        5344
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「大石のヤツ、圭ちゃんに何を吹き込んでるのかなぁ…。」",
+      "en": "\"That Ooishi, he probably fed him something fishy...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5499,
+        5556
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5806,
+        5835
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「真剣そうだったよ。",
+      "en": "\"He looked serious.",
+      "flag": "Line_Continue",
+      "span": [
+        5973,
+        5995
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "圭一くんは顔面蒼白だった。」",
+      "en": " Keiichi-kun's face was so pale.\"",
+      "flag": "Line_Normal",
+      "span": [
+        6074,
+        6110
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6256,
+        6285
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「………あのねぇ、",
+      "en": "\"You see...",
+      "flag": "Line_Continue",
+      "span": [
+        6422,
+        6436
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "レナはよく知らないだろうけど、",
+      "en": " You might not know this...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        6516,
+        6545
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "実はあいつ、オヤシロさまの使いなんだよ。」",
+      "en": " But he's actually the messenger of Oyashiro-sama.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6738,
+        6792
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7027,
+        7056
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「え？",
+      "en": "\"Huh?",
+      "flag": "Line_Continue",
+      "span": [
+        7187,
+        7195
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　何の話？」",
+      "en": " What do you mean?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7265,
+        7287
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7550,
+        7579
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「あいつが現れるとね、…必ず鬼隠しが起こるの。",
+      "en": "\"Whenever he shows up... someone is demoned away.",
+      "flag": "Line_Continue",
+      "span": [
+        7730,
+        7782
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "……本当だよ。」",
+      "en": " No lie...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7855,
+        7869
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8118,
+        8147
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「…………あれ？",
+      "en": "\"...Oh?",
+      "flag": "Line_Continue",
+      "span": [
+        8283,
+        8293
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　そうなの？」",
+      "en": " Is that so?\"",
+      "flag": "Line_Normal",
+      "span": [
+        8365,
+        8381
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8545,
+        8574
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「……一昨年、梨花ちゃんのお母さんが入水したでしょ？",
+      "en": "\"...The year before last, when Rika-chan's mom drowned, right?",
+      "flag": "Line_Continue",
+      "span": [
+        8728,
+        8793
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　その直前に大石が尋問してたんだよ。」",
+      "en": " Right before that, she was visited by Ooishi.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8877,
+        8927
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9186,
+        9215
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「………そう言えば、悟史くんが転校する前にもいたね。」",
+      "en": "\"...Now that you mention it, he was around before Satoshi-kun transferred out, too.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9370,
+        9458
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9711,
+        9740
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「転校〜？",
+      "en": "\"Transferred~?",
+      "flag": "Line_Continue",
+      "span": [
+        9873,
+        9890
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　あはははははは、レナはいいヤツだよなぁ。」",
+      "en": " Ahahahahahaha, you're so sweet, Rena.\"",
+      "flag": "Line_Normal",
+      "span": [
+        9977,
+        10019
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10178,
+        10207
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「で、今度は圭一くんの前に現れたんだ。",
+      "en": "\"So this time he's appeared before Keiichi-kun...",
+      "flag": "Line_Continue",
+      "span": [
+        10354,
+        10406
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "……じゃあ圭一くんも鬼隠しになっちゃう？」",
+      "en": " So Keiichi-kun is going to be demoned away too?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10492,
+        10544
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10799,
+        10828
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「……………………。」",
+      "en": "\"...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10967,
+        10976
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11230,
+        11259
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「……………………。」",
+      "en": "\"...\"",
+      "flag": "Line_Normal",
+      "span": [
+        11398,
+        11407
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "text",
+      "speaker": null,
+      "jp": "　沈黙の空白がじんわりと続く。",
+      "en": "An empty silence hung in the air.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11602,
+        11637
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "text",
+      "speaker": null,
+      "jp": "そしてふと途切れた。",
+      "en": " And then it was suddenly interrupted...",
+      "flag": "Line_Normal",
+      "span": [
+        11702,
+        11744
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…哄笑だった。",
+      "en": "By loud laughter...",
+      "flag": "Line_Normal",
+      "span": [
+        12448,
+        12469
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

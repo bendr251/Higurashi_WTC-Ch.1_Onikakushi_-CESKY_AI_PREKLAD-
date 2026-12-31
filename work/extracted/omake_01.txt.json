@@ -1,0 +1,4923 @@
+{
+  "file": "omake_01.txt",
+  "has_bom": false,
+  "total_entries": 378,
+  "text_entries": 248,
+  "speaker_entries": 130,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1120,
+        1149
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「この度は当サークル、０７ｔｈ　Ｅｘｐａｎｓｉｏｎのノベルゲーム、",
+      "en": "\"Thank you for buying Higurashi When They Cry ~Onikakushi~,",
+      "flag": "Line_Continue",
+      "span": [
+        1310,
+        1372
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "ひぐらしのなく頃に〜鬼隠し編〜をお買い上げ下さいまして、誠にありがとうございました！",
+      "en": " a visual novel by 07th Expansion!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1465,
+        1501
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　いかがだったでしょうか？",
+      "en": " How was it?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1627,
+        1641
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　ちょっぴりでもお楽しみいただけたなら幸いです。」",
+      "en": " If you enjoyed it, even a little bit, it would make me happy.\"",
+      "flag": "Line_Normal",
+      "span": [
+        1779,
+        1845
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2264,
+        2295
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「ちょっぴりも何も！",
+      "en": "\"Even a little bit is stretching it!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2433,
+        2472
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　あんなすごいバッドエンドで終わられたら、ぷんぷんでございますのことよー？！」",
+      "en": " That incredibly dark ending made me angry, you know?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2624,
+        2681
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3098,
+        3127
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「…ぷんぷんなのです。」",
+      "en": "\"...Made us angry.\"",
+      "flag": "Line_Normal",
+      "span": [
+        3267,
+        3290
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4120,
+        4151
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「そのプロローグが…こんな凄まじいバッドエンドでございますのー？」",
+      "en": "\"How could the prologue... have such an incredibly dark ending?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4312,
+        4380
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4843,
+        4872
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「うーん、でもそーゆうのってあるじゃん？",
+      "en": "\"Yeah, but doesn't that happen sometimes?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5020,
+        5064
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5591,
+        5620
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「異常事態の連続ですっかりわかんなくなっちゃったけど……オヤシロさまの祟りって、どういうものなのか。",
+      "en": "\"With one strange event happening after another, I got totally lost... what exactly is Oyashiro-sama's curse about?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        5798,
+        5916
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "いやそもそも、オヤシロさまって何なのか、あまり説明なかったからね。」",
+      "en": " Actually, what is Oyashiro-sama to begin with? They didn't explain it much.\"",
+      "flag": "Line_Normal",
+      "span": [
+        6063,
+        6143
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6459,
+        6488
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「…う〜ん、よくは聞いてないんだけど…。",
+      "en": "\"...Hmmmm, I haven't heard much about it.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        6636,
+        6680
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "……でも……なんか嫌ぁな予感。」",
+      "en": " But... I have kind of a bad feeling about it.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6809,
+        6859
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7270,
+        7299
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……またしても祟られそうな、嫌な物語です。」",
+      "en": "\"...It feels like it'll be another one of those scary stories where somebody gets cursed again.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7450,
+        7550
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7974,
+        8003
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「圭ちゃんも大変だねぇ〜！",
+      "en": "\"Tough luck for Kei-chan~!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        8144,
+        8173
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　今度はどんなタタリにやられるやら！」",
+      "en": " What kind of curse is he gonna get hit with this time?\"",
+      "flag": "Line_Normal",
+      "span": [
+        8305,
+        8364
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8680,
+        8711
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「でも、どんなお話になるのか楽しみでございますわね！」",
+      "en": "\"However, I am looking forward to seeing what kind of story it's going to be!\"",
+      "flag": "Line_Normal",
+      "span": [
+        8866,
+        8948
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9542,
+        9573
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「いやいやいやいや、遅れてすみませんねぇ。」",
+      "en": "\"Sorry for being late, my bad, my bad.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9724,
+        9767
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10148,
+        10181
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「やぁみんな！",
+      "en": "\"Hey everybody!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        10316,
+        10334
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　お疲れ様！」",
+      "en": " Good work today!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10454,
+        10475
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10982,
+        11011
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「お疲れ〜！！",
+      "en": "\"Same to you~!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11146,
+        11164
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　あれ？　圭ちゃんはー？」",
+      "en": " Huh? Where's Kei-chan?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11290,
+        11317
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11540,
+        11573
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「圭一くんはもう、次のシナリオの台本読みに行っちゃってるんだよ。",
+      "en": "\"Keiichi-kun is already off reading the script for the next chapter.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11733,
+        11804
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "主人公だから大変だね！」",
+      "en": " It must be hard being the main character!\"",
+      "flag": "Line_Normal",
+      "span": [
+        11929,
+        11975
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        12341,
+        12370
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「…あれー。",
+      "en": "\"...Huh...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        12504,
+        12517
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "…残念ですね。",
+      "en": " That's too bad.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        12637,
+        12655
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "ちょっとだけでも顔を出してくれればよかったのに。」",
+      "en": " He could have at least poked in to say hello.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12793,
+        12843
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        13748,
+        13781
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「しかし…圭一くんやレナちゃんなんか特にだけど、大変なお話だったねぇ！」",
+      "en": "\"In any case, that story really was a lot of trouble, especially for Keiichi-kun and Rena-chan!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13945,
+        14045
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        14482,
+        14513
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「大変も何も！　大々バッドエンドでございますわー！！」",
+      "en": "\"Trouble? That was the mother of all Bad Ends!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14668,
+        14719
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        15147,
+        15176
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "結局…圭一くんを襲ったのって、正体は何なんだろう……？",
+      "en": "\"I wonder... What was the identity of the thing that attacked Keiichi-kun?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15331,
+        15410
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        15800,
+        15833
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「祟りに見せかけておいて、実は人間の仕業…ってのが僕の推理なんだけどね。」",
+      "en": "\"My theory is that it was the work of people made to look like a curse.\"",
+      "flag": "Line_Normal",
+      "span": [
+        15998,
+        16074
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        16385,
+        16414
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……でも圭一は、最期に謎の電話をかけてきていましたのです。」",
+      "en": "\"...But Keiichi made that mysterious phone call at his demise.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16573,
+        16640
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        17064,
+        17093
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「うん。",
+      "en": "\"Yeah.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        17225,
+        17234
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "私もあの電話は変だと思ったね。",
+      "en": " I also thought that call was strange.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17362,
+        17402
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        17672,
+        17701
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　あの時点で圭ちゃんは犯人は人間だと確信してたはずなのにさ。」",
+      "en": "At that point, Kei-chan should have been certain that the culprits were people.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17802,
+        17885
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 57,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        18363,
+        18394
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 58,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「……おかしな電話でしたわよね。",
+      "en": "\"...That really was a strange phone call.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        18538,
+        18582
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 59,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "なんかオバケに追いかけられてる、みたいな。」",
+      "en": " It almost sounded like he was being chased by a ghost or something.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18717,
+        18789
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 60,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        19273,
+        19302
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 61,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あの電話だけだと…やっぱり犯人って人間じゃなくて、祟りなのかなって思っちゃうよね。」",
+      "en": "\"Just from that phone call... it really makes me think that it was the work of a curse after all.\"",
+      "flag": "Line_Normal",
+      "span": [
+        19473,
+        19575
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 62,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        19960,
+        19991
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 63,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「せっかくですから、意見を出してみようじゃありませんか。",
+      "en": "\"Since we're all here, why don't we all share our theories?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        20148,
+        20210
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 64,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "じゃー園崎さんから。」",
+      "en": " Let's start with Sonozaki-san.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        20335,
+        20370
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 65,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        20795,
+        20824
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 66,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「私は絶対に人間説！",
+      "en": "\"I absolutely believe it was people!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        20962,
+        21001
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 67,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        21224,
+        21253
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 68,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　雛見沢の怪しい昔語りかなんかになぞらえて、誰かが起こしてる人為的事件だと思うね！」",
+      "en": "I think it was a man-made incident that was just imitating the strange folklore floating around Hinamizawa!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        21423,
+        21534
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 69,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        22009,
+        22038
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 70,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「確かに。",
+      "en": "\"Certainly.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        22171,
+        22185
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 71,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "毎年、お祭りの日になると起こる連続怪死事件なんて、怪しいもんね。」",
+      "en": " Every year, on the day of the festival, for another link in the chain of mysterious deaths to happen certainly is suspicious.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22331,
+        22461
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 72,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        22855,
+        22884
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 73,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「その連続怪死って言うのも、何かの昔語りの再現なんだよ。きっと！」",
+      "en": "\"That so-called chain of mysterious deaths, it has to be somebody trying to reenact the folklore! Definitely!\"",
+      "flag": "Line_Normal",
+      "span": [
+        23045,
+        23159
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 74,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        23553,
+        23584
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 75,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「私はタタリだと思いましてよ！！",
+      "en": "\"I think it was the curse!!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        23728,
+        23758
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 76,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        23982,
+        24013
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 77,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　玄関で圭一さんが暴れたシーンとか、ラストの電話のシーンとかを見れば、人間が犯人では説明がつきませんもの。」",
+      "en": "Looking at the scene were Keiichi-san went berserk in the entryway, and the last scene with the phone call, those cannot be explained with a human culprit.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        24195,
+        24354
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 78,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        24761,
+        24790
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 79,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「そう言えばそうだよね…。",
+      "en": "\"When you say it that way...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        24931,
+        24962
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 80,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "とても人間の仕業とは思えないシーンだったし。」",
+      "en": " It really wasn't the type of scene that would make you think it was the work of an actual person.\"",
+      "flag": "Line_Normal",
+      "span": [
+        25098,
+        25200
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 81,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        25596,
+        25629
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 82,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「…うーん、僕はそれでも……人間が犯人だと思うねぇ。",
+      "en": "\"...Yeah, but even then... I still think it was a person who did it.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        25783,
+        25854
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 83,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        26076,
+        26109
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 84,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　あの玄関やラストのシーンは、追い詰められた圭一くんの、被害意識からの妄想じゃないかって思うんだ。」",
+      "en": "That last scene and the one with the entryway, I think that the stress must have driven him into paranoid delusions.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        26287,
+        26407
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 85,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        26807,
+        26838
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 86,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「む、難しい言葉を使われてもわかりませんわー！！」",
+      "en": "\"You aren't helping me to understand by using such complicated words!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        26991,
+        27066
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 87,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        27577,
+        27606
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 88,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……つまり、怖がりの圭一が見た幻だと言ってるのです。」",
+      "en": "\"...In other words, Keiichi was so scared that he was imagining things.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        27762,
+        27838
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 89,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        28061,
+        28092
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 90,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「じゃじゃ、じゃああのシーンの正体は…、圭一の後ろにいた謎の気配は何なんですのー？！」",
+      "en": "\"Then, then, thennnnn... what was the meaning behind that scene...? What exactly was that mysterious presence behind Keiichi!?\"",
+      "flag": "Line_Normal",
+      "span": [
+        28263,
+        28394
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 91,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        28728,
+        28757
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 92,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「引っ掛けだよ。ヒッカケ。」",
+      "en": "\"A red herring. R-e-d H-e-r-r-i-n-g.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        28899,
+        28940
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 93,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        29438,
+        29467
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 94,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「魅ぃちゃん、引っ掛けってどうゆう意味？」",
+      "en": "\"Mii-chan, what do you mean by a red herring?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        29616,
+        29666
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 95,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        29889,
+        29918
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 96,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「富竹のおじさまが言うようにさ、あのシーンは追い詰められた圭ちゃんの被害妄想のシーンなんだよ。",
+      "en": "\"Like old man Tomitake here said, that scene was the result of Kei-chan having a stress-induced delusion from being mentally cornered.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        30093,
+        30230
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 97,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        30452,
+        30481
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 98,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　それを濃密に描くことで、プレイヤーに祟りだと思わせようとする演出なんだよ。",
+      "en": "The overly graphic depiction was a ploy to make the player think it was a curse.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        30647,
+        30729
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 99,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "だから引っ掛けってワケ！」",
+      "en": " That's why it was a red herring!\"",
+      "flag": "Line_Normal",
+      "span": [
+        30855,
+        30892
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 100,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        31243,
+        31274
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 101,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「そ、それを言われると……むむむー……でもでも………。」",
+      "en": "\"Wh-When you say it like that... hmmmmmm... but, but...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        31430,
+        31490
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 102,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        31883,
+        31916
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 103,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「ははは、まぁそういう可能性もあるってことだよ。」",
+      "en": "\"Hahaha, well it just means that there's that possibility.\"",
+      "flag": "Line_Normal",
+      "span": [
+        32069,
+        32132
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 104,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        32497,
+        32526
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 105,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「だとすると…犯人は複数で村ぐるみって言う、劇中の大石さんの推理は正しいのかな？",
+      "en": "\"In that case... the theory that Ooishi-san proposed during the story that it was a conspiracy by the villagers was correct?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        32694,
+        32821
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 106,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        33044,
+        33073
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 107,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　当の本人の大石さんはどう思いますか？」",
+      "en": "What does the man himself have to say about that?\"",
+      "flag": "Line_Normal",
+      "span": [
+        33221,
+        33274
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 108,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        33626,
+        33657
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 109,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「私ですか？",
+      "en": "\"Me?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        33792,
+        33799
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 110,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　なっはっはっは……。",
+      "en": " Ahahaha...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        33924,
+        33937
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 111,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "……うーん。",
+      "en": " Hmmm...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        34057,
+        34067
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 112,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "悩みますねぇ。」",
+      "en": " It makes you think, eh?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        34189,
+        34217
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 113,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        34616,
+        34649
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 114,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「あれ？",
+      "en": "\"Huh?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        34781,
+        34789
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 115,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　僕はてっきり、大石さんは人間説だと思ってましたけど。」",
+      "en": " I totally thought that Ooishi-san would be behind the 'people' explanation.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        34930,
+        35010
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 116,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        35413,
+        35444
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 117,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「……劇中の私は犯人は人間だと断じてますが、人間が犯人だとすると、いろいろ不可解なことが多いんですよ。」",
+      "en": "\"...During the story, I said it was definitely the work of people. But if a person really was to blame, that leaves a lot of loose ends.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        35625,
+        35766
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 118,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        36148,
+        36177
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 119,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「例えばどんな？",
+      "en": "\"Like what?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        36313,
+        36327
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 120,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　大石刑事さんの推理をお聞かせてください…！」",
+      "en": " Let us hear what Detective Ooishi-san's theory is!\"",
+      "flag": "Line_Normal",
+      "span": [
+        36463,
+        36518
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 121,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        36708,
+        36739
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 122,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「まず人間が犯人だとすると、絶対に動機が必要なんです。",
+      "en": "\"First of all, if a human is the culprit, then there has to be a motive...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        36895,
+        36972
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 123,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…こういうことをして誰が得をするのか、ってことなんです。」",
+      "en": " In other words, somebody has to gain something from it.\"",
+      "flag": "Line_Normal",
+      "span": [
+        37115,
+        37175
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 124,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        37556,
+        37585
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 125,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「つまりおじさま、人間が犯人なら、連続怪死事件を起こすことによって、誰かが得をしなくちゃいけない、ってこと？」",
+      "en": "\"So what you mean is, if this was the work of people, there would have to be something gained from causing the chain of mysterious deaths?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        37768,
+        37911
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 126,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        38343,
+        38374
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 127,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「そういうことです。",
+      "en": "\"Exactly.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        38513,
+        38525
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 128,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "ダム開発の関係者が死ぬ内は利害も感じられましたが、近年の犠牲者はそれとも無縁です。",
+      "en": " I felt that somebody could have benefited from the deaths of people related to the dam development, but the recent victims weren't related to that at all.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        38680,
+        38837
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 129,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        39059,
+        39090
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 130,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　…第一、前原さんを殺して誰が得をすると言うんです？」",
+      "en": "...First off, who benefits from killing Maebara-san?\"",
+      "flag": "Line_Normal",
+      "span": [
+        39246,
+        39302
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 131,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        39690,
+        39723
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 132,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「なるほど。",
+      "en": "\"I see.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        39857,
+        39867
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 133,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "…そう言われると…僕も弱いな……。」",
+      "en": " If you say it like that, my case is kind of weak too...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        39998,
+        40058
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 134,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        40469,
+        40500
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 135,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「だってお金とかも盗られてないんですもの。",
+      "en": "\"I mean, none of your money was stolen.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        40649,
+        40691
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 136,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "人間が犯人なわけありませんわー！」",
+      "en": " There's no way it was human culprits!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        40821,
+        40863
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 137,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        41373,
+        41402
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 138,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「でも、そうとばかりは限らないんじゃない？",
+      "en": "\"But that's not everything there is to it, right?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        41551,
+        41603
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 139,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        41826,
+        41855
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 140,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　さっき魅ぃちゃんが言ったように、何かの昔語りの再現そのものに意味があるんだとしたら……。」",
+      "en": "Like Mii-chan just said, there might have been some sort of reason for them to reenact the folklore...\"",
+      "flag": "Line_Normal",
+      "span": [
+        42029,
+        42135
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 141,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        42524,
+        42553
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 142,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「そーゆーこと。",
+      "en": "\"Exactly!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        42689,
+        42701
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 143,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "これは営利殺人じゃないんだよ。",
+      "en": " This wasn't a murder where you consider the typical motives.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        42829,
+        42892
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 144,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "きっとこれは…村の血塗られた歴史を再現するための………何らかの儀式的殺人じゃないかなって思うわけ！」",
+      "en": " It makes me think that this was most likely... some sort of ritualistic murder to reenact the blood-stained history of the village!\"",
+      "flag": "Line_Normal",
+      "span": [
+        43055,
+        43191
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 145,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        43482,
+        43511
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 146,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……では聞きますですが、それを再現すると誰か得をするのですか…？」",
+      "en": "\"...So I'll ask the question of the hour, who gains from this reenactment...?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        43673,
+        43755
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 147,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        44263,
+        44296
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 148,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「得をするんじゃなくて…もっと心理的なもの。",
+      "en": "\"It's not about simple benefit... it's a more psychological reason.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        44446,
+        44516
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 149,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "……僕は……何かの復讐じゃないかと思うね。",
+      "en": " I think... that maybe this was an act of revenge.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        44650,
+        44702
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 150,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "土着的な何か。",
+      "en": " Something native to the region...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        44822,
+        44858
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 151,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "…今回のシナリオでは語られなかった因縁だよ！」",
+      "en": " Some connection not touched on this time around!\"",
+      "flag": "Line_Normal",
+      "span": [
+        44994,
+        45047
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 152,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        45783,
+        45812
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 153,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「じゃー何。大石さんはまさか、祟り派なわけ？！」",
+      "en": "\"Then what is it? It couldn't be that you're leaning towards the 'curse' explanation, Ooishi-san?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        45964,
+        46066
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 154,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        46592,
+        46623
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 155,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「そうですわそうですわ！！",
+      "en": "\"That's right, that's right!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        46764,
+        46796
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 156,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　刑事役の大石さんが言うんですもの！",
+      "en": " The man playing the detective said so!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        46927,
+        46968
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 157,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　タタリに決まってますわー！！」",
+      "en": " It's decided! It was a curse!!\"",
+      "flag": "Line_Normal",
+      "span": [
+        47097,
+        47132
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 158,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        47516,
+        47547
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 159,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「劇中で前原さんが言うように、オヤシロさまが竜宮さんや園崎さんに乗り移って悪さをしている…って考えると",
+      "en": "\"If, as Maebara-san said during the story, it was the case that Oyashiro-sama possessed Ryuugu-san and Sonozaki-san and committed those acts... ",
+      "flag": "Line_WaitForInput",
+      "span": [
+        47727,
+        47874
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 160,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "……一番つじつまが合うんです。",
+      "en": "That would fit the evidence the most.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        48003,
+        48042
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 161,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "残念ながら。」",
+      "en": " As much as I hate to say it.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        48163,
+        48196
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 162,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        48637,
+        48666
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 163,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「えっと……実はレナも大石さんと同じ意見なの。",
+      "en": "\"Ummm... Actually, I'm of the same opinion as Ooishi-san.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        48817,
+        48877
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 164,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "…あんなにやさしかったレナや魅ぃちゃんが突然おかしくなるなんて、そうじゃなきゃ説明つかないもの。」",
+      "en": " I can't come up with any other explanation for the normally-kind Rena and Mii-chan to suddenly start acting strange like that.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        49039,
+        49170
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 165,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        49655,
+        49684
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 166,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「……そこは",
+      "en": "\"...About that",
+      "flag": "Line_Continue",
+      "span": [
+        49818,
+        49835
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 167,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "………",
+      "en": "...",
+      "flag": "Line_Continue",
+      "span": [
+        49929,
+        49934
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 168,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "魅音の私が言うのも変だけど…、やっぱり私なんだと思う。」",
+      "en": " It may sound strange coming from the person herself, but I think that I, Mion, did it.\"",
+      "flag": "Line_Normal",
+      "span": [
+        50054,
+        50145
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 169,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        50500,
+        50529
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 170,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……魅ぃの話の意味がわかりにくいのですよ。",
+      "en": "\"...I don't get what Mii is saying.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        50679,
+        50717
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 171,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "説明がほしいのです。」",
+      "en": " I'd like an explanation.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        50841,
+        50870
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 172,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        51265,
+        51294
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 173,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「あ、ごめん。",
+      "en": "\"Oh, sorry.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        51429,
+        51443
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 174,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "…つまりさ。",
+      "en": " In other words...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        51562,
+        51582
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 175,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "これってすっごく残酷な話なんじゃないかって思うんだよ。」",
+      "en": " I think this may end up being a really cruel story.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        51723,
+        51779
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 176,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        52248,
+        52277
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 177,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「え、……何、魅ぃちゃん。",
+      "en": "\"Huh... Wait, Mii-chan...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        52418,
+        52446
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 178,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "…それってひょっとして……。」",
+      "en": " You don't mean...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        52574,
+        52596
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 179,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        53099,
+        53132
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 180,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「突き詰めるとそうなるのかな。",
+      "en": "\"Taking the human culprit theory to its logical conclusion, that's how it would seem...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        53275,
+        53365
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 181,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "…僕もちょっと疑ってる。」",
+      "en": " I also have my suspicions.\"",
+      "flag": "Line_Normal",
+      "span": [
+        53491,
+        53522
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 182,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        53905,
+        53936
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 183,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「つまり、竜宮さんも園崎さんも、実は本当にああいう性格で、引っ越してきたばかりの前原さんを騙している悪魔なんだ、と。",
+      "en": "\"In other words, Ryuugu-san and Sonozaki-san both actually had those personalities to begin with, and were merely deceiving Maebara-san...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        54123,
+        54264
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 184,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…こういうわけですか？」",
+      "en": " Am I right?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        54390,
+        54406
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 185,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        54799,
+        54830
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 186,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「そんなの嫌ですわーーー！！！！",
+      "en": "\"I don't like that at all!!!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        54974,
+        55006
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 187,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　わぁあぁああぁああぁああん！！！",
+      "en": " Waaaaaaaaaaaaaa!!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        55342,
+        55363
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 188,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　これは全部祟りの仕業なんですのよー！",
+      "en": " This is all the curse's fault!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        55495,
+        55528
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 189,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　レナさんも魅音さんもみんなやさしい、いい人がいいのですのーーー！！！！」",
+      "en": " Rena-san and Mion-san and everybody else are all kind, nice people!!!!\"",
+      "flag": "Line_Normal",
+      "span": [
+        55678,
+        55753
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 190,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        56154,
+        56183
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 191,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「れ、レナもそうだな！",
+      "en": "\"I-I think that too!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        56322,
+        56345
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 192,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　レナや魅音ちゃんって本当にいい人なんだって思う。",
+      "en": " I think that Rena and Mion-chan are really good people at heart.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        56483,
+        56550
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 193,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "…きっと劇中で出てきた厳しいシーンは、何かに取り憑かれてたんだって思うの。」",
+      "en": " ...I think that during the story, they must have been possessed by something.\"",
+      "flag": "Line_Normal",
+      "span": [
+        56701,
+        56783
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 194,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        57185,
+        57214
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 195,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「レナも祟り派か。",
+      "en": "\"So Rena also thinks it was a curse.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        57351,
+        57390
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 196,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "じゃー祟り派の皆さんにお聞きしますけどさ。",
+      "en": " Then let me ask everybody who thinks it was a curse...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        57524,
+        57581
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 197,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "…祟りが起こるからにはそれなりの理由があるんでしょ？",
+      "en": " There has to be a reason for a curse, right?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        57720,
+        57767
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 198,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　無差別に祟るとは思えないなー。",
+      "en": " It doesn't make sense for a curse to just indiscriminately befall someone. ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        57896,
+        57974
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 199,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        58083,
+        58112
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 200,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "そこんとこ説明できるの？」",
+      "en": "Can somebody explain that?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        58253,
+        58283
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 201,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        58689,
+        58720
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 202,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「祟りは祟りですもの！！",
+      "en": "\"A curse is a curse!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        58860,
+        58883
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 203,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　人間の考えでは想像もつきませんわー！」",
+      "en": " Human logic won't get us anywhere!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        59016,
+        59055
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 204,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        59610,
+        59643
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 205,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「あはは、沙都子ちゃん。",
+      "en": "\"Ahaha, Satoko-chan.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        59783,
+        59806
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 206,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "擬人化された神さまという存在は、結局は人間の生み出したものなんだよ。",
+      "en": " A personified deity is, in the end, nothing more than the creation of people.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        59953,
+        60033
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 207,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "だからその考え方も、人間に理解できるようにできてる。",
+      "en": " That's why their method of thinking is also understandable to humans.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        60172,
+        60244
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 208,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "…ギリシャ神話の神様を見てごらんよ。",
+      "en": " Just take a look at the Greek Pantheon. ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        60375,
+        60418
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 209,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        60527,
+        60560
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 210,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "泣いたり怒ったり嫉妬したり…とにかく人間的なんだよ。」",
+      "en": "They cry, get angry, get jealous... basically, they're just like humans.\"",
+      "flag": "Line_Normal",
+      "span": [
+        60715,
+        60791
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 211,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        61118,
+        61147
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 212,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「えっと…、つまり、オヤシロさまもまた、人間同様に何らかの利害に基づいて祟りをしている、ということですか？」",
+      "en": "\"Uhh... So what you're saying is that Oyashiro-sama is cursing people with some benefit in mind?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        61329,
+        61430
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 213,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        61653,
+        61686
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 214,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「変な言い方になっちゃったけど、つまりはそういうこと。」",
+      "en": "\"That's an odd way of putting it, but basically, yes.\"",
+      "flag": "Line_Normal",
+      "span": [
+        61842,
+        61900
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 215,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        62298,
+        62329
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 216,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「……触らぬ神に祟りなしって言いますからねぇ。",
+      "en": "\"That's why they say: Far from Jupiter, far from his thunder.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        62481,
+        62545
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 217,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "なっはっは、一理あります。」",
+      "en": " Ahaha, you do have a point.\"",
+      "flag": "Line_Normal",
+      "span": [
+        62673,
+        62705
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 218,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        63038,
+        63067
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 219,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……つまり、オヤシロさまにせよ、人間にせよ、何か理由があるはず、ということなのです。」",
+      "en": "\"...Basically, it doesn't matter if it's Oyashiro-sama, or humans, there has to be a reason.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        63239,
+        63336
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 220,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        63738,
+        63769
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 221,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「でも梨花？",
+      "en": "\"But Rika,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        63903,
+        63916
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 222,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　その理由がはっきりしないなら…どうなりますの？」",
+      "en": " what if that reason isn't clear?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        64054,
+        64091
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 223,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        64471,
+        64500
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 224,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……つまりは、わかんないということなのです。」",
+      "en": "\"...I don't know.\"",
+      "flag": "Line_Normal",
+      "span": [
+        64652,
+        64674
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 225,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        65041,
+        65070
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 226,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あははははは！",
+      "en": "\"Ahahahahaha!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        65206,
+        65222
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 227,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　そうだね。",
+      "en": " That's right.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        65341,
+        65357
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 228,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "まだプロローグだもんね。",
+      "en": " This is still just the prologue.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        65482,
+        65517
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 229,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "明かされていないことがたくさんあるだろうし。」",
+      "en": " There's still a lot of stuff that hasn't been revealed yet.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        65653,
+        65717
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 230,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        66111,
+        66144
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 231,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「そうだね。",
+      "en": "\"Yeah.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        66278,
+        66287
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 232,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "現時点ではこれ以上の推理は難しいねぇ。」",
+      "en": " It's hard to come up with any more theories at this point.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        66420,
+        66483
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 233,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        66945,
+        66974
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 234,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「いーや！",
+      "en": "\"Nooo!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        67107,
+        67116
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 235,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　白黒付けないと納得できないね！」",
+      "en": " I won't be satisfied until this is all made clear!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        67246,
+        67301
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 236,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        67760,
+        67791
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 237,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「魅音さんもこだわりますのね。」",
+      "en": "\"Mion-san seems rather particular about this.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        67935,
+        67985
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 238,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        68384,
+        68413
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 239,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「あははは！",
+      "en": "\"Ahahaha!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        68547,
+        68559
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 240,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　限られた状況で最大限に推理する！！",
+      "en": " We'll just make the best with what we know!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        68690,
+        68737
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 241,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　ちょっぴり部活感覚で面白いでしょ？」",
+      "en": " Doesn't this feel interesting? Like the club a little bit?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        68869,
+        68932
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 242,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        69306,
+        69335
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 243,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あ、うん！",
+      "en": "\"Ah, yeah!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        69469,
+        69482
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 244,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　そう考えれば面白いかも！」",
+      "en": " If you put it that way, it does seem interesting!\"",
+      "flag": "Line_Normal",
+      "span": [
+        69609,
+        69663
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 245,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        70057,
+        70088
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 246,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「じゃあ、整理してみましょうか。",
+      "en": "\"Well then, let's summarize.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        70233,
+        70264
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 247,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "えーと、私は祟り派です。",
+      "en": " Let's see, I think it was a curse.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        70390,
+        70427
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 248,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "富竹くんは人間派でしたよね？」",
+      "en": " Tomitake-kun thinks it was people, right?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        70556,
+        70602
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 249,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        70993,
+        71026
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 250,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「えぇ。",
+      "en": "\"Yeah.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        71158,
+        71167
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 251,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "僕は人間が犯人ってことで行きます。」",
+      "en": " I'll go with it being people.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        71298,
+        71332
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 252,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        71864,
+        71893
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 253,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「私も人間犯人説！",
+      "en": "\"I also agree with the 'people' explanation!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        72030,
+        72077
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 254,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　もちろん、祟りというファンタジーは嫌いじゃないよ？",
+      "en": " That's not to say I hate such fantastic things like curses.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        72216,
+        72278
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 255,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　だけど今回の事件に限っては、祟りの線は薄いねー。」",
+      "en": " But in this particular case, the connection to a curse is a little weak~.\"",
+      "flag": "Line_Normal",
+      "span": [
+        72417,
+        72495
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 256,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        72837,
+        72868
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 257,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「人間派が２人出ましたね。",
+      "en": "\"Two for the 'people' explanation then.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        73010,
+        73052
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 258,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "竜宮さんは祟り派でしたよね？」",
+      "en": " Ryuugu-san was on the 'curse' side of things, right?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        73181,
+        73238
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 259,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        73628,
+        73657
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 260,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「はい。",
+      "en": "\"Yup.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        73789,
+        73797
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 261,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "レナと沙都子ちゃんは祟り派です。",
+      "en": " Satoko-chan and I believe it was a curse.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        73926,
+        73970
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 262,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "ねー？」",
+      "en": " Right~?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        74087,
+        74099
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 263,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        74544,
+        74575
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 264,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「えぇ！",
+      "en": "\"Yeah!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        74707,
+        74716
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 265,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　祟り派ですわよ！",
+      "en": " I think it was a curse!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        74927,
+        74953
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 266,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　レナさんや魅音さんのことを悪魔みたいに言う人の方がよっぽど祟りにあうべきですの！！」",
+      "en": " People who say that Rena-san and Mion-san were evil to begin with are more befitting of a curse!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        75109,
+        75211
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 267,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        75736,
+        75765
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 268,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「そりゃまー、",
+      "en": "\"Well...",
+      "flag": "Line_Continue",
+      "span": [
+        75900,
+        75911
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 269,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "私も自分のキャラがそんな悪魔みたいなヤツだとは思いたくないけどさ。",
+      "en": " I don't want to believe that my own personality was that twisted.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        76095,
+        76163
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 270,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "……部活モードの時にはクールでなきゃ！",
+      "en": " But I have to keep a cool head when I'm in Club Mode!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        76295,
+        76351
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 271,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　感情論だけで選ぶと大ヤケドするよ〜？」",
+      "en": " If I base my choice on just emotion, I'll regret it, you know~?\"",
+      "flag": "Line_Normal",
+      "span": [
+        76484,
+        76552
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 272,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        76891,
+        76922
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 273,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「まぁまぁ。",
+      "en": "\"Well now...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        77057,
+        77072
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 274,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "どっちを選んだっていいじゃあないですか。」",
+      "en": " It doesn't really matter which side you pick, does it?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        77207,
+        77266
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 275,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        77661,
+        77690
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 276,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あれ？　梨花ちゃんがまだだね。",
+      "en": "\"Huh? Rika-chan hasn't said anything yet.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        77834,
+        77878
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 277,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "どっちだと思う？」",
+      "en": " What do you think?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        78000,
+        78023
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 278,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        78493,
+        78522
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 279,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「………ボクはオヤシロさまが悪い神様だとは思わないですよ。」",
+      "en": "\"...I don't think that Oyashiro-sama is a bad god.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        78680,
+        78735
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 280,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        78958,
+        78991
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 281,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「あれ、面白い意見だね。」",
+      "en": "\"Huh, that's an interesting opinion.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        79132,
+        79173
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 282,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        79450,
+        79479
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 283,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……祟ってばかりの悪い神様なら、祀るのは嫌なのです。",
+      "en": "\"...I don't want to worship some bad god that just curses people.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        79634,
+        79702
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 284,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "ボクは祟るより、ご利益のある神さまの方が好きなのですよ。」",
+      "en": " I'd like a generous god more than one that curses.\"",
+      "flag": "Line_Normal",
+      "span": [
+        79844,
+        79899
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 285,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        80262,
+        80291
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 286,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「そっか、梨花ちゃんって巫女さんをやってるんだよね…！",
+      "en": "\"That's right, Rika-chan is a shrine maiden...!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        80446,
+        80496
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 287,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　うん。いい意見。」",
+      "en": " Yup. Good opinion.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        80619,
+        80642
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 288,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        81048,
+        81077
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 289,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「じゃあ何？",
+      "en": "\"Then what?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        81211,
+        81225
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 290,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　梨花ちゃんはオヤシロさまじゃないって思うなら、",
+      "en": " If Rika-chan doesn't believe that it was Oyashiro-sama...",
+      "flag": "Line_Continue",
+      "span": [
+        81362,
+        81422
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 291,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "…やっぱ犯人は人間って思うわけ？！」",
+      "en": " then do you think the perpetrators were human after all!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        81591,
+        81653
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 292,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        82024,
+        82053
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 293,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……そういうことにしますのです☆」",
+      "en": "\"...We'll just go with that.☆\"",
+      "flag": "Line_Normal",
+      "span": [
+        82199,
+        82233
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 294,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        82636,
+        82667
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 295,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「ありゃまぁ。",
+      "en": "\"Well now...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        82803,
+        82818
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 296,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…票がざっくり分かれましたねぇ！",
+      "en": " That means the votes are split right down the middle!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        82948,
+        83004
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 297,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　祟り派と人間派で半々ですか。」",
+      "en": " So half of us think it was a curse, and half of us think it was people?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        83134,
+        83210
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 298,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        83648,
+        83681
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 299,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「レナちゃん、参考まででいいんだけどさ。",
+      "en": "\"Rena-chan, just for reference,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        83771,
+        83805
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 300,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　β版までをプレイしてくれたテストプレイヤーさんたちの感想ではどんな感じなんだい？」",
+      "en": " what did the test players who played the beta version think?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        83902,
+        83967
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 301,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        84429,
+        84458
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 302,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「えっとー。",
+      "en": "\"Hmmm.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        84534,
+        84543
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 303,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "うん。",
+      "en": " Yeah.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        84601,
+        84609
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 304,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "人間派がとっても多かったの！」",
+      "en": " There were a lot more players who believed in the 'people' explanation!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        84679,
+        84755
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 305,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        85227,
+        85256
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 306,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「ほらほら見たことか！",
+      "en": "\"See, see, right there!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        85337,
+        85363
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 307,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　冷静な百戦錬磨の同志諸兄はよく見てるよ！」",
+      "en": " Our veteran comrades are cool, collected, and very observant!\"",
+      "flag": "Line_Normal",
+      "span": [
+        85440,
+        85506
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 308,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        85849,
+        85878
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 309,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……でも、β版は途中までしかできてませんでしたです。」",
+      "en": "\"...But the beta version only finished partway through the story.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        85976,
+        86046
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 310,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        86468,
+        86497
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 311,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「そうね。",
+      "en": "\"That's right.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        86572,
+        86589
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 312,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "β版をプレイしてくれた方も、最後まで通して見てみたら、また意見が変わってるかもしれないね。」",
+      "en": " Even the people who played the beta might change their minds if they got through to the very end.\"",
+      "flag": "Line_Normal",
+      "span": [
+        86690,
+        86792
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 313,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        87214,
+        87243
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 314,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「どうすんのさ。",
+      "en": "\"What should we do then?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        87379,
+        87406
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 315,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "これじゃ意見は半々。",
+      "en": " This means that the opinions are still split.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        87529,
+        87577
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 316,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "決着が着かなくて面白くないよね！」",
+      "en": " It's no fun if we don't settle this!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        87707,
+        87748
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 317,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        88158,
+        88191
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 318,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「裁判官が奇数なのは、つまりそういうことだからねぇ。",
+      "en": "\"We need there to be an odd number of judges, in other words:",
+      "flag": "Line_WaitForInput",
+      "span": [
+        88345,
+        88409
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 319,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "あとひとり意見がほしいなぁ！」",
+      "en": " We need one more opinion!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        88537,
+        88567
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 320,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        89040,
+        89069
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 321,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あ、ならちょうどいいかな。",
+      "en": "\"Ah, perfect timing then.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        89211,
+        89239
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 322,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "圭一くん本人に聞いてみない？",
+      "en": " Why don't we ask Keiichi-kun himself?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        89366,
+        89406
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 323,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　電話で！」",
+      "en": " Let's call him!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        89525,
+        89545
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 324,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        90006,
+        90035
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 325,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……祟り殺された本人の意見は貴重ですよ。」",
+      "en": "\"...The opinion of the victim himself is very valuable.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        90185,
+        90245
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 326,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        90624,
+        90655
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 327,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「そうと決まればさっそく電話ですわー！！！」",
+      "en": "\"Since that's decided, it's time for the phone!\"",
+      "flag": "Line_Normal",
+      "span": [
+        90805,
+        90857
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 328,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        91276,
+        91305
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 329,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「もしもし圭一くん？",
+      "en": "\"Hello, Keiichi-kun?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        91443,
+        91466
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 330,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　レナでーす。",
+      "en": " It's Rena.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        91586,
+        91599
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 331,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "今、お仕事お忙しいですか？」",
+      "en": " Are you busy with work right now?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        91726,
+        91764
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 332,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        91987,
+        92019
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 333,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「あー忙しいぞー。",
+      "en": "\"Yeah, really busy.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        92156,
+        92178
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 334,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "シナリオが一本終わって一休みって思ってたら、すぐに次のシナリオだもんなー！！」",
+      "en": " Just when I thought I'd get a break because the chapter's over, it's already time for the next one!\"",
+      "flag": "Line_Normal",
+      "span": [
+        92330,
+        92434
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 335,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        92770,
+        92799
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 336,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「圭ちゃん、どんな感じ？",
+      "en": "\"How's Kei-chan?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        92939,
+        92958
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 337,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　忙しいって？」",
+      "en": " Busy?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        93079,
+        93089
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 338,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        93514,
+        93543
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 339,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「うん。",
+      "en": "\"Yeah.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        93675,
+        93684
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 340,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "スネてる。」",
+      "en": " He's moping.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        93803,
+        93820
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 341,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        94043,
+        94075
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 342,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「聞こえてるぞこらー！！",
+      "en": "\"I can hear you, you know!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        94215,
+        94245
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 343,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　お前らは打ち上げ会でいいよなー！",
+      "en": " It must be nice having a wrap-up party!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        94375,
+        94417
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 344,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　俺も出たかったー！！！」",
+      "en": " I wanted to go too!!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        94543,
+        94569
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 345,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        95531,
+        95560
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 346,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あ、それでごめんね圭一くん。",
+      "en": "\"Ah, sorry about that, Keiichi-kun.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        95703,
+        95741
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 347,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "…今回のシナリオでね、",
+      "en": " Anyways, during the current chapter,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        95865,
+        95904
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 348,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "圭一くん、",
+      "en": " Keiichi-kun,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        96022,
+        96037
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 349,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "その",
+      "en": " didn't you",
+      "flag": "Line_Continue",
+      "span": [
+        96152,
+        96165
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 350,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "………",
+      "en": "...",
+      "flag": "Line_Continue",
+      "span": [
+        96259,
+        96264
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 351,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "死んじゃったじゃない？",
+      "en": " die?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        96367,
+        96374
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 352,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　犯人は誰だろうねって、そういう話をしてるの。」",
+      "en": " We were just talking about who the culprit might be.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        96511,
+        96568
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 353,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        97068,
+        97097
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 354,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「つまりさ、圭ちゃんを殺したのは人間か、オヤシロさまの祟りかってことで意見が分かれちゃってるのよー。」",
+      "en": "\"Basically, we're deadlocked on whether it was people or Oyashiro-sama's curse that killed you.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        97276,
+        97376
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 355,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        97599,
+        97628
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 356,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「本当にごめんね！",
+      "en": "\"I'm really sorry!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        97765,
+        97786
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 357,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　台本読みで忙しいところ…。",
+      "en": " Even though you're busy reviewing the script...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        97913,
+        97963
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 358,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "圭一くんはどっちだと思うかな？」",
+      "en": " Keiichi-kun, which do you think it was?\"",
+      "flag": "Line_Normal",
+      "span": [
+        98092,
+        98136
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 359,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        98280,
+        98312
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 360,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「そんなの決まってんじゃねーかー！！」",
+      "en": "\"That's obvious, isn't it?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        98459,
+        98490
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 361,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        98713,
+        98742
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 362,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「どっち？」",
+      "en": "\"Which?\"",
+      "flag": "Line_Normal",
+      "span": [
+        98876,
+        98888
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 363,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        99197,
+        99229
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 364,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「どっちなんてもんじゃねーよ！！",
+      "en": "\"Isn't it both of them!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        99373,
+        99400
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 365,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　村の怪しげなヤツらに狙われて、さらにオヤシロさまとかいう怪しいのに祟られて！！！",
+      "en": " Targeted by suspicious people from the village, and then cursed by some strange Oyashiro-sama on top of that!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        99554,
+        99666
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 366,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　人間も祟りも全部！！！",
+      "en": " It's both humans and a curse!!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        99791,
+        99825
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 367,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　これはなにかの嫌がらせかーー！！！！」",
+      "en": " Everybody's just picking on me!!!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        99958,
+        99997
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 368,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        100437,
+        100466
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 369,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「………かわいそかわいそです。",
+      "en": "\"...So very, very, pitiful.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        100609,
+        100639
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 370,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "今度、頭をなでなでしてあげますですよ。」",
+      "en": " Next time, I'll give you a good patting on the head.\"",
+      "flag": "Line_Normal",
+      "span": [
+        100772,
+        100829
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 371,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        101325,
+        101358
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 372,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「結局、意見がわかれちゃったねぇ。」",
+      "en": "\"In the end, the opinion's still split, huh.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        101504,
+        101553
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 373,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        101969,
+        102000
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 374,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「私ももう一度考え直してみます。",
+      "en": "\"I'll think this over again.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        102145,
+        102176
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 375,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "見落としがあるかもしれませんので。」",
+      "en": " We might have missed something.\"",
+      "flag": "Line_Normal",
+      "span": [
+        102308,
+        102344
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 376,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        102700,
+        102729
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 377,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「それでは引き続き、「ひぐらしのなく頃に粋」をお楽しみ下さいね！」",
+      "en": "\"Well then, please look forward to the next release, 'Higurashi When They Cry ~Watanagashi~'!\"",
+      "flag": "Line_Normal",
+      "span": [
+        102890,
+        102988
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

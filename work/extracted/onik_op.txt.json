@@ -1,0 +1,750 @@
+{
+  "file": "onik_op.txt",
+  "has_bom": false,
+  "total_entries": 57,
+  "text_entries": 57,
+  "speaker_entries": 0,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "どうせ引き裂かれるなら、",
+      "en": "If I was going to be ripped apart anyways,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1419,
+        1463
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "身を引き裂かされる方がはるかにマシだと思った。",
+      "en": " having my body ripped apart would've been far better.",
+      "flag": "Line_Normal",
+      "span": [
+        1575,
+        1631
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "信じてた。",
+      "en": "I trusted her.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1892,
+        1908
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "…いや、信じてる。",
+      "en": "...No, I still trust her.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2286,
+        2313
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "今この瞬間だって、信じてる。",
+      "en": "Even in this very moment, I trust her.",
+      "flag": "Line_Normal",
+      "span": [
+        2696,
+        2736
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "でも…薄々は気付いてる。",
+      "en": "But... I'm starting to realize.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3094,
+        3127
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "信じたいのは、認めたくないだけだからだ。",
+      "en": "I only wanted to trust her because I refused to accept the truth.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3435,
+        3502
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": null,
+      "jp": "自分に言い聞かせるような、",
+      "en": "It was as if I was trying to convince myself,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3877,
+        3924
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "そんな涙声が…もうたまらなく馬鹿馬鹿しくて…。",
+      "en": " in such a silly... sobbing voice...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4038,
+        4076
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": null,
+      "jp": "さらなる涙が…顔をもっとぐしゃぐしゃにする…。",
+      "en": "And those tears... those tears making a mess of my face...",
+      "flag": "Line_Normal",
+      "span": [
+        4481,
+        4541
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": null,
+      "jp": "機械的に繰り返されていたそれはようやく収まり、とても静かになった。",
+      "en": "That mechanical, repetitious sound finally stilled, and everything fell silent.",
+      "flag": "Line_Normal",
+      "span": [
+        4855,
+        4936
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": null,
+      "jp": "ひぐらしの声だけが…いやに騒がしい。",
+      "en": "Only the cry of the cicadas remained, annoyingly loud.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5288,
+        5344
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": null,
+      "jp": "なのに、",
+      "en": "And yet...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5627,
+        5639
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": null,
+      "jp": "…彼女のそれはまだ聞こえる気がする。",
+      "en": "...I felt as if I could still hear her voice.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5950,
+        5997
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": null,
+      "jp": "…聞こえるはずはない。",
+      "en": "...But that's not possible.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6296,
+        6325
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": null,
+      "jp": "彼女はもう、言うのをやめているのだから。",
+      "en": "She is no longer speaking.",
+      "flag": "Line_Normal",
+      "span": [
+        6638,
+        6666
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": null,
+      "jp": "泣いているのは俺だけだった。",
+      "en": "The only one crying is me.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6943,
+        6971
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": null,
+      "jp": "彼女は泣きもしなかった。",
+      "en": "She never cried.",
+      "flag": "Line_Normal",
+      "span": [
+        7270,
+        7288
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": null,
+      "jp": "彼女がそれを繰り返し口にしていた時も、表情どころか感情もなかった。",
+      "en": "Even when she repeated those words over and over, she never expressed any emotion, because there were none to show.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7603,
+        7720
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": null,
+      "jp": "彼女に、俺のために流す涙がないのなら、",
+      "en": "If she had no tears to shed for me,",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8042,
+        8079
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": null,
+      "jp": "俺にだって。",
+      "en": " then I...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        8148,
+        8160
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": null,
+      "jp": "…彼女らのために流す涙はいらないはずなのだ。",
+      "en": " shouldn't need to shed any for her.",
+      "flag": "Line_Normal",
+      "span": [
+        8273,
+        8311
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": null,
+      "jp": "それなのに…痛み、目を潤ませてしまうのは…どうして？",
+      "en": "Then why... this pain, my eyes getting moist... why was this happening?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8536,
+        8609
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": null,
+      "jp": "それでも引き裂かれてないと、…信じていたいから。",
+      "en": "I still wanted to believe... I hadn't been split apart.",
+      "flag": "Line_Normal",
+      "span": [
+        8937,
+        8994
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": null,
+      "jp": "もう充分だろ？",
+      "en": "That's enough, right?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9257,
+        9280
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": null,
+      "jp": "内なる、もうひとりの自分がやさしく語りかける…。",
+      "en": "Inside me, an inner voice whispered gently...",
+      "flag": "Line_Normal",
+      "span": [
+        9605,
+        9652
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": null,
+      "jp": "俺はもう充分に心を痛めたさ。",
+      "en": "My spirit had suffered enough...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9929,
+        9963
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": null,
+      "jp": "…そして何度も、その痛む心を捨てるべきかどうか迷ったんだ。",
+      "en": "...and countless times I'd wavered over whether I should just throw the battered thing away.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10298,
+        10392
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": null,
+      "jp": "だけど俺は…頑なに、捨てることを拒んだんじゃないか。",
+      "en": "Except... I've stubbornly refused to do that, haven't I?",
+      "flag": "Line_Normal",
+      "span": [
+        10721,
+        10779
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "text",
+      "speaker": null,
+      "jp": "捨てれば…もっと心が楽になれる…。",
+      "en": "I'd feel better if I just threw it away.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11066,
+        11108
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": null,
+      "jp": "それを知りながらも、俺は信じることを選んだんじゃないか。",
+      "en": "Even knowing that, I chose to believe, didn't I?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11439,
+        11489
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": null,
+      "jp": "その辛かった苦労は、きっと俺にしかわからないし、俺にしかねぎらえない。",
+      "en": "Only I can understand that painful struggle, and appreciate it.",
+      "flag": "Line_Normal",
+      "span": [
+        11832,
+        11897
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "speaker": null,
+      "jp": "なぁ俺。",
+      "en": "Hey, me?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12155,
+        12165
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": null,
+      "jp": "…俺は充分に頑張った。",
+      "en": "...I've tried more than enough.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12462,
+        12495
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": null,
+      "jp": "…俺がそれを認めてやる。",
+      "en": "...I'll acknowledge that much.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12797,
+        12829
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": null,
+      "jp": "だから。",
+      "en": "So...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13112,
+        13119
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": null,
+      "jp": "…もう楽になってもいいんじゃないか…？",
+      "en": "...Isn't it all right to just take the easy way out?",
+      "flag": "Line_Normal",
+      "span": [
+        13440,
+        13494
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": null,
+      "jp": "それに…捨てるんじゃない。",
+      "en": "Besides... I'm not throwing it away.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13778,
+        13816
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "speaker": null,
+      "jp": "彼女と一緒に、置いていくんだ。",
+      "en": "I'm leaving it behind, with her.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14119,
+        14153
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "speaker": null,
+      "jp": "…花を手向けるように。",
+      "en": "...Like flowers by a grave.",
+      "flag": "Line_Normal",
+      "span": [
+        14541,
+        14570
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": null,
+      "jp": "さぁ。",
+      "en": "Now then.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14825,
+        14836
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "text",
+      "speaker": null,
+      "jp": "…心を落ち着けて…。",
+      "en": "...Calm your nerves.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15136,
+        15158
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "text",
+      "speaker": null,
+      "jp": "もう右腕が痺れているだろうけど。",
+      "en": "Even though you can't feel your right arm.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15465,
+        15509
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "speaker": null,
+      "jp": "…頑張って振り上げよう。",
+      "en": "...Just lift it up.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15811,
+        15832
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "text",
+      "speaker": null,
+      "jp": "ひとつ振る度に忘れるんだ。",
+      "en": "And with every swing, forget a little more.",
+      "flag": "Line_Normal",
+      "span": [
+        16133,
+        16178
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": null,
+      "jp": "親切が、うれしかった。",
+      "en": "That kindness made me happy.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16557,
+        16587
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": null,
+      "jp": "愛らしい笑顔がうれしかった。",
+      "en": "That adorable smile brought me joy.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16970,
+        17007
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "text",
+      "speaker": null,
+      "jp": "頭を撫でるのが、好きだった。",
+      "en": "I liked petting your head.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17390,
+        17418
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": null,
+      "jp": "そんな君がはにかむのが、好きだった。",
+      "en": "I loved how demure you were.",
+      "flag": "Line_Normal",
+      "span": [
+        17809,
+        17839
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "speaker": null,
+      "jp": "これで最後だから。",
+      "en": "...Because this will be the last time.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18325,
+        18365
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "text",
+      "speaker": null,
+      "jp": "これを振り下ろせば忘れてしまうのだから。",
+      "en": "Because when I swing this down, I'll forget.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18680,
+        18726
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "text",
+      "speaker": null,
+      "jp": "君に贈る、…俺からの、",
+      "en": "This is... my...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19037,
+        19055
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "text",
+      "speaker": null,
+      "jp": "最初で最後の",
+      "en": "First and last...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        19351,
+        19370
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "text",
+      "speaker": null,
+      "jp": "花束。",
+      "en": " bouquet for you.",
+      "flag": "Line_Normal",
+      "span": [
+        19430,
+        19449
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "text",
+      "speaker": null,
+      "jp": "ひょっとすると、…俺は君の事が、",
+      "en": "Perhaps... I really did...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        19813,
+        19841
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "text",
+      "speaker": null,
+      "jp": "…………………………………",
+      "en": "...",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        20009,
+        20014
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "text",
+      "speaker": null,
+      "jp": "好きだった。",
+      "en": "...love you.",
+      "flag": "Line_Normal",
+      "span": [
+        20117,
+        20131
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

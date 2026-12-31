@@ -1,0 +1,282 @@
+{
+  "file": "zonik_005_vm0x_n01.txt",
+  "has_bom": false,
+  "total_entries": 21,
+  "text_entries": 16,
+  "speaker_entries": 5,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　流れるようなコンボ<連続攻撃>？！",
+      "en": "Such perfect flow in a combo!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        208,
+        240
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "　しかもダウンした相手に追い討ちまで持ってやがるッ！！！",
+      "en": " He's even using followers on the KO'd opponent!!!",
+      "flag": "Line_Normal",
+      "span": [
+        323,
+        375
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        584,
+        616
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「ジークンドー.<じい拳道>だな？」",
+      "en": "\"That's Jeet Kune Do, right?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        764,
+        797
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それはみんなランディーくん同様、町を歩けばどこかで見かけるようなものばかりだった。",
+      "en": "They were all the same as Colonel Randy: stuff you'd see while walking around in town.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1167,
+        1255
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1522,
+        1551
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「…校長先生、超奥義発動です。」",
+      "en": "\"...The principal's special launcher move just started.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1695,
+        1755
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2032,
+        2061
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あははは〜圭一くん、…かぁいいかぁいいッ！！」",
+      "en": "\"Ahahaha~ Keiichi-kun is so... kyute kyute!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2213,
+        2262
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2548,
+        2579
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「圭一さんは気付きませんの？！！",
+      "en": "\"Keiichi-san, do you not understand!?!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2723,
+        2764
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　校長先生は頭髪が薄いことを恥ずかしがってますの！！」",
+      "en": " The principal is ashamed of his thinning hair!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2904,
+        2956
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": null,
+      "jp": "　第一感想。…胴回りがキツイ。",
+      "en": "My first thought... It's tight around the waist.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3304,
+        3354
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": null,
+      "jp": "第二感想。胸だけは割りとラク…。",
+      "en": " Second thought. The chest area was pretty loose...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3425,
+        3478
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": null,
+      "jp": "……………これ以上は勘弁しろや！",
+      "en": " ...... Don't make me elaborate any more!",
+      "flag": "Line_Normal",
+      "span": [
+        3549,
+        3592
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3776,
+        3808
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「校",
+      "en": "\"Princi",
+      "flag": "Line_Continue",
+      "span": [
+        3940,
+        3950
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "長ぉぉおおおおぉおおおッ！！！　",
+      "en": "paaaAaaAal!!!",
+      "flag": "Line_Continue",
+      "span": [
+        4059,
+        4074
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "勝負",
+      "en": " I challenge you...",
+      "flag": "Line_Continue",
+      "span": [
+        4136,
+        4157
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "ぅううぅううッ！！！！！」",
+      "en": " hurRrk!!!!!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4262,
+        4279
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": null,
+      "jp": "　きゅぴーんという音が響いた。いきなり奥義発動かよ？！",
+      "en": "A \"zhazhing\" sound echoed loudly.  He went straight for the special move!?",
+      "flag": "Line_Normal",
+      "span": [
+        4778,
+        4856
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

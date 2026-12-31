@@ -1,0 +1,1287 @@
+[
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GCensor"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GCensorMaxNum"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "Censorship Level: {0}{1}"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": " (default)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GEffectExtend"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GEffectExtendMaxNum"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "Effect Level: {0} (Not Used)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GVideoOpening"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "OP Video: {0} ({1})"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GMOD_DEBUG_MODE"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GAltBGM"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "Alt BGM: "
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "OFF"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "ON"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": " (Not Used)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GAltBGMflow"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GAltBGMflowMaxNum"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "Alt BGM Flow: {0} (Not Used)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GAltSE"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "Alt SE: "
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GAltSEflow"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GAltSEflowMaxNum"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "Alt SE Flow: {0} (Not Used)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GAltVoice"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "Alt Voice: "
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GAltVoicePriority"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "Alt Priority: "
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GLipSync"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "Lip Sync: "
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "Debug Mode: {0}"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "GMOD_SETTING_LOADER"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "Reset Settings: {0} (see F10 menu)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModHandleUserAction",
+    "text": "Warning: Unknown mod action {0} was requested to be executed"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODKeyboardShortcuts",
+    "method": "ModInputHandler",
+    "text": "Please let animation finish first and/or close the menu"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMainUIController",
+    "method": "StoreRyukishiModeIfFlagSet",
+    "text": "GRyukishiMode"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMainUIController",
+    "method": "StoreRyukishiModeIfFlagSet",
+    "text": "GLinemodeSp"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMainUIController",
+    "method": "ADVModeSettingLoad",
+    "text": "GADVMode"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": ".ctor",
+    "text": "It looks like there was a problem starting up\n\nPlease send the developers your log file (output_log.txt or Player.log).\n\nYou can try the following yourself to fix the issue.\n\n  1. Use the buttons under 'Troubleshooting' on the bottom left to show your save files, log files, and compiled scripts.\n\n  2. If the log indicates you have corrupt save files, you may wish to delete the offending save file (or all of them).\n\n  3. You can try to clear your compiled script files, then restart the game.\n\n  4. If the above do not fix the problem, please click the 'Open Support Page' button, which has extra troubleshooting info and links to join our Discord server for direct support."
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "GAltBGM"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "GAltSE"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "[Audio Tracking] - indicates what would play on each BGM flow"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "{0}"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "[Audio Flags and last played audio]"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "Audio Set: {0} ({1})\n"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "GAudioSet"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "AltBGM: {0}\n"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "AltBGMFlow: {0} ({1})\n"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "GAltBGMflow"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "Last Played BGM: "
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "\nBGM Cascade: ["
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": ":"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "] ("
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": ") "
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "9Warning: Using default due to unknown flag)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "AltSE:  {0}\n"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "AltSEFlow: {0}\n"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "GAltSEflow"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "Last Played SE Path: "
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "\nSE Cascade: ["
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "(Warning: Using default due to unknown flag)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "Voice: {0}\n"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "GAltVoice"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "Priority: {0}\n"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "GAltVoicePriority"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "\nLast Played Voice Path: "
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "\nOther Last Played Path: "
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "Reset GAudioSet"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "Set GAudioSet to 0, to force the game to do audio setup on next startup"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "Close"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIDebugWindow",
+    "text": "Close the debug menu"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIFragment",
+    "text": "Developer Debug Window (click to drag)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIFragment",
+    "text": "Mod Menu\n(Hotkey: F10)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIFragment",
+    "text": "X"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "OnGUIFragment",
+    "text": "Close the Mod menu"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenu",
+    "method": "Show",
+    "text": "Please close the current menu and try again"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "TryRedrawTextWindowBackground",
+    "text": "windo_filter"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "TryRedrawTextWindowBackground",
+    "text": "windo_filter_adv"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "TryRedrawTextWindowBackground",
+    "text": "windo_filter_nvladv"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "ToggleAndSaveADVMode",
+    "text": "GRyukishiMode"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "ToggleAndSaveADVMode",
+    "text": "GADVMode"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "SetAndSaveADV",
+    "text": "GLinemodeSp"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "SetAndSaveADV",
+    "text": "GHideCG"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "SetAndSaveADV",
+    "text": "GStretchBackgrounds"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "SetAndSaveADV",
+    "text": "Set ADV Mode"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "SetAndSaveADV",
+    "text": "NVL_in_ADV"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "SetAndSaveADV",
+    "text": "\nIn NVL region - changes won't be displayed until later"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "SetAndSaveADV",
+    "text": "Set NVL Mode"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "SetAndSaveADV",
+    "text": "Set OG Mode"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "GetADVNVLRyukishiModeFromFlags",
+    "text": "GBackgroundSet"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "GetADVNVLRyukishiModeFromFlags",
+    "text": "GArtStyle"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "AdjustVoiceVolumeRelative",
+    "text": "GVoiceVolume"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "AdjustVoiceVolumeAbsolute",
+    "text": "voice_test.ogg"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "VideoOpeningDescription",
+    "text": "Unset"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "VideoOpeningDescription",
+    "text": "Disabled"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "VideoOpeningDescription",
+    "text": "In-game"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "VideoOpeningDescription",
+    "text": "At launch + in-game"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "VideoOpeningDescription",
+    "text": "Unknown"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "GetLogFolder",
+    "text": "AppData"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "GetLogFolder",
+    "text": ".."
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "GetLogFolder",
+    "text": "LocalLow"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "GetLogFolder",
+    "text": "~/Library/Logs/Unity"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "GetLogFolder",
+    "text": "~/.config/unity3d"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "ShowFile",
+    "text": "MOD ShowFile(): Showing ["
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "ShowFile",
+    "text": "]"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "ShowFile",
+    "text": "explorer"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "ShowFile",
+    "text": "open"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "ShowFile",
+    "text": "xdg-open"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "ShowFile",
+    "text": "Failed to open {0}:\n{1}"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "HasOGBackgrounds",
+    "text": "OGBackgrounds"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "ToggleFlagMenu",
+    "text": "GMOD_DEBUG_MODE"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODActions",
+    "method": "ToggleFlagMenu",
+    "text": "LFlagMonitor"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions",
+    "method": ".ctor",
+    "text": "Audio Presets (Hotkey: 2)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions",
+    "method": ".ctor",
+    "text": "Override SE"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions",
+    "method": "ReloadMenu",
+    "text": "GLanguage"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions",
+    "method": "ReloadMenu",
+    "text": "Invalid BGM cascade"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions",
+    "method": "ReloadMenu",
+    "text": "Invalid SE cascade"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions",
+    "method": "ReloadMenu",
+    "text": " (NOT INSTALLED)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions",
+    "method": "ReloadMenu",
+    "text": "\n\nWARNING: This audio set is not installed! You can try to run the installer again to update your mod with this option.\nYou're either missing the BGM folder '"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions",
+    "method": "ReloadMenu",
+    "text": "' or the SE folder '"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions",
+    "method": "ReloadMenu",
+    "text": "' in the StreamingAssets folder."
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions",
+    "method": "OnGUI",
+    "text": "GAudioSet"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions",
+    "method": "OnGUI",
+    "text": "Option Not Installed!"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions",
+    "method": "AdvancedOnGUI",
+    "text": "GAltSE"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions/<>c",
+    "method": "<ReloadMenu>b__4_0",
+    "text": "This allows you to use the '"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioOptions/<>c",
+    "method": "<ReloadMenu>b__4_0",
+    "text": "' sound effects, regardless of what the audio preset would use."
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioSetup",
+    "method": "OnGUI",
+    "text": "The patch supports different BGM/SE types, they can vary what you will hear and when. Choose the one that feels most appropriate for your experience.\n\nYou can change this at any time via the mod menu."
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioSetup",
+    "method": "OnGUI",
+    "text": "GAudioSet"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioSetup",
+    "method": "OnGUI",
+    "text": "Click here when you're finished."
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioSetup",
+    "method": "Heading",
+    "text": "First-Time Setup Menu"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuAudioSetup",
+    "method": "DefaultTooltip",
+    "text": "Please choose the options on the left before continuing. You can hover over a button to view its description."
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuSupport",
+    "method": "EmergencyModMenu",
+    "text": "Please hover over a button for more information"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuSupport",
+    "method": "ShowSupportButtons",
+    "text": "Show output_log.txt / Player.log"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuSupport",
+    "method": "ShowSupportButtons",
+    "text": "This button shows the location of the 'ouput_log.txt' or 'Player.log' files\n\n- This file is called 'output_log.txt' on Windows and 'Player.log' on MacOS/Linux\n- This file records errors that occur during gameplay, and during game startup\n- This file helps when the game fails start, for example\n  - a corrupted save file\n  - the wrong UI (sharedassets0.assets) file\n- Note that each time the game starts up, the current log file is replaced"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuSupport",
+    "method": "ShowSupportButtons",
+    "text": "Show Saves"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuSupport",
+    "method": "ShowSupportButtons",
+    "text": "Clearing your save files can fix some issues with game startup, and resets all mod flags.\n\n- WARNING: Steam sync will restore your saves if you manually delete them! Therefore, remember to disable steam sync, otherwise your saves will magically reappear!\n- The 'global.dat' file stores your global unlock process and mod flags\n- The 'qsaveX.dat' and 'saveXXX.dat' files contain individual save files. Note that these becoming corrupted can break your game\n- It's recommended to take a backup of all your saves before you modify them"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuSupport",
+    "method": "ShowSupportButtons",
+    "text": "Show Compiled Scripts"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuSupport",
+    "method": "ShowSupportButtons",
+    "text": "Sometimes out-of-date scripts can cause the game to fail to start up (stuck on black screen).\n\nYou can manually clear the *.mg files (compiled scripts) in this folder to force the game to regenerate them the next time the game starts.\n\nPlease be aware that the game will freeze for a couple minutes on a white screen, while scripts are being compiled."
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuSupport",
+    "method": "ShowSupportButtons",
+    "text": "CompiledUpdateScripts"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuSupport",
+    "method": "ShowSupportButtons",
+    "text": "Open Support Page: 07th-mod.com/wiki/Higurashi/support"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuSupport",
+    "method": "ShowSupportButtons",
+    "text": "If you have problems with the game, the information on this site may help.\n\nThere are also instructions on reporting bugs, as well as a link to our Discord server to contact us directly"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuSupport",
+    "method": "ShowSupportButtons",
+    "text": "https://07th-mod.com/wiki/Higurashi/support/"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Console"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Use the Console sprites and backgrounds"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Remake"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Use Mangagamer's remake sprites with Console backgrounds"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Original"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Use Original/Ryukishi sprites and backgrounds (if available - OG backgrounds not available for Console Arcs)\n\nWarning: Most users should use the Original/Ryukishi preset at the top of this menu!"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "\n\nSets the script censorship level\n- This setting exists because the voices are taken from the censored, Console versions of the game, so no voices exist for the PC uncensored dialogue.\n- We recommend the default level (2), the most balanced option. Using this option, only copyright changes, innuendos, and a few words will be changed.\n  - 5: Full PS3 script fully voiced (most censored)\n  - 2: Default - most balanced option\n  - 0: Original PC Script with voices where it fits (least uncensored), but uncensored scenes may be missing voices"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Voice Matching Level (Hotkey: F2)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "0"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Censorship level 0 - Equivalent to PC"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "1"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Censorship level 1"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "2*"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Censorship level 2 (this is the default/recommended value)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "3"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Censorship level 3"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "4"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Censorship level 4"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "5"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Censorship level 5 - Equivalent to Console"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Lip Sync for Console Sprites (Hotkey: 7)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Lip Sync Off"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Disables Lip Sync for Console Sprites"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Lip Sync On"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Enables Lip Sync for Console Sprites"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Opening Movies (Hotkey: Shift-F12)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Disabled"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Disables all opening videos"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Enabled"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Enables opening videos\n\nNOTE: Once the opening video plays the first time, will automatically switch to 'Launch + In-Game'\n\nWe have setup openings this way to avoid spoilers."
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Launch + In-Game"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "WARNING: There is usually no need to set this manually.\n\nIf openings are enabled, the first time you reach an opening while playing the game, this flag will be set automatically\n\nThat is, after the opening is played the first time, from then on openings will play every time the game launches"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Show/Hide CGs"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Show CGs"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Shows CGs (You probably want this enabled for Console ADV/NVL mode)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Hide CGs"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Disables all CGs (mainly for use with the Original/Ryukishi preset)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Override Art Set Backgrounds"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Default BGs"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Use the default backgrounds for the current artset"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Console BGs"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Force Console backgrounds, regardless of the artset"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Original BGs"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Force Original/Ryukishi backgrounds, regardless of the artset"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Original Stretched"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Force Original/Ryukishi backgrounds, stretched to fit, regardless of the artset\n\nWARNING: When using this option, you should have ADV/NVL mode selected, otherwise sprites will be cut off, and UI will appear in the wrong place"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": ".ctor",
+    "text": "Choose Art Set"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "Basic Options"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "Graphics Presets (Hotkey: F1)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "ADV"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "ADV (custom)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "This preset:\n- Makes text show at the bottom of the screen in a textbox\n- Shows the name of the current character on the textbox\n- Uses the console sprites and backgrounds\n- Displays in 16:9 widescreen\n\nNote that sprites and backgrounds can be overridden by setting the 'Choose Art Set' & 'Override Art Set Backgrounds' options under 'Advanced Options', if available"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "NVL"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "NVL (custom)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "This preset:\n- Makes text show across the whole screen\n- Uses the console sprites and backgrounds\n- Displays in 16:9 widescreen\n\nNote that sprites and backgrounds can be overridden by setting the 'Choose Art Set' & 'Override Art Set Backgrounds' options under 'Advanced Options', if available"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "Original/Ryukishi"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "Original/Ryukishi (custom)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "This preset makes the game behave similarly to the unmodded game:\n- Displays backgrounds in 4:3 'standard' aspect\n- CGs are disabled (Can be re-enabled, see 'Show/Hide CGs')\n- Switches to original sprites and backgrounds\n\nNote that sprites, backgrounds, and CG hiding can be overridden by setting the 'Choose Art Set' & 'Override Art Set Backgrounds' options under 'Advanced Options', if available"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "GCensor"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "GLipSync"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "GVideoOpening"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "Advanced Options"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "GHideCG"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "GStretchBackgrounds"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "GBackgroundSet"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "Troubleshooting"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "Save Files and Log Files"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "Developer"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "Toggle debug menu (Shift-F9)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "Toggle the debug menu"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "Toggle flag menu (Shift-F10)"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUI",
+    "text": "Toggle the flag menu. Toggle Multiple times for more options.\n\nNote: 3rd and 4th panels are only shown if GMOD_DEBUG_MODE is true."
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUIRestoreSettings",
+    "text": "Restore Settings "
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUIRestoreSettings",
+    "text": "GMOD_SETTING_LOADER"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUIRestoreSettings",
+    "text": ": <Restart Pending>"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUIRestoreSettings",
+    "text": "ADV defaults"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUIRestoreSettings",
+    "text": "This restores flags to the defaults for NVL mode\nNOTE: Requires you to relaunch the game 2 times to come into effect"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUIRestoreSettings",
+    "text": "NVL defaults"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUIRestoreSettings",
+    "text": "Vanilla Defaults"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUIRestoreSettings",
+    "text": "This restores flags to the same settings as the unmodded game.\nNOTE: Requires a relaunch to come into effect. After this, uninstall the mod."
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUIRestoreSettings",
+    "text": "Cancel Pending Restore"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "OnGUIRestoreSettings",
+    "text": "Click this to stop restoring defaults on next game launch"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "Heading",
+    "text": "Mod Options Menu"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuNormal",
+    "method": "DefaultTooltip",
+    "text": "Hover over a button on the left panel for its description.\n\n[Vanilla Hotkeys]\nEnter,Return,RightArrow,PageDown : Advance Text\nLeftArrow,Pageup : See Backlog\nESC : Open Menu\nCtrl : Hold Skip Mode\nA : Auto Mode\nS : Toggle Skip Mode\nF, Alt-Enter : FullScreen\nSpace : Hide Text\nL : Swap Language\n\n[MOD Hotkeys]\nF1 : ADV-NVL MODE\nF2 : Voice Matching Level\nF3 : Effect Level (Not Used)\nF5 : QuickSave\nF7 : QuickLoad\nF10 : Mod Menu\nM : Increase Voice Volume\nN : Decrease Voice Volume\nP : Cycle through art styles\n2 : Cycle through BGM/SE\n7 : Enable/Disable Lip-Sync\nLShift + M : Voice Volume MAX\nLShift + N : Voice Volume MIN"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnBeforeMenuVisible",
+    "text": "{0}"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "Resolution Settings"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "480p"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "Set resolution to 853 x 480"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "720p"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "Set resolution to 1280 x 720"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "1080p"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "Set resolution to 1920 x 1080"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "1440p"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "Set resolution to 2560 x 1440"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "Windowed"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "Toggle Fullscreen"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "width"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "height"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "Fullscreen"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "Set"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "Sets a custom resolution - mainly for windowed mode.\n\nHeight set automatically to maintain 16:9 aspect ratio."
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "Height too small - must be at least 480 pixels"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODMenuResolution",
+    "method": "OnGUI",
+    "text": "Height too big - must be less than 15360 pixels"
+  },
+  {
+    "type": "MOD.Scripts.UI.MODRadio",
+    "method": "OnGUIFragment",
+    "text": "MODRadio Error: this radio has no options!"
+  },
+  {
+    "type": "MOD.Scripts.Core.Audio.MODAudioTracking",
+    "method": ".ctor",
+    "text": "GAltBGMflowMaxNum"
+  },
+  {
+    "type": "MOD.Scripts.Core.Audio.MODAudioTracking",
+    "method": "Log",
+    "text": "[MODAudioTracking]: "
+  },
+  {
+    "type": "MOD.Scripts.Core.Audio.MODAudioTracking",
+    "method": "SaveLastBGM",
+    "text": "Saving bgm {0} channel {1} all flows"
+  },
+  {
+    "type": "MOD.Scripts.Core.Audio.MODAudioTracking",
+    "method": "ForgetLastBGM",
+    "text": "Forgetting channel {0} all flows"
+  },
+  {
+    "type": "MOD.Scripts.Core.Audio.MODAudioTracking",
+    "method": "SaveLastAltBGM",
+    "text": "Saving bgm {0} channel {1} flow {2}"
+  },
+  {
+    "type": "MOD.Scripts.Core.Audio.MODAudioTracking",
+    "method": "ForgetLastAltBGM",
+    "text": "Forgetting channel {0} flow {1}"
+  },
+  {
+    "type": "MOD.Scripts.Core.Audio.MODAudioTracking",
+    "method": "RestoreBGM",
+    "text": "Begin BGM restore..."
+  },
+  {
+    "type": "MOD.Scripts.Core.Audio.MODAudioTracking",
+    "method": "RestoreBGM",
+    "text": "Stopping all BGM"
+  },
+  {
+    "type": "MOD.Scripts.Core.Audio.MODAudioTracking",
+    "method": "RestoreBGM",
+    "text": "Start channel {0} file {1}"
+  },
+  {
+    "type": "MOD.Scripts.Core.Audio.MODAudioTracking",
+    "method": "ToString",
+    "text": "{0} (set = {1})\n"
+  },
+  {
+    "type": "MOD.Scripts.Core.Audio.MODAudioTracking",
+    "method": "ToString",
+    "text": "    - Nothing playing\n"
+  },
+  {
+    "type": "MOD.Scripts.Core.Audio.MODAudioTracking",
+    "method": "ToString",
+    "text": "    - Ch {0}: {1}\n"
+  }
+]

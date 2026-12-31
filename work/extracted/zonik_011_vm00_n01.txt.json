@@ -1,0 +1,139 @@
+{
+  "file": "zonik_011_vm00_n01.txt",
+  "has_bom": false,
+  "total_entries": 10,
+  "text_entries": 6,
+  "speaker_entries": 4,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        139,
+        168
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「…家業手伝いは除くと書いてありますです。」",
+      "en": "\"...There's a clause that states family businesses are excluded.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        318,
+        387
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        669,
+        698
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「…いっぱいいっぱい慰みものにされましたですね。",
+      "en": "\"...She was used as a plaything for quite a while.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        850,
+        903
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "かわいそかわいそです。」",
+      "en": " You poor thing.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1028,
+        1048
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "覚醒剤の常習歴もあるトンチンカンでしてね。",
+      "en": " He was just a miscreant with a record of narcotics abuse.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1326,
+        1386
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1697,
+        1726
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「圭ちゃんが喜びそうなＨ番組なんかやってたっけぇ？」",
+      "en": "\"Was one of those raunchy TV shows you love so much on last night?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1880,
+        1951
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2218,
+        2250
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「勝手に決め付けるんじゃねえぇえぇ！！！」",
+      "en": "\"Don't jump to conclusions!!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2399,
+        2433
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

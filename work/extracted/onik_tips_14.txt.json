@@ -1,0 +1,542 @@
+{
+  "file": "onik_tips_14.txt",
+  "has_bom": false,
+  "total_entries": 41,
+  "text_entries": 41,
+  "speaker_entries": 0,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹ジロウ（仏）",
+      "en": "Jirou Tomitake (Deceased)",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        472,
+        499
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "・鹿骨市内の安ホテルに滞在",
+      "en": "・Resided in a cheap hotel in Shishibone city.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        793,
+        840
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "・宿帳に富竹ジロウと記名",
+      "en": "・Registered under the name Jirou Tomitake",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1139,
+        1182
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "　＞　ペンネーム",
+      "en": " > Pen name",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1245,
+        1258
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "・折り畳み自転車で行動。",
+      "en": "・Travels via folding bike.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1556,
+        1584
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "免許の類なし。",
+      "en": " No license.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1646,
+        1660
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "・自転車は現場から３００ｍ離れた林道脇に放置。",
+      "en": "・The bicycle was found 300 meters away, abandoned at the side of a forest path.",
+      "flag": "Line_Normal",
+      "span": [
+        1974,
+        2055
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": null,
+      "jp": "・祭り当日、会場にいた。",
+      "en": "・Present on the day of the festival.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2361,
+        2399
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "・失踪中の鷹野みよと一緒にいた。",
+      "en": "・Accompanied by the missing Miyo Takano.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2698,
+        2740
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": null,
+      "jp": "・９時ごろに警察官が目撃。その後は不明。",
+      "en": "・Was seen around 9pm by police. Location afterwards unknown.",
+      "flag": "Line_Normal",
+      "span": [
+        3047,
+        3109
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": null,
+      "jp": "・雛見沢には５〜６年前から、季節毎に１週間ほど滞在。",
+      "en": "・Held residence in Hinamizawa for one week each season for the last 5-6 years.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3443,
+        3523
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": null,
+      "jp": "・野鳥専門のフリーカメラマン",
+      "en": "・Freelance photographer specializing in wild birds",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3828,
+        3880
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": null,
+      "jp": "　＞　雑誌社調べろ！",
+      "en": " > Check with magazine companies!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3945,
+        3980
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": null,
+      "jp": "・遺品のフィルムには不審物なし",
+      "en": "・Nothing suspicious in the film located among the articles of the deceased.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4277,
+        4354
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": null,
+      "jp": "・遺品に財布",
+      "en": "・Wallet was among the articles of the deceased.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        4643,
+        4692
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": null,
+      "jp": "　＞　たんなる暴行？",
+      "en": " > Mere act of violence?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4757,
+        4783
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": null,
+      "jp": "・財布の内容物から、生活基盤は東京〜千葉？",
+      "en": "・From the contents of his wallet, he spent most of his time around Tokyo and Chiba.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        5102,
+        5187
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": null,
+      "jp": "　国鉄総武線沿線？",
+      "en": " Along the Sobu national railway line?",
+      "flag": "Line_Normal",
+      "span": [
+        5251,
+        5291
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": null,
+      "jp": "・都内各区の住民基本台帳に富竹ジロウの同姓同名なし",
+      "en": "No individual matching the name \"Jirou Tomitake\" in the residency records of any of the Tokyo wards.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5623,
+        5727
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": null,
+      "jp": "・歯型から都内歯科へ照合",
+      "en": "・Compare teeth to dental records",
+      "flag": "Line_WaitForInput",
+      "span": [
+        6025,
+        6059
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": null,
+      "jp": "　＞　警視庁へ",
+      "en": " > Send to metro police",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6121,
+        6146
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": null,
+      "jp": "・顔写真の送付",
+      "en": "・Attach a photo",
+      "flag": "Line_WaitForInput",
+      "span": [
+        6434,
+        6451
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": null,
+      "jp": "　＞　警視庁へ",
+      "en": " > Send to metro police",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6513,
+        6538
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": null,
+      "jp": "・各雑誌社に富竹ジロウ問い合わせ",
+      "en": "・Contact magazines regarding \"Jirou Tomitake\"",
+      "flag": "Line_Normal",
+      "span": [
+        6837,
+        6886
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": null,
+      "jp": "　鷹野みよ（失踪）",
+      "en": "Miyo Takano (Missing)",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7092,
+        7115
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": null,
+      "jp": "・入江診療所に勤務の看護師",
+      "en": "・Nurse at Irie Clinic",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7409,
+        7432
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": null,
+      "jp": "・趣味の野鳥撮影で富竹と親しい",
+      "en": "・Became close to Tomitake through her passion for wild bird photography.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7729,
+        7803
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": null,
+      "jp": "・自宅は興宮Ｘ丁目ＸＸＸ番地。",
+      "en": "・Resides in Okinomiya X district XXX.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        8103,
+        8142
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": null,
+      "jp": "独身。",
+      "en": " Single.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8200,
+        8210
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "text",
+      "speaker": null,
+      "jp": "・富竹と共に祭り会場で目撃され、その後行方不明。",
+      "en": "・Witnessed accompanying Tomitake on the festival grounds. Currently missing.",
+      "flag": "Line_Normal",
+      "span": [
+        8525,
+        8603
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": null,
+      "jp": "・誘拐された？",
+      "en": "・Abducted?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        8917,
+        8929
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それとも容疑者？",
+      "en": " Or maybe a suspect?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        8993,
+        9015
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "speaker": null,
+      "jp": "　＞　重要参考人！",
+      "en": " > An important person of interest!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9079,
+        9116
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": null,
+      "jp": "・仏を殺す動機がない",
+      "en": "・Had no motive to kill the deceased",
+      "flag": "Line_WaitForInput",
+      "span": [
+        9413,
+        9450
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": null,
+      "jp": "　＞　痴情のもつれ？",
+      "en": " > Squabble from jealousy?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9515,
+        9543
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": null,
+      "jp": "・人間関係を徹底的に調べる！",
+      "en": "・Need to thoroughly investigate their relationship!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        9845,
+        9898
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": null,
+      "jp": "　＞　勤務先他",
+      "en": " >Place of work, etc.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9960,
+        9983
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": null,
+      "jp": "・会場警備の警察官に再度聞き込み！",
+      "en": "・Need to get information from the police on scene again!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10285,
+        10343
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "speaker": null,
+      "jp": "・シュークリームが食べたいなぁ。",
+      "en": "・I want some cream puffs.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        10655,
+        10682
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "speaker": null,
+      "jp": "ジャンボで４つ。",
+      "en": " Four jumbo ones.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        10745,
+        10764
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": null,
+      "jp": "＞　大石",
+      "en": " > Ooishi",
+      "flag": "Line_Normal",
+      "span": [
+        10823,
+        10834
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

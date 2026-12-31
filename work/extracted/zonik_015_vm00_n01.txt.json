@@ -1,0 +1,139 @@
+{
+  "file": "zonik_015_vm00_n01.txt",
+  "has_bom": false,
+  "total_entries": 10,
+  "text_entries": 9,
+  "speaker_entries": 1,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "斧。",
+      "en": " was an axe.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        167,
+        181
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…だがあの斧はなんだよッ？！",
+      "en": "But for that axe!?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        385,
+        405
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ごまかしも何もない！！！",
+      "en": "There was no excuse for that!!!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        698,
+        731
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そのまんまの…斧だッ？！？！",
+      "en": "An axe... just like that!!??",
+      "flag": "Line_Normal",
+      "span": [
+        1030,
+        1060
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1211,
+        1243
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「じゃあその斧は何だよッ？！」",
+      "en": "\"Then what about that axe!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1386,
+        1418
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…そして頭上で両手が組まれた時、そこには斧が握られていた。",
+      "en": "...Then as both of her hands met above her head... the axe that she held came into focus.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1766,
+        1857
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナはそのまま、斧を振り上げたまま、厳かに口を開いた…。",
+      "en": "Rena stayed like that, with that axe raised above her head, and solemnly opened her mouth...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2203,
+        2297
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナは斧を大きく振り上げたまま……さらに一歩踏み込んでくる。",
+      "en": "Rena took one step forward... still holding the axe high above her head.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2651,
+        2725
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": null,
+      "jp": "　不釣合いな斧の重さに大きく振られ、まるで風に乗るかのように軽々と飛ばされる。",
+      "en": "Thrown about by the unbalanced weight of the axe, she was sent backwards as if she had been carried off by the wind.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3089,
+        3207
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

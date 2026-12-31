@@ -1,0 +1,7016 @@
+{
+  "file": "onik_009_02.txt",
+  "has_bom": false,
+  "total_entries": 539,
+  "text_entries": 411,
+  "speaker_entries": 128,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　沢の流れをぼんやりと見詰めていた俺は、いつのまにかレナとはぐれていた。",
+      "en": "While staring off into the stream, I somehow got separated from Rena.",
+      "flag": "Line_Normal",
+      "span": [
+        1073,
+        1144
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そんなに心細いとは思わない。",
+      "en": "I wasn't very lonely though.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1330,
+        1360
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "　もうここは知らないところじゃないんだ。",
+      "en": "I know this place now.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1678,
+        1702
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "…自分が住む、地元だ。",
+      "en": " ...This is where I live. My home.",
+      "flag": "Line_Normal",
+      "span": [
+        1768,
+        1804
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ヘタにうろちょろしないで、ここで待っていた方がいいだろう。",
+      "en": "It's probably better if I just stay here instead of wandering around aimlessly.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2020,
+        2101
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "　きっと夕涼みでもしている内に誰かが見つけてくれるに違いない。",
+      "en": "Someone would surely find me while I was enjoying the evening breeze.",
+      "flag": "Line_Normal",
+      "span": [
+        2430,
+        2501
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…ふと、知っている声が聞こえた。",
+      "en": "...I heard a familiar voice.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2701,
+        2731
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": null,
+      "jp": "富竹さんの声だった。",
+      "en": " It was Tomitake-san's.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2796,
+        2821
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺はそちらへ足を向ける。",
+      "en": "I headed towards it.",
+      "flag": "Line_Normal",
+      "span": [
+        3114,
+        3136
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3520,
+        3552
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「どうですか富竹さん、いい写真はいっぱい撮れましたか？」",
+      "en": "\"How did it go, Tomitake-san? Were you able to get some good shots?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3708,
+        3780
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4018,
+        4051
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「あぁ。御陰様でね！」",
+      "en": "\"Yeah. Fortunately!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4190,
+        4214
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹さんは女の人と一緒だった。",
+      "en": "Tomitake-san was with a girl.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        4532,
+        4563
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": null,
+      "jp": "……ちょっと悪いことをした気がするな。",
+      "en": " ...I felt a little like I was intruding.",
+      "flag": "Line_Normal",
+      "span": [
+        4637,
+        4680
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4995,
+        5025
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「圭一くんはどうだったかしら。",
+      "en": "\"How was it, Keiichi-kun?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        5168,
+        5196
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "お祭りは楽しめた？」",
+      "en": " Did you enjoy the festival?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5319,
+        5351
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その女性の口調からすると雛見沢の人のようだ。",
+      "en": "From the way she spoke, it seemed like she was a resident of Hinamizawa.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5664,
+        5738
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……そろそろいい加減、俺も住人の顔を覚える努力をしないといけないな…。",
+      "en": "...I really should try harder to remember people's faces here.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6077,
+        6141
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": null,
+      "jp": "　この人は何て名前だっけ……。",
+      "en": "What was her name...?",
+      "flag": "Line_Normal",
+      "span": [
+        6438,
+        6461
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6597,
+        6629
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「その………えぇと…、楽しかったです。」",
+      "en": "\"Well... umm... It was fun.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6777,
+        6809
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺が必死に名前を思い出そうとする様子がよっぽど表情に出ていたのだろうか、女性は愉快そうに笑った。",
+      "en": "My face must have given away how desperately I was trying to remember her name, because she gave a lighthearted chuckle.",
+      "flag": "Line_Normal",
+      "span": [
+        7299,
+        7421
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7722,
+        7755
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「圭一くんはまだ引っ越してきて日が浅いんだそうだね。",
+      "en": "\"It's probably because it hasn't been long since you moved here.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        7909,
+        7976
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "他の子たちととても親しげだったから、とてもそうは思えなかったよ。」",
+      "en": " It's pretty hard to believe, seeing how friendly you've gotten with the other kids.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8122,
+        8210
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": null,
+      "jp": "　もしもそう見えたなら、それはレナや魅音や、みんなのお陰だろう。",
+      "en": "If that's how it looked, it was probably all thanks to Rena and Mion.",
+      "flag": "Line_Normal",
+      "span": [
+        8541,
+        8612
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8903,
+        8933
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「あなたも今日のお祭りに参加して、自分が雛見沢の人間になれたんだ、って自覚できたんじゃないかしら…？」",
+      "en": "\"Perhaps you feel more like a resident of Hinamizawa after taking part in the festival today...?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9112,
+        9213
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9464,
+        9496
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「………うーん",
+      "en": "\"...Hmm...",
+      "flag": "Line_Continue",
+      "span": [
+        9631,
+        9644
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "…どうなんでしょうね。」",
+      "en": " I wonder about that.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9806,
+        9831
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10202,
+        10235
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「おや、圭一くんらしくない返事だね。」",
+      "en": "\"Oh, that's not like you.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10382,
+        10412
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": null,
+      "jp": "　自分ではもう雛見沢に馴染めたつもりでいる。",
+      "en": "I had tried to get used to Hinamizawa.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10723,
+        10763
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが…俺にはまだまだ知らないことが多過ぎる。",
+      "en": "But... there were still plenty of things I didn't know.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11076,
+        11133
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": null,
+      "jp": "　例えば、こうして出会う人たちの顔とか。",
+      "en": "The faces of people I'd met, for example.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11451,
+        11494
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "speaker": null,
+      "jp": "……過去の出来事とか。",
+      "en": " ...Things that had happened in the past, as well.",
+      "flag": "Line_Normal",
+      "span": [
+        11560,
+        11612
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11758,
+        11791
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「…なぁんだ。",
+      "en": "\"...Oh.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11926,
+        11936
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "その程度のことで君は疎遠に感じていたのかい？」",
+      "en": " You're feeling left out because of something like that?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12072,
+        12132
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        12398,
+        12430
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「疎遠なんて大袈裟なもんじゃないですよ。",
+      "en": "\"It's not so much as feeling left out...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        12578,
+        12621
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "…ただその、……なんていうのか……。」",
+      "en": " It's just... I'm not sure how to say it...\"",
+      "flag": "Line_Normal",
+      "span": [
+        12753,
+        12800
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": null,
+      "jp": "　この村の大事件、ダム工事のこととか。",
+      "en": "That incident at the dam construction site.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        13007,
+        13052
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": null,
+      "jp": "それを巡る戦いのこととか。",
+      "en": " The fighting over it and other conflicts.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13120,
+        13164
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…聞いても知らないふりをされる、過去の残酷な事件のこととか。",
+      "en": "...That terrible incident they pretended they didn't even know about whenever I brought it up.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13493,
+        13589
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": null,
+      "jp": "　終わったこととは言え。…雛見沢に住まう人間として、明るい部分だけでなく、暗い部分についても知っておきたいと思ったのは間違いなかった。",
+      "en": "Even though it was in the past... As someone living in Hinamizawa, it wasn't wrong to want to know about both the good and bad that had happened here.",
+      "flag": "Line_Normal",
+      "span": [
+        13990,
+        14142
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        14422,
+        14455
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「それを知ることで君が納得するなら……僕の知っている範囲で何でも教えるよ。」",
+      "en": "\"If it will put you at ease, then I'll tell you everything I know.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14621,
+        14692
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹さんの笑顔がいつになく頼もしい。",
+      "en": "Tomitake-san's smile made me more relieved than I'd ever been.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14997,
+        15061
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが、いざ何でも聞いてくれと言われるとなかなか考えがまとまらない。",
+      "en": "It was hard to think of what to ask when someone said \"ask me anything,\" though.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15396,
+        15480
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…聞きたいことは山ほどあるはずなのに。",
+      "en": "...Even when there was so much I wanted to ask.",
+      "flag": "Line_Normal",
+      "span": [
+        15787,
+        15836
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        16002,
+        16034
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「じゃあ………ダム工事について聞かせて下さい。",
+      "en": "\"Then... could you tell me about what happened when the dam was being constructed?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        16185,
+        16270
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "雛見沢が水没するとかいう、大事件だったんですよね…？」",
+      "en": " There was a big incident where Hinamizawa was going to be submerged, right...?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16410,
+        16493
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 57,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        16916,
+        16949
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 58,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「ダムについては……多分、ここの人に聞いたほうが詳しいと思うけどなぁ。",
+      "en": "\"I think the locals would be more knowledgeable about the dam than I am.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        17112,
+        17187
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 59,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "ま、僕が知っている範囲でいいんなら。",
+      "en": " Well, if you don't mind, I'll tell you what I know.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        17318,
+        17372
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 60,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "…新聞で読んだ程度だけどね。」",
+      "en": " ...It's only what I read in the newspaper though.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17500,
+        17554
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 61,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹さんは遠くを見るような目で記憶を辿ると、それを語ってくれた。",
+      "en": "Tomitake-san's eyes entered an unfocused gaze as he searched through his memory. Then he spoke.",
+      "flag": "Line_Normal",
+      "span": [
+        17887,
+        17984
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 62,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        18229,
+        18262
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 63,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「ダムの計画が決まったのは７〜８年くらい前なんだ。",
+      "en": "\"The decision to start the dam project was finalized seven or eight years ago.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        18415,
+        18496
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 64,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "黒部に次ぐ巨大な計画だったと聞いてるね。」",
+      "en": " I heard it was the next largest project after the one in Kurobe.\"",
+      "flag": "Line_Normal",
+      "span": [
+        18630,
+        18699
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 65,
+      "type": "text",
+      "speaker": null,
+      "jp": "　当時の日本の重点課題は３つ。",
+      "en": "There were three major issues in Japan at that time.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19029,
+        19083
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 66,
+      "type": "text",
+      "speaker": null,
+      "jp": "　交通網整備による列島改造と需要の高まる電力供給。",
+      "en": "Improving inter-island transportation infrastructure, meeting the higher demand for electricity,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        19409,
+        19507
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 67,
+      "type": "text",
+      "speaker": null,
+      "jp": "そして治水だった。",
+      "en": " and flood control.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19571,
+        19592
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 68,
+      "type": "text",
+      "speaker": null,
+      "jp": "　中でも発電と治水、そして莫大な経済効果を生み出すダム建設はラッシュだったという。",
+      "en": "There was a boom of dam building due to the massive economic stimulus they provided on top of generating electricity and flood control.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19941,
+        20078
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 69,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そしてこの地でもダム建設の気運が高まり、この雛見沢に白羽の矢が立ったのだった。",
+      "en": "Hinamizawa had the right conditions to support dam construction, so it was singled out.",
+      "flag": "Line_Normal",
+      "span": [
+        20425,
+        20514
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 70,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        20825,
+        20858
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 71,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「ダムの完成に伴って生まれるダム湖はかなりの面積になったらしいね。",
+      "en": "\"The dam reservoir would have covered quite a lot of ground when it was completed.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        21019,
+        21104
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 72,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "この雛見沢からずーっと上流の谷河内（やごうち）辺りまでが全部沈むことになったらしい。」",
+      "en": " The entire area, right up to Yagouchi way upstream, would be underwater.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        21260,
+        21337
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 73,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        21625,
+        21657
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 74,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「…しかし…なんだって人が住んでる雛見沢にわざわざダムを作るんすか？",
+      "en": "\"...But... why did they have to pick a populated area like Hinamizawa?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        21819,
+        21892
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 75,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　もっと他の、人が住んでないところに作ればいいのに。」",
+      "en": " Couldn't they have instead picked a place where nobody lived?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22032,
+        22098
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 76,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        22371,
+        22404
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 77,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「んん〜…、…よくは知らないんだが…ダムを造るのに適した地形ってのがあったって聞いてるね。」",
+      "en": "\"Hmm~... I'm not really sure why, but I heard that it was just the right terrain for building a dam.\"",
+      "flag": "Line_Normal",
+      "span": [
+        22578,
+        22683
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 78,
+      "type": "text",
+      "speaker": null,
+      "jp": "　雛見沢では当然、反対運動が起こった。",
+      "en": "Of course, there were protests here in Hinamizawa.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22876,
+        22928
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 79,
+      "type": "text",
+      "speaker": null,
+      "jp": "　以前、梨花ちゃんが「戦った」と表現したが、それからも激しいものだったことが伺える。",
+      "en": "Rika-chan had said that they had 'fought.' From that choice of words I had to guess things had turned violent.",
+      "flag": "Line_Normal",
+      "span": [
+        23279,
+        23391
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 80,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        23542,
+        23575
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 81,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「裁判にもなったし議会でも取り上げられたんだ。",
+      "en": "\"There was a trial and it was even brought up before the National Diet.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        23726,
+        23800
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 82,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "東京の新聞にも載ったよ。」",
+      "en": " It was covered in the Tokyo newspapers, too.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        23926,
+        23975
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 83,
+      "type": "text",
+      "speaker": null,
+      "jp": "　魅音も確かそんなことを話してたな。",
+      "en": "Mion had told me all about that, as well.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        24278,
+        24321
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 84,
+      "type": "text",
+      "speaker": null,
+      "jp": "　きっと雛見沢住民は一丸となって戦ったんだろうな。",
+      "en": "I'm sure every resident of Hinamizawa had united to fight together.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        24638,
+        24707
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 85,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…雛見沢の、アットホームの一言だけでは言い表せない連帯感は、きっとこの戦いの賜物なんだろう。",
+      "en": "...The feeling of solidarity found here, which could not be expressed properly with mere words, was likely brought about by that battle.",
+      "flag": "Line_Normal",
+      "span": [
+        25068,
+        25206
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 86,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        25588,
+        25621
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 87,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「で、いろいろな不祥事や汚職が発覚してね。",
+      "en": "\"As a result, bribery and scandals were brought to light.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        25770,
+        25830
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 88,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "ややこしいことになっている内に工事中止が決まったんだそうだよ。」",
+      "en": " As things got more and more complicated, they eventually halted construction.\"",
+      "flag": "Line_Normal",
+      "span": [
+        25975,
+        26057
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 89,
+      "type": "text",
+      "speaker": null,
+      "jp": "　聞いてみるなら今しかないだろう。",
+      "en": "If I wanted to know, now was my only chance to ask.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        26247,
+        26300
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 90,
+      "type": "text",
+      "speaker": null,
+      "jp": "　いかにも年頃の男の子が興味を持ちそうな猟奇事件。",
+      "en": "It was certainly a bizarre incident that boys my age would be curious about.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        26617,
+        26695
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 91,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナや魅音にちょっとお預けをくらったからといって、かえって興味を持つ自分の安っぽさがちょっぴり恥ずかしかった。",
+      "en": "I felt a little shame from the fact I was petty enough to have my curiosity piqued by Rena and Mion's refusal to talk about the event...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        27074,
+        27212
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 92,
+      "type": "text",
+      "speaker": null,
+      "jp": "　でもせっかくなので聞いてみる。",
+      "en": "But I figured I might as well ask since I had the chance...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        27529,
+        27590
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 93,
+      "type": "text",
+      "speaker": null,
+      "jp": "それでこの妙な好奇心が引っ込むなら。",
+      "en": " Just so I would stop thinking about it so much.",
+      "flag": "Line_Normal",
+      "span": [
+        27663,
+        27713
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 94,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        27853,
+        27885
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 95,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「あの………バラバラ殺人って…ありましたよね？」",
+      "en": "\"So... there was a dismemberment... right?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        28037,
+        28084
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 96,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        28347,
+        28380
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 97,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「あったよ。",
+      "en": "\"There was.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        28514,
+        28528
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 98,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "偶然、その時期に雛見沢にいてね。",
+      "en": " I happened to be here in Hinamizawa at the time,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        28657,
+        28708
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 99,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "だからよく覚えてるよ。」",
+      "en": " so I remember it well.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        28833,
+        28860
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 100,
+      "type": "text",
+      "speaker": null,
+      "jp": "　恐る恐るの切り出しに、富竹さんはさも何でもなさそうに答えてくれた。",
+      "en": "Tomitake-san's answer was nonchalant in contrast to my hesitantly forced-out question.",
+      "flag": "Line_Normal",
+      "span": [
+        29195,
+        29283
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 101,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        29467,
+        29500
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 102,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「……ちょうど４年前の今頃だったかなぁ。",
+      "en": "\"...It was about this time, four years ago.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        29648,
+        29694
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 103,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "あれも確か綿流しの日だったね。」",
+      "en": " It was the day of the Watanagashi, if I recall correctly.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        29823,
+        29885
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 104,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ダム工事の継続を巡って論議が紛糾、相次ぐ不祥事に揺れに揺れたダム騒動の末期の出来事。",
+      "en": "Debate on whether to continue construction on the dam was in disarray. Scandal after scandal rocked the project near the end.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        30238,
+        30365
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 105,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…ダム計画に終止符を打った事件だった。",
+      "en": "...The incident that was the final nail in the coffin for the dam project.",
+      "flag": "Line_Normal",
+      "span": [
+        30672,
+        30748
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 106,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ダム工事の現場の人たちで喧嘩があり、被害者を殺してしまったという。",
+      "en": "A fight at the dam construction site ended in the victim being murdered.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        31077,
+        31151
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 107,
+      "type": "text",
+      "speaker": null,
+      "jp": "　発覚を恐れた加害者６人は遺体を６分割し、それぞれが遺体を隠したらしい。",
+      "en": "Fearing prosecution, the six assailants divided the remains into six pieces and each hid one.",
+      "flag": "Line_Normal",
+      "span": [
+        31490,
+        31585
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 108,
+      "type": "text",
+      "speaker": null,
+      "jp": "　結局、良心の呵責に耐えられなくなり６人の犯人の内、５人は自首したというが、残ったひとりは依然逃亡中。",
+      "en": "Five of the six criminals turned themselves in out of guilt, but one was still on the run.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        31843,
+        31935
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 109,
+      "type": "text",
+      "speaker": null,
+      "jp": "　彼の隠した右腕部分は今でも見つかっていないという。",
+      "en": "The right arm he'd hidden had yet to be found.",
+      "flag": "Line_Normal",
+      "span": [
+        32254,
+        32302
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 110,
+      "type": "text",
+      "speaker": null,
+      "jp": "　大まかな内容は、以前拾った写真週刊誌で読んだのと同じだ。",
+      "en": "The major details lined up with what was in the tabloid I'd read earlier.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        32516,
+        32591
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 111,
+      "type": "text",
+      "speaker": null,
+      "jp": "　確かに悲惨な事件だが……レナや魅音が俺にひた隠すほどのものとは思わなかった。",
+      "en": "It certainly was a tragic incident... but it wasn't so terrible that Rena and Mion needed to hide it from me.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        32936,
+        33047
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 112,
+      "type": "text",
+      "speaker": null,
+      "jp": "　引っ越してきたばかりの俺に雛見沢のマイナスイメージを持たせたくなかったんだろうな…。",
+      "en": "I guess they didn't want someone who'd just moved here to have a negative impression of Hinamizawa.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        33400,
+        33501
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 113,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そんな友人たちの気遣いに感謝すると共に、にも関わらず興味をもたげてしまった自分をちょっぴり悔いた。",
+      "en": "I felt grateful for having friends who worried so much about me, as well as shame for still being so interested in it.",
+      "flag": "Line_Normal",
+      "span": [
+        33868,
+        33988
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 114,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        34154,
+        34187
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 115,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「当時はダムのトラブルの末期だったからね。",
+      "en": "\"It was near the end of all the trouble with the dam, you see.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        34336,
+        34401
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 116,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "オヤシロさまの祟りだ、って言ってずいぶん騒がれたんだよ。」",
+      "en": " So everyone was saying that it was Oyashiro-sama's curse.\"",
+      "flag": "Line_Normal",
+      "span": [
+        34543,
+        34605
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 117,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        34735,
+        34767
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 118,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「オヤシロさまの祟り…か。」",
+      "en": "\"Oyashiro-sama's curse, huh...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        34909,
+        34944
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 119,
+      "type": "text",
+      "speaker": null,
+      "jp": "　オヤシロさまってのは確か…今日のお祭りをやったあの神社で祭られている神さまの名前だったと思う。",
+      "en": "Oyashiro-sama was the name of the god at the shrine that held the festival today, if I recalled correctly.",
+      "flag": "Line_Normal",
+      "span": [
+        35307,
+        35415
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 120,
+      "type": "text",
+      "speaker": null,
+      "jp": "　なるほど。",
+      "en": "I see.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        35583,
+        35591
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 121,
+      "type": "text",
+      "speaker": null,
+      "jp": "　雛見沢を水没させようとする悪のダム工事に守り神さまがバチを当てた、ってことなのだろう。",
+      "en": "Their guardian deity rained divine punishment down on the evil dam construction for trying to flood Hinamizawa.",
+      "flag": "Line_Normal",
+      "span": [
+        35946,
+        36059
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 122,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        36443,
+        36473
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 123,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「若い人たちはそうは思わなかったみたいだけれど…。",
+      "en": "\"Apparently the younger ones didn't think so...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        36626,
+        36676
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 124,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "お年寄りたちはオヤシロさまの祟りだと疑わなかったみたいね。」",
+      "en": " But it seems the elderly in the village never doubted that it was Oyashiro-sama's curse.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        36819,
+        36912
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 125,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹さんの連れの女の人が、そう言いながらいたずらっぽく笑った。",
+      "en": "The woman with Tomitake-san chuckled mischievously.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        37243,
+        37296
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 126,
+      "type": "text",
+      "speaker": null,
+      "jp": "　合わせて富竹さんも笑ったので、俺もつられて笑うことにする。",
+      "en": "Tomitake-san began laughing with her. It was so infectious I ended up laughing as well.",
+      "flag": "Line_Normal",
+      "span": [
+        37623,
+        37712
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 127,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        37981,
+        38011
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 128,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「…でも、…今ではどうかしらね。",
+      "en": "\"...But... I wonder about now.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        38155,
+        38188
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 129,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "結構いるんじゃないかしら。",
+      "en": " There are quite a few, I think.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        38314,
+        38348
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 130,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "若い人にも。」",
+      "en": " Amongst the youth, too.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        38468,
+        38496
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 131,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        38737,
+        38769
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 132,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「いるって、…何がですか？」",
+      "en": "\"A few... what?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        38911,
+        38931
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 133,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        39298,
+        39331
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 134,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「信じてる人だよ。",
+      "en": "\"People who believe...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        39468,
+        39493
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 135,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "…オヤシロさまの、祟り。」",
+      "en": " in Oyashiro-sama's curse.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        39619,
+        39649
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 136,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹さんも女の人も、笑顔のままだったが、目からは笑いは消えていた。",
+      "en": "The woman's lips were still curled into a smile, but her expression turned stern.",
+      "flag": "Line_Normal",
+      "span": [
+        39984,
+        40067
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 137,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        40210,
+        40243
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 138,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「その後ね。",
+      "en": "\"Then after that...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        40377,
+        40399
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 139,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "毎年起こるんだよ。",
+      "en": " it continued every year.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        40521,
+        40548
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 140,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "……決まって今頃にね。」",
+      "en": " ...Always around this time.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        40673,
+        40705
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 141,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        40944,
+        40976
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 142,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「起こる、って…何が。」",
+      "en": "\"Continued? What continued?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        41116,
+        41148
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 143,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹さんはそこで少し、もったいぶるように間を置き。周りを伺うようにしてから小声で続けた。",
+      "en": "Tomitake-san paused for a second as if to build up some suspense. Then he whispered to me, as if someone might have been listening.",
+      "flag": "Line_Normal",
+      "span": [
+        41505,
+        41638
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 144,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        41946,
+        41979
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 145,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「毎年…綿流しの日になるとね。",
+      "en": "\"Every year... on the day of the Watanagashi...",
+      "flag": "Line_Continue",
+      "span": [
+        42122,
+        42172
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 146,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "………誰かが死ぬんだよ。」",
+      "en": " ...Somebody dies.\"",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        42357,
+        42379
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 147,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        42700,
+        42733
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 148,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「バラバラ殺人の翌年の綿流しの日。",
+      "en": "\"The year following the dismemberment, on the day of the Watanagashi...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        42878,
+        42952
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 149,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        43241,
+        43274
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 150,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　雛見沢の住人でありながらダムの誘致派だった男が旅行先で崖下の濁流に転落して死亡した。",
+      "en": "A man from Hinamizawa who had supported the dam fell off a cliff overlooking some rapids and died, while he was on vacation.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        43445,
+        43571
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 151,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "奥さんに至っては死体もあがってない。」",
+      "en": " Speaking of his wife, unfortunately, her body was also never recovered.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        43703,
+        43779
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 152,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        44067,
+        44097
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 153,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「雛見沢の人間でありながらダムに賛成していた男ですからね。",
+      "en": "\"He supported the dam construction even though he lived in Hinamizawa.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        44254,
+        44327
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 154,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "事故当時、お年寄りたちはオヤシロさまの祟りだと囁きあったものよ。」",
+      "en": " At the time, there were whispers amongst the elderly saying it was Oyashiro-sama's curse.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        44473,
+        44567
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 155,
+      "type": "text",
+      "speaker": null,
+      "jp": "　女の人はやはりいたずらっぽく笑って言った。",
+      "en": "The woman chuckled mischievously again.",
+      "flag": "Line_Normal",
+      "span": [
+        44878,
+        44919
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 156,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        45286,
+        45318
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 157,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「神社の神主って……今日のこの神社の神主ですか？」",
+      "en": "\"The shrine's Shinto priest... You mean he was from the shrine here?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        45471,
+        45544
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 158,
+      "type": "text",
+      "speaker": null,
+      "jp": "　女の人は頷いた。",
+      "en": "The woman nodded.",
+      "flag": "Line_Normal",
+      "span": [
+        45829,
+        45848
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 159,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        46002,
+        46032
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 160,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「村人たちは、オヤシロさまのお怒りを鎮めきれなかったんだ、って噂したわね。」",
+      "en": "\"There was a rumor amongst the villagers that they weren't able to quell Oyashiro-sama's anger.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        46198,
+        46298
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 161,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        46563,
+        46596
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 162,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「さらに翌年。これもまた綿流しの晩。",
+      "en": "\"Then the year after that, again on the night of the Watanagashi...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        46742,
+        46812
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 163,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "今度は近所の主婦が撲殺体で発見された。」",
+      "en": " they discovered the battered body of a local housewife.\"",
+      "flag": "Line_Normal",
+      "span": [
+        46945,
+        47005
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 164,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…主婦？",
+      "en": "...Housewife?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        47171,
+        47186
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 165,
+      "type": "text",
+      "speaker": null,
+      "jp": "　これまで怪死した人々は、みんなダム関係者やオヤシロさまに縁がある人ばかりだった。",
+      "en": "Up until now, all these mysterious deaths were people involved with the dam or who had connections with Oyashiro-sama.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        47535,
+        47655
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 166,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それを思うと……ひょっとしてこの主婦も何か関係があるのでは……と思ってしまう。",
+      "en": "With that in mind, could the housewife have been involved in some way, too?",
+      "flag": "Line_Normal",
+      "span": [
+        48002,
+        48079
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 167,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        48320,
+        48350
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 168,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「その通りよ。」",
+      "en": "\"Exactly.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        48486,
+        48500
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 169,
+      "type": "text",
+      "speaker": null,
+      "jp": "　女の人はいたずらっぽく、",
+      "en": "The woman stated slyly.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        48814,
+        48839
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 170,
+      "type": "text",
+      "speaker": null,
+      "jp": "…いや、むしろ残酷にそう断じた。",
+      "en": " ...No, it was more menacingly.",
+      "flag": "Line_Normal",
+      "span": [
+        48992,
+        49025
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 171,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        49187,
+        49217
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 172,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「被害者の一家はね、",
+      "en": "\"The victim's family, you see...",
+      "flag": "Line_Continue",
+      "span": [
+        49355,
+        49390
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 173,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "…その２年前に転落死したダム誘致派の男の弟一家に当たるのよ。」",
+      "en": " happened to be that of the younger brother of the dam supporter who fell to his death two years before.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        49571,
+        49679
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 174,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        50054,
+        50087
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 175,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「弟本人はまだ生きてるらしいね。",
+      "en": "\"The younger brother is still alive, it seems,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        50231,
+        50280
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 176,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "でもやはり……かなり気にしてね。近隣の町に引っ越してったらしいよ。」",
+      "en": " but it did bother him quite a bit. So he moved to the neighboring town.\"",
+      "flag": "Line_Normal",
+      "span": [
+        50427,
+        50503
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 177,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…しばらくの間、開いた口を閉じることができなかった。",
+      "en": "...For a while, I stood there with my mouth agape.",
+      "flag": "Line_Normal",
+      "span": [
+        50859,
+        50911
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 178,
+      "type": "text",
+      "speaker": null,
+      "jp": "　雛見沢存亡を賭けたダム工事との戦い。",
+      "en": "The battle over the dam construction, with Hinamizawa's future at stake,",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        51105,
+        51179
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 179,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そしてその最中に起きた凄惨なバラバラ殺人事件。",
+      "en": "and the murder at the center of it all.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        51494,
+        51535
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 180,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺が知っているのはそれだけだったし、また聞きたかったこともそれだけだったはずだ。",
+      "en": "That was all I knew, and that was all I wanted to ask about.",
+      "flag": "Line_Normal",
+      "span": [
+        51884,
+        51946
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 181,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが…実際はそれだけではなかった。",
+      "en": "But that wasn't all there was to the story.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        52138,
+        52183
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 182,
+      "type": "text",
+      "speaker": null,
+      "jp": "　殺人。",
+      "en": "Homicide.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        52476,
+        52487
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 183,
+      "type": "text",
+      "speaker": null,
+      "jp": "死体遺棄。",
+      "en": " Body disposal.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        52547,
+        52564
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 184,
+      "type": "text",
+      "speaker": null,
+      "jp": "事故死。",
+      "en": " Accidental deaths.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        52623,
+        52644
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 185,
+      "type": "text",
+      "speaker": null,
+      "jp": "病死。",
+      "en": " Terminal illness.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        52702,
+        52722
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 186,
+      "type": "text",
+      "speaker": null,
+      "jp": "自殺。",
+      "en": " Suicide.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        52780,
+        52791
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 187,
+      "type": "text",
+      "speaker": null,
+      "jp": "撲殺。",
+      "en": " Fatal beatings.",
+      "flag": "Line_Normal",
+      "span": [
+        52849,
+        52867
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 188,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……俺は、基本的に現代っ子だ。",
+      "en": "I'm a pretty level-headed person...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        53055,
+        53092
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 189,
+      "type": "text",
+      "speaker": null,
+      "jp": "　祟りなんて本当は信じたくない…。",
+      "en": "I don't really want to believe in curses...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        53393,
+        53438
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 190,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…だが…こんな怪死が毎年、それも綿流しの日に起こり、しかも死ぬ人がいつもダム工事の関係者だなんて……？！",
+      "en": "But... the freakish deaths happened every year, on the day of the Watanagashi, and all of them were related to the dam construction...!?",
+      "flag": "Line_Normal",
+      "span": [
+        53811,
+        53949
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 191,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そのいずれも個々に偶然だと断じるのはあまりに容易だ。",
+      "en": "It was easy to dismiss each of them as coincidences by themselves.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        54159,
+        54227
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 192,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが……それらもこうして積み重なっていくと……",
+      "en": "But when you put them all together...",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        54586,
+        54625
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 193,
+      "type": "text",
+      "speaker": null,
+      "jp": "それを偶然だと決め付けることの方がよっぽど冷静を欠いているように思えてくる…。",
+      "en": " Dismissing all of them as coincidence would then defy logic.",
+      "flag": "Line_Normal",
+      "span": [
+        54803,
+        54866
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 194,
+      "type": "text",
+      "speaker": null,
+      "jp": "　祟りなんか、信じない。",
+      "en": "I don't believe in curses.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        55091,
+        55119
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 195,
+      "type": "text",
+      "speaker": null,
+      "jp": "…だけど……毎年、綿流しの日に何かが起こるという「意思」だけは確実に、",
+      "en": " But... Every single year, on the day of the Watanagashi, somebody or something 'makes' it happen...",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        55209,
+        55311
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 196,
+      "type": "text",
+      "speaker": null,
+      "jp": "……ある。",
+      "en": " Without fail...",
+      "flag": "Line_Normal",
+      "span": [
+        55453,
+        55471
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 197,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺のそんな様子を見て取ったのか、女の人はくすりと笑った。",
+      "en": "The woman chuckled again, as if she picked up on what I was thinking.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        55685,
+        55756
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 198,
+      "type": "text",
+      "speaker": null,
+      "jp": "　あたかも、怖がらせ過ぎちゃったかしら、とでも言わんばかりだ。",
+      "en": "It felt like she was saying, \"Maybe there was. Maybe we frightened him.\" Stuff like that.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        56085,
+        56178
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 199,
+      "type": "text",
+      "speaker": null,
+      "jp": "　内心を見透かされたのが恥ずかしくなり、少し苛立つような、急かすような口調で富竹さんに先を促した。",
+      "en": "I felt embarrassed at being read so easily. I pressed Tomitake-san to continue, a bit of impatience and irritation in my tone.",
+      "flag": "Line_Normal",
+      "span": [
+        56543,
+        56671
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 200,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        57230,
+        57262
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 201,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「で？",
+      "en": "\"Then?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        57393,
+        57402
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 202,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　その翌年の綿流しの晩にもまた人が死ぬわけですよね…？",
+      "en": " So someone died the next year, right...?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        57542,
+        57585
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 203,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　今度は誰です？」",
+      "en": " Who was it that time?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        57707,
+        57733
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 204,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        58117,
+        58150
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 205,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「さぁてね",
+      "en": "\"I wonder...",
+      "flag": "Line_Continue",
+      "span": [
+        58283,
+        58298
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 206,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "………",
+      "en": " ...",
+      "flag": "Line_Continue",
+      "span": [
+        58394,
+        58400
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 207,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "圭一くんは誰だと思うかな？」",
+      "en": " Who do you think, Keiichi-kun?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        58506,
+        58541
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 208,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        58777,
+        58809
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 209,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「は……はぁ？！」",
+      "en": "\"Th... The hell!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        58946,
+        58968
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 210,
+      "type": "text",
+      "speaker": null,
+      "jp": "　自分の口調とは釣り合わない、嫌味な言い方にちょっとかちんと来た。",
+      "en": "The way he said it didn't agree with me. The sarcastic tone ticked me off.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        59301,
+        59377
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 211,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        59631,
+        59663
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 212,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「はぐらかさないで下さいよ…！　俺は結構、真剣に…！」",
+      "en": "\"Don't avoid the question...! I'm serious here...!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        59818,
+        59873
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 213,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        60118,
+        60148
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 214,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「…まぁまぁ圭一くん、落ち着いて。」",
+      "en": "\"Hey, hey. Calm down, Keiichi-kun.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        60294,
+        60333
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 215,
+      "type": "text",
+      "speaker": null,
+      "jp": "　女の人にやんわりとなだめられ、自分が取り乱していたことに気付く。",
+      "en": "I realized when she tried to calm me down that I had been panicking.",
+      "flag": "Line_Normal",
+      "span": [
+        60666,
+        60736
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 216,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        61022,
+        61055
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 217,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「別にはぐらかしたつもりはないんだよ圭一くん。",
+      "en": "\"We aren't trying to avoid the question, Keiichi-kun.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        61206,
+        61262
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 218,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "つまり……その翌年の綿流しってのはつまり…、」",
+      "en": " It's just... When you say 'the next year,' that's...\"",
+      "flag": "Line_Normal",
+      "span": [
+        61398,
+        61455
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 219,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        61805,
+        61835
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 220,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「今日よ。」",
+      "en": "\"That's today.\"",
+      "flag": "Line_Continue",
+      "span": [
+        61969,
+        61988
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 221,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹さんの躊躇をあっさりと女の人が片付けた。",
+      "en": "When Tomitake-san hesitated to say it, she finished for him.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        62442,
+        62504
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 222,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……じっとりとした汗を誘う、嫌な風がどっと吹く。",
+      "en": "...I broke into a cold sweat. I really didn't like the direction this was headed.",
+      "flag": "Line_Normal",
+      "span": [
+        62821,
+        62904
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 223,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        63089,
+        63119
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 224,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「みんな口にしないけど……今夜また何か起こるんじゃないかって思ってる。」",
+      "en": "\"Nobody wants to speak of it, but they all think it's going to happen again tonight.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        63283,
+        63372
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 225,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        63621,
+        63653
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 226,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「こ、こんなにお祭りで賑わっているのに？！」",
+      "en": "\"Th-The festival was so cheerful, though!!\"",
+      "flag": "Line_Normal",
+      "span": [
+        63803,
+        63850
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 227,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        64015,
+        64045
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 228,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「あのね、去年の被害者の主婦は不信心者だったらしくてね。",
+      "en": "\"Well, the victim last year, the housewife... She was a non-believer.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        64201,
+        64273
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 229,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "綿流しのお祭りに参加しなかったらしいの。」",
+      "en": " It turns out she didn't even attend the Watanagashi festival.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        64407,
+        64473
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 230,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        64759,
+        64792
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 231,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「今年の綿流しに参加しないと…オヤシロさまの怒りに触れるかもしれない、って噂。",
+      "en": "\"There was a rumor going around that if you didn't participate in the festival, you would incur Oyashiro-sama's wrath.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        64959,
+        65080
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 232,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "…圭一くんなら聞いてるんじゃないかい？」",
+      "en": " ...Didn't you hear anything about this, Keiichi-kun?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        65213,
+        65270
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 233,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そんな噂、微塵も聞いていない。",
+      "en": "I never even heard a whisper of that rumor.",
+      "flag": "Line_Normal",
+      "span": [
+        65569,
+        65614
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 234,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        65762,
+        65794
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 235,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「…じゃ、じゃあみんなのお祭りの参加は…………祟りを恐れて？！」",
+      "en": "\"...Th-Then the reason everyone was at the festival was... they were afraid of the curse!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        65954,
+        66049
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 236,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        66314,
+        66347
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 237,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「そうなんじゃないかと思うね…。",
+      "en": "\"I figured that must have been the reason...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        66491,
+        66538
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 238,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "…今年の綿流しは例年になく参加者が多いよ。」",
+      "en": " ...There were a lot more people at the Watanagashi than usual.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        66673,
+        66740
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 239,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        66998,
+        67028
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 240,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「やっぱりみんな、……怖いんでしょうね。",
+      "en": "\"I guess everyone was... just afraid after all.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        67176,
+        67226
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 241,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "オヤシロさまの祟り。」",
+      "en": " Of Oyashiro-sama's curse.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        67350,
+        67380
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 242,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        67616,
+        67648
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 243,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「………………。」",
+      "en": "\"....\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        67785,
+        67795
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 244,
+      "type": "text",
+      "speaker": null,
+      "jp": "　絶句するしかなかった……。",
+      "en": "I couldn't utter a single word...",
+      "flag": "Line_Normal",
+      "span": [
+        68090,
+        68125
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 245,
+      "type": "text",
+      "speaker": null,
+      "jp": "　この昭和の時代。",
+      "en": "In this modern age.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        68428,
+        68449
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 246,
+      "type": "text",
+      "speaker": null,
+      "jp": "　あらゆる分野が目覚しい進歩を遂げ、無知と未知の闇を照らし出してきた。",
+      "en": "Where we've made progress in all scientific fields, shedding light on the unknown and misunderstood.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        68786,
+        68888
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 247,
+      "type": "text",
+      "speaker": null,
+      "jp": "　白黒テレビは絶滅したし、宇宙ロケットは人類を月へ運んだ。",
+      "en": "Where black and white television has been eradicated and we've sent men to the moon.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        69213,
+        69299
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 248,
+      "type": "text",
+      "speaker": null,
+      "jp": "　なのに…。",
+      "en": "Even with all of our accomplishments...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        69591,
+        69632
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 249,
+      "type": "text",
+      "speaker": null,
+      "jp": "そんな近代社会なのに……？",
+      "en": " This can exist in modern society?",
+      "flag": "Line_Normal",
+      "span": [
+        69700,
+        69736
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 250,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        69913,
+        69943
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 251,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「サクラってことで近隣の町の子供会をかなり招待したらしいけど、",
+      "en": "\"Tons of invitations were sent out to neighboring towns' youth groups to help pad the numbers.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        70102,
+        70199
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 252,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "やっぱり一連の事件を受けて…あんまり参加はなかったみたいね。",
+      "en": " But after that string of events, few decided to join.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        70342,
+        70398
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 253,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        70652,
+        70682
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 254,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "　人集めに苦労してる、って町会の人がぼやいてたもの。」",
+      "en": "The municipal committee members were complaining about how hard it was to gather participants.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        70837,
+        70935
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 255,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        71229,
+        71262
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 256,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「警察もね、過去の事件は全て別個のもので関連性はないとしてるみたいだけどね。",
+      "en": "\"Also, the police are treating each case as isolated; they don't believe they're connected.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        71428,
+        71522
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 257,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "……警備ってことで私服警官をだいぶ立たせてたみたいだよ。」",
+      "en": " ...But apparently they sent quite a few plainclothes officers for security.\"",
+      "flag": "Line_Normal",
+      "span": [
+        71664,
+        71744
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 258,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナや魅音の口が重かった理由が…少しずつ見えてきた気がした。",
+      "en": "It finally began to dawn on me why Rena and Mion were reluctant to talk.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        71962,
+        72036
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 259,
+      "type": "text",
+      "speaker": null,
+      "jp": "　今年の綿流しで何も起こらなかったなら、俺には何も知らせずに済むのだろう。",
+      "en": "If nothing happened during this Watanagashi, everything would have been over with and I'd be none the wiser.",
+      "flag": "Line_Normal",
+      "span": [
+        72377,
+        72487
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 260,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……何も起こらなければそれでいい。",
+      "en": "...If nothing happened, all would be well.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        72692,
+        72736
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 261,
+      "type": "text",
+      "speaker": null,
+      "jp": "そうすれば、全ては杞憂だ。",
+      "en": " In that case, it would all end up being just crazy talk.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        72804,
+        72863
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 262,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺は初めから何も知らないふりをすればいい。",
+      "en": "I should have just pretended like I knew nothing from the beginning.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        73196,
+        73266
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 263,
+      "type": "text",
+      "speaker": null,
+      "jp": "彼女らも何もなかったかのように振舞うだろう。",
+      "en": " Then they wouldn't have had to act like nothing happened.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        73343,
+        73403
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 264,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…そしてまた、いつもの日常が戻ってくるんだ。",
+      "en": "...And we would have all gotten back to life as usual.",
+      "flag": "Line_Normal",
+      "span": [
+        73716,
+        73772
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 265,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        74162,
+        74192
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 266,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「…やっぱり刺激が強過ぎたかしら？」",
+      "en": "\"...Maybe it was just too much for him, after all.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        74338,
+        74393
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 267,
+      "type": "text",
+      "speaker": null,
+      "jp": "　女の人は緩く髪をかきあげながらため息をつく。",
+      "en": "The woman ran her fingers through her hair as she sighed.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        74706,
+        74765
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 268,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        75013,
+        75045
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 269,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「い、いえ、…そんな、",
+      "en": "\"N-No... It wasn't,",
+      "flag": "Line_Continue",
+      "span": [
+        75184,
+        75206
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 270,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "全然…、」",
+      "en": " not at all...\"",
+      "flag": "Line_Normal",
+      "span": [
+        75361,
+        75379
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 271,
+      "type": "text",
+      "speaker": null,
+      "jp": "　精一杯強がったつもりだったが、かえって狼狽ぶりを露呈するだけだ。",
+      "en": "I had tried to act strong, but that just served to emphasize how much the information had unsettled me.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        75601,
+        75706
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 272,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹さんはそんな俺の様子を見て、少し後悔しているようだった。",
+      "en": "After seeing how I looked, Tomitake-san appeared to regret saying anything.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        76035,
+        76112
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 273,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そしてひとつ息を吐くと、いやに明るく振舞いながら言った。",
+      "en": "Letting out a sigh, he then spoke, forcing an awkward, upbeat demeanor.",
+      "flag": "Line_Normal",
+      "span": [
+        76437,
+        76510
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 274,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        76779,
+        76812
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 275,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「まさか圭一くん、祟りなんて信じてるわけじゃないだろ？」",
+      "en": "\"Keiichi-kun, surely you don't believe in such things as curses.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        76968,
+        77037
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 276,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        77276,
+        77308
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 277,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「…そりゃ…まぁ……。」",
+      "en": "\"...Well... no...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        77448,
+        77470
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 278,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        77737,
+        77770
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 279,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「全ての事件が原因不明で犯人も手口もナゾ、っていうなら僕も祟りを疑ってもいいよ。",
+      "en": "\"If the causes of all of the crimes were unknown, with the perpetrators and their methods all mysteries, then I'd concede the possibility of a curse.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        77938,
+        78090
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 280,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        78357,
+        78390
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 281,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　だけど実際には違う。",
+      "en": "But that's not how things are in reality.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        78529,
+        78572
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 282,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "どの事件もちゃんと警察が捜査して真相や犯人を究明してる。」",
+      "en": " Police investigations have already uncovered the truth and perpetrators for all of the cases.\"",
+      "flag": "Line_Normal",
+      "span": [
+        78714,
+        78812
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 283,
+      "type": "text",
+      "speaker": null,
+      "jp": "　警察という単語がなんだかとても頼もしく感じられた。",
+      "en": "Hearing him say \"police\" made me feel a lot better.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        79020,
+        79075
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 284,
+      "type": "text",
+      "speaker": null,
+      "jp": "　祟りというキーワードと最も対に位置すると思ったからだ。",
+      "en": "It was perfect for repelling the word \"curse.\"",
+      "flag": "Line_Normal",
+      "span": [
+        79398,
+        79448
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 285,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        79784,
+        79817
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 286,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「……例えば、一番最初のバラバラ殺人。",
+      "en": "\"...The first one, the dismemberment, for example.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        79964,
+        80017
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 287,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "言ったよね？",
+      "en": " I told you, didn't I?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        80136,
+        80160
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 288,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　犯人は１人を残して全員逮捕されてる。",
+      "en": " All but one of the perpetrators were arrested.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        80292,
+        80341
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 289,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "残った１人だって時間の問題さ。",
+      "en": " It's only a matter of time for the last one.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        80469,
+        80516
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 290,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        80616,
+        80649
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 291,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "動機だって、酒の上での口論からと判明してる。",
+      "en": " The motive turned out to have been an argument they had while intoxicated. ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        80799,
+        80877
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 292,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "祟りなんかじゃない。",
+      "en": "That's no curse.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        81009,
+        81027
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 293,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "……だろ？」",
+      "en": " ...Don't you agree?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        81146,
+        81170
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 294,
+      "type": "text",
+      "speaker": null,
+      "jp": "　確かに…綿流しの日に起こった事件でさえなければ、祟りとは無縁な事件だと思う…。",
+      "en": "That was true. If it didn't happen on the day of the Watanagashi, then I wouldn't think it was related to the curse at all...",
+      "flag": "Line_Normal",
+      "span": [
+        81518,
+        81645
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 295,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        81832,
+        81865
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 296,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「次の、誘致派の夫婦の事故死だってそうさ。",
+      "en": "\"The accidental deaths of the couple who supported the dam is the same.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        82014,
+        82088
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 297,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "恨みを買う立場だったからね、警察が特に入念に捜査したと思うよ。",
+      "en": " He was in a position that made others hate him. The police made a point of investigating from that angle.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        82232,
+        82340
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 298,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "それで発表は事故。",
+      "en": " They concluded it was an accident. ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        82462,
+        82500
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 299,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        82609,
+        82642
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 300,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "他殺じゃない。」",
+      "en": "Not foul play.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        82778,
+        82796
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 301,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        83047,
+        83079
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 302,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「でも……また綿流しの日に起きたんですよね…？」",
+      "en": "\"But they both happened on the day of the festival, right...?\"",
+      "flag": "Line_Normal",
+      "span": [
+        83231,
+        83297
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 303,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        83591,
+        83624
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 304,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「ははは。",
+      "en": "\"Ha ha ha.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        83757,
+        83770
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 305,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "考えてもみなよ圭一くん。",
+      "en": " Just think about it, Keiichi-kun.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        83895,
+        83931
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 306,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "…雛見沢に敵が多かった彼が、地元のお祭りにおちおち参加できると思うかい？",
+      "en": " Do you think people with a lot of enemies here in Hinamizawa could participate easily in a local festival?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        84080,
+        84189
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 307,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        84449,
+        84482
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 308,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　彼にとっては綿流しの時期は特に雛見沢に居づらい時期に違いないよ。",
+      "en": "It would be especially hard for them to be around during the Watanagashi.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        84643,
+        84718
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 309,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        84987,
+        85020
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 310,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　だからわざわざこの時期に旅行をし、意図的に雛見沢を離れようとしたんじゃないかな？」",
+      "en": "So they probably left Hinamizawa intentionally around this time of year to travel, don't you think?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        85190,
+        85293
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 311,
+      "type": "text",
+      "speaker": null,
+      "jp": "　いまひとつピンと来ない説明だったが、富竹さんが何を言おうとしているのかはなんとなく伝わった。",
+      "en": "It wasn't a very clear explanation, but I sort of understood what Tomitake-san was getting at.",
+      "flag": "Line_Normal",
+      "span": [
+        85654,
+        85750
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 312,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だから俺は敢えて素直に、そうだと思えるに足る疑問をぶつけてみた。",
+      "en": "So I pressed on earnestly, asking more questions so that I could convince myself.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        85972,
+        86055
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 313,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        86340,
+        86372
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 314,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「じゃあ富竹さん…その次に死んだ神主さんはどうです？",
+      "en": "\"Then, Tomitake-san, what about the priest who died after that?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        86526,
+        86592
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 315,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　原因不明の奇病だ、って。",
+      "en": " The one with the unknown illness.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        86714,
+        86750
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 316,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "…それも、またしても綿流しの日に…。」",
+      "en": " ...That also happened on the day of the festival.\"",
+      "flag": "Line_Normal",
+      "span": [
+        86882,
+        86936
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 317,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        87259,
+        87292
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 318,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「神主さんはもっと説明が付き易いよ。",
+      "en": "\"It's even easier to explain what happened to the Shinto priest.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        87438,
+        87505
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 319,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "綿流しのお祭りは神主さんにとっては年に一度の大行事。過労に体調不良が重なったんだろうね。",
+      "en": " The Watanagashi is a really big event that happens once a year. It was probably from all the built-up stress. ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        87662,
+        87775
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 320,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        87884,
+        87917
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 321,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "あるいは元々持病持ちだったのかもしれない。」",
+      "en": "Or it may have been because of a pre-existing condition.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        88067,
+        88127
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 322,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        88385,
+        88417
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 323,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「でも、奇病ですよ？",
+      "en": "\"But it was an unknown illness.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        88551,
+        88585
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 324,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　この医学の進歩した時代に原因不明なんて…。」",
+      "en": " It's hard to believe such a thing could exist with all our advances in medicine...\"",
+      "flag": "Line_Normal",
+      "span": [
+        88721,
+        88808
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 325,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        88941,
+        88974
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 326,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「尾ひれだよ。",
+      "en": "\"It's just an exaggeration.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        89109,
+        89139
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 327,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "噂が噂を呼んだだけさ。",
+      "en": " Rumors making rumors.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        89263,
+        89287
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 328,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        89563,
+        89596
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 329,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　２年立て続けに事件が起これば誰だって過敏になるよ。",
+      "en": "Anyone would get worked up over having incidents happen two years in a row.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        89750,
+        89827
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 330,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "……急死は確かに不自然だったかもしれないけど。",
+      "en": " The sudden death is quite unnatural, though...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        89963,
+        90012
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 331,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        90295,
+        90328
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 332,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　こういう死に方をすると必ず警察が検死をする。",
+      "en": "Of course, the police ordered an autopsy because of the strange way he died.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        90479,
+        90557
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 333,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "…で、事件性は発見されなかったんだろ？",
+      "en": " ...But there wasn't enough for them to open a full investigation, you know?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        90689,
+        90767
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 334,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　本当に偶然の病死なんだよ。」",
+      "en": " Turns out it was just a sudden death due to illness.\"",
+      "flag": "Line_Normal",
+      "span": [
+        90895,
+        90952
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 335,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        91097,
+        91129
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 336,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「…確か神主の奥さんが自殺してますよね？",
+      "en": "\"...The priest's wife committed suicide, correct?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        91277,
+        91329
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 337,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　じゃあこれは？」",
+      "en": " What about that?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        91451,
+        91472
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 338,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        91772,
+        91805
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 339,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「すでに説明したとおりさ。",
+      "en": "\"I believe I already explained that.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        91946,
+        91985
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 340,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "３年目の事件に村人たちは動揺していた。",
+      "en": " Everyone was shaken up by the incidents happening for a third year.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        92117,
+        92187
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 341,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "信心深い人たちはすぐに祟りだと決めてかかったのさ。",
+      "en": " Those who are of strong faith were quick to believe it was the work of the curse. ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        92325,
+        92410
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 342,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        92519,
+        92552
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 343,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "……もちろん、神主の奥さんもね。",
+      "en": "...Of course, that included the priest's wife.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        92696,
+        92744
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 344,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        93024,
+        93057
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 345,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　自殺の際に、死んでオヤシロさまの怒りをお鎮めする",
+      "en": "Apparently they found a suicide note that said something like:",
+      "flag": "Line_Continue",
+      "span": [
+        93210,
+        93274
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 346,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "……",
+      "en": " ...",
+      "flag": "Line_Continue",
+      "span": [
+        93368,
+        93374
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 347,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "みたいな遺書が見つかったらしいし。」",
+      "en": " 'My death will quell Oyashiro-sama's anger.'\"",
+      "flag": "Line_Normal",
+      "span": [
+        93498,
+        93547
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 348,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        93695,
+        93727
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 349,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「じゃあじゃあ……次の主婦の事件は？",
+      "en": "\"Well, then, how about... the next incident, with the housewife?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        93873,
+        93940
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 350,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　またしても綿流しの日に！」",
+      "en": " That happened on the day of the Watanagashi too!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        94067,
+        94120
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 351,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        94402,
+        94435
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 352,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「この事件は犯人も逮捕されて解決してるよ。",
+      "en": "\"The perpetrator has already been caught and the case has been closed.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        94584,
+        94657
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 353,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "一種の異常者で、雛見沢の祟り騒ぎを面白がって再現したと自供してる。」",
+      "en": " Turns out it was just some nutjob trying to continue the legacy of the Hinamizawa curse.\"",
+      "flag": "Line_Normal",
+      "span": [
+        94804,
+        94897
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 354,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        95049,
+        95081
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 355,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「じゃあじゃあじゃあ！…次の年の事件は？！",
+      "en": "\"Then... Then...! ...How about the incident the next year!?",
+      "flag": "Line_Continue",
+      "span": [
+        95230,
+        95292
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 356,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　…あ、えぇと…。」",
+      "en": " ...Oh, uh...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        95452,
+        95469
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 357,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そうだ。その次の年は今年だ。",
+      "en": "Oh, yeah. This year is the next year.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        95765,
+        95804
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 358,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹さんが明るく笑う。",
+      "en": "Tomitake-san gave a hearty laugh.",
+      "flag": "Line_Normal",
+      "span": [
+        96221,
+        96256
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 359,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        96442,
+        96475
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 360,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「もう何も起こらないよ。",
+      "en": "\"Nothing will happen.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        96615,
+        96639
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 361,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "今度こそね。",
+      "en": " Not this year.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        96758,
+        96775
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 362,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "…オヤシロさまの祟りなんて元々ない。",
+      "en": " ...There was never a curse to begin with.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        96906,
+        96950
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 363,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "一連の偶然を、あると信じている人たちがそうだと吹聴しているだけさ。」",
+      "en": " It's just that a group of people believed it was the explanation for a string of coincidences.\"",
+      "flag": "Line_Normal",
+      "span": [
+        97097,
+        97196
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 364,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…ようやく、脳のコンピューターが冷静を取り戻してきた。",
+      "en": "...My internal computer finally got itself back on track.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        97408,
+        97467
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 365,
+      "type": "text",
+      "speaker": null,
+      "jp": "　冷静を失い、ややもするとパニックを起こしていた自分のお子様加減が恥ずかしい…。",
+      "en": "I felt a bit embarrassed by how childish I'd become after losing control and panicking.",
+      "flag": "Line_Normal",
+      "span": [
+        97814,
+        97903
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 366,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        98102,
+        98135
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 367,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「僕は圭一くんが雛見沢をとても好きだと思ってること、よく知ってるよ。",
+      "en": "\"I can see very clearly now that Keiichi-kun really does love Hinamizawa.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        98297,
+        98373
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 368,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "……仮にオヤシロさまの祟りが実在したとしても。",
+      "en": " Even if Oyashiro-sama's curse actually did exist,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        98509,
+        98561
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 369,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "そんな圭一くんに祟りがあるなんてとても思えないね。」",
+      "en": " I can't imagine that Keiichi-kun would become a target.\"",
+      "flag": "Line_Normal",
+      "span": [
+        98700,
+        98760
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 370,
+      "type": "text",
+      "speaker": null,
+      "jp": "　心が軽くなる。",
+      "en": "I felt very relieved.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        98932,
+        98955
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 371,
+      "type": "text",
+      "speaker": null,
+      "jp": "　今夜聞いた話は早く忘れるべきなんだろうな。",
+      "en": "I should probably just forget everything I heard tonight.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        99266,
+        99325
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 372,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナや魅音たちには明日、いつものように笑顔で向かい合おう。",
+      "en": "I'll greet Rena and Mion tomorrow with the same smile as always.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        99652,
+        99718
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 373,
+      "type": "text",
+      "speaker": null,
+      "jp": "　みんなだって今夜が無事過ぎ去り、俺を不安がらせることなく明日からを過ごして行くことを望んでいるはずだ。",
+      "en": "They'd probably also like tonight to end without incident, so they can continue on tomorrow without having worried me.",
+      "flag": "Line_Normal",
+      "span": [
+        100089,
+        100209
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 374,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺のそんな様子を見て取ったのか、岩に腰掛けて耳を傾けていた女の人が、伸びをしながら立ちあがった。",
+      "en": "Perhaps seeing my change in attitude, the woman who had been listening in stretched as she got up from the rock she was sitting on.",
+      "flag": "Line_Normal",
+      "span": [
+        100463,
+        100596
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 375,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        100734,
+        100764
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 376,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「……さて、と。",
+      "en": "\"...Well, then.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        100900,
+        100918
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 377,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "そろそろ私は戻らないとね。」",
+      "en": " I should be getting back.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        101045,
+        101075
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 378,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        101326,
+        101359
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 379,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「おっと…！　僕も少々長くお喋りし過ぎたかな！」",
+      "en": "\"Goodness! I think I may have gone on a bit too long!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        101511,
+        101569
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 380,
+      "type": "text",
+      "speaker": null,
+      "jp": "　あれだけいた大勢の人々の姿はすっかり減り、今では夕涼みを楽しむ何組かの家族連れが目に留まるだけだ。",
+      "en": "There were so few people compared to the crowd from before. I could only make out a few groups of families enjoying the cool evening air.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        101936,
+        102075
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 381,
+      "type": "text",
+      "speaker": null,
+      "jp": "　時計を見ると…たっぷり小一時間くらいは話しこんでしまったようだった。",
+      "en": "I looked at my watch; it seemed we'd talked for the better part of an hour.",
+      "flag": "Line_Normal",
+      "span": [
+        102412,
+        102489
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 382,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        102638,
+        102668
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 383,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「圭一くんもお友達といっしょに来たんでしょ？",
+      "en": "\"Didn't you come along with your friends, Keiichi-kun?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        102818,
+        102875
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 384,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "　みんなを捜したら？」",
+      "en": " Not going to look for them?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        102999,
+        103031
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 385,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        103289,
+        103321
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 386,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「…そうだった…！",
+      "en": "\"...Oh, yeah...!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        103458,
+        103477
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 387,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　みんな、俺のことを捜してるかもしれない！」",
+      "en": " They might all be looking for me!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        103612,
+        103650
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 388,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        103907,
+        103940
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 389,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「はははは！",
+      "en": "\"Heheheheh!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        104074,
+        104088
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 390,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　女の子に捜させるなんてなかなかの罪人だねぇ。」",
+      "en": " You're quite the scoundrel, making the girls look for you.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        104225,
+        104288
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 391,
+      "type": "speaker",
+      "speaker": "Woman",
+      "jp": "<color=#f5e6d3>女性</color>",
+      "en": "<color=#f5e6d3>Woman</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        104675,
+        104705
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 392,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "「じゃあね、おやすみなさい圭一くん。",
+      "en": "\"See you, Keiichi-kun. Have a nice night.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        104851,
+        104895
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 393,
+      "type": "text",
+      "speaker": "Woman",
+      "jp": "…ジロウさんもね。また後ほど。」",
+      "en": " ...You too, Jirou-san. I'll see you a bit later.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        105024,
+        105077
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 394,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…富竹さんも充分に罪人みたいだぞ。（そうか、ジロウさんて言うのか…）",
+      "en": "...Tomitake-san seems to be quite the scoundrel himself. (So his name is Jirou...)",
+      "flag": "Line_Normal",
+      "span": [
+        105414,
+        105498
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 395,
+      "type": "text",
+      "speaker": null,
+      "jp": "　女の人はお尻の埃を払うと、まだ撤収で賑わう境内の方へ去っていった。",
+      "en": "After dusting off her backside, she disappeared into the crowd of people still busy cleaning up the shrine grounds.",
+      "flag": "Line_Normal",
+      "span": [
+        105791,
+        105908
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 396,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        106173,
+        106202
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 397,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「圭一く〜ん！！",
+      "en": "\"Keiichi-kun~!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        106338,
+        106356
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 398,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　ごめんなさぁ〜い！！」",
+      "en": " So sorry~!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        106481,
+        106497
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 399,
+      "type": "text",
+      "speaker": null,
+      "jp": "　入れ替わりでレナが駆けて来るのが見えた。",
+      "en": "In her place, Rena came running over.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        106953,
+        106992
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 400,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その後にはみんなの姿も見える。",
+      "en": "I could see all the others behind her.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        107291,
+        107331
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 401,
+      "type": "text",
+      "speaker": null,
+      "jp": "　噂すればなんとやらだな。",
+      "en": "Speak of the devil.",
+      "flag": "Line_Normal",
+      "span": [
+        107624,
+        107645
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 402,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        107931,
+        107960
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 403,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「悪ぃ悪ぃ圭ちゃん…！",
+      "en": "\"My bad, Kei-chan...!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        108099,
+        108123
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 404,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　すっかり話しこんじゃっててさ！」",
+      "en": " We got so caught up in our discussion!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        108253,
+        108296
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 405,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺の方だってみんなのことをすっかり忘れて話しこんでいたからな、おあいこだ。",
+      "en": "I'd completely forgotten about them while caught up in my own conversation, so we were even.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        108639,
+        108733
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 406,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        109215,
+        109246
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 407,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「あぁら、富竹さんもご一緒でございましたの！",
+      "en": "\"My, so Tomitake-san was with you!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        109396,
+        109433
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 408,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　丁度よかったですわぁ〜！！」",
+      "en": " This works out perfectly!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        109561,
+        109592
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 409,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        110001,
+        110030
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 410,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「今日の射的の結果発表がありますです。」",
+      "en": "\"We still need to settle the shooting gallery competition.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        110178,
+        110241
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 411,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        110668,
+        110701
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 412,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「あ、…そ、そうだったねぇ…！",
+      "en": "\"Ah, th-that's right...!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        110844,
+        110871
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 413,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　結局、ビリは僕なのかな？」",
+      "en": " So I guess I'm gonna end up dead last?\"",
+      "flag": "Line_Normal",
+      "span": [
+        110998,
+        111041
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 414,
+      "type": "text",
+      "speaker": null,
+      "jp": "　結局今日の勝負は、俺の劇的な勝利の後、梨花ちゃんが挑むが、何しろもう標的がほとんど残っていない。",
+      "en": "In the end, after my dramatic victory, Rika-chan was the last challenger. But there weren't many targets left.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        111535,
+        111647
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 415,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…あるにはあるが、どれも小さくて難度の高い的ばかり。",
+      "en": "The ones remaining were all tiny and difficult to hit.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        111968,
+        112024
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 416,
+      "type": "text",
+      "speaker": null,
+      "jp": "　しっかり狙って撃つが３発とも見事に外し、富竹さんと同着ビリとなったハズだった。",
+      "en": "She did take her time and aim, but all three shots completely missed. She was to end up sharing the loser's crown with Tomitake-san.",
+      "flag": "Line_Normal",
+      "span": [
+        112371,
+        112505
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 417,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…が、店頭でみぃみぃと泣きだし、露店のオヤジを秒殺。",
+      "en": "...However, she did her little meeping cry in front of the owner, and he turned to mush instantly.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        112841,
+        112941
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 418,
+      "type": "text",
+      "speaker": null,
+      "jp": "　残念賞としてガムを入手。",
+      "en": "She was given a pack of gum as a consolation prize.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        113234,
+        113287
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 419,
+      "type": "text",
+      "speaker": null,
+      "jp": "　これによってビリを回避するという暴挙にて見事ビリを回避したのだった。",
+      "en": "Her methods were a bit audacious, but she did avoid being the loser rather magnificently.",
+      "flag": "Line_Normal",
+      "span": [
+        113624,
+        113715
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 420,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        113937,
+        113969
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 421,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「……思うに梨花ちゃんて、…結構タヌキだろ。」",
+      "en": "\"...Come to think of it, Rika-chan is quite the trickster.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        114120,
+        114183
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 422,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        114558,
+        114587
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 423,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「圭一の言ってる意味がわかりませんです。」",
+      "en": "\"I have no idea what Keiichi is talking about.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        114736,
+        114787
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 424,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        115180,
+        115209
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 425,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「なワケで！　ビリは富竹さんに決まり〜！！！」",
+      "en": "\"Now then! It's decided that Tomitake-san is dead last~!!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        115360,
+        115423
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 426,
+      "type": "text",
+      "speaker": null,
+      "jp": "　みんなできゃっきゃと騒ぎながら拍手。富竹さんはよくわからず照れて苦笑している。",
+      "en": "Everyone cheered and applauded. Tomitake-san smiled wryly, slightly bewildered.",
+      "flag": "Line_Normal",
+      "span": [
+        115770,
+        115851
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 427,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        116196,
+        116225
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 428,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「じゃ〜富竹さん、覚悟はいいかなぁ？　罰ゲーム！！」",
+      "en": "\"So~ Tomitake-san, are you ready? Penalty time!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        116379,
+        116432
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 429,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        116800,
+        116833
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 430,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「え？　あ、……忘れてた！！」",
+      "en": "\"Huh? Oh, I completely forgot about that!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        116976,
+        117023
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 431,
+      "type": "text",
+      "speaker": null,
+      "jp": "　甘いぜ富竹さん。これがあるからうちの部は負けられないんだよ…。",
+      "en": "You're too naive, Tomitake-san. This is why you've got to avoid losing in our club...",
+      "flag": "Line_Normal",
+      "span": [
+        117354,
+        117441
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 432,
+      "type": "text",
+      "speaker": null,
+      "jp": "　魅音がポケットからマジックを引きぬく。",
+      "en": "Mion pulled a felt-tip marker from her pocket.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        117647,
+        117695
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 433,
+      "type": "text",
+      "speaker": null,
+      "jp": "……あぁ、アレだな。",
+      "en": " ...Oh, it's that.",
+      "flag": "Line_Normal",
+      "span": [
+        117760,
+        117780
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 434,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        117925,
+        117957
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 435,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「魅音、武士の情けだ。",
+      "en": "\"Show him some mercy, Mion.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        118096,
+        118126
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 436,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "せめて水性にしてやれ。",
+      "en": " At lease use a washable marker.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        118250,
+        118284
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 437,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "油性は辛い。」",
+      "en": " A permanent one is too harsh.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        118404,
+        118438
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 438,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        118827,
+        118856
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 439,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「あはは、油性じゃないとだめだよ。",
+      "en": "\"Ahaha, it just has to be permanent.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        119001,
+        119040
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 440,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "お洗濯したら落ちちゃうじゃない。」",
+      "en": " Water-based marker would come off in the laundry.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        119170,
+        119224
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 441,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        119479,
+        119512
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 442,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「わわ！　なんだいなんだい？！",
+      "en": "\"Whoa, whoa! What is this!?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        119655,
+        119685
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 443,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "　お手柔らかに頼むよ？！」",
+      "en": " Please take it easy on me!!\"",
+      "flag": "Line_Normal",
+      "span": [
+        119811,
+        119843
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 444,
+      "type": "text",
+      "speaker": null,
+      "jp": "　みんなで富竹さんを羽交い締めにし、そこに魅音がマジックを片手に近付いていく。",
+      "en": "All of us pinned his arms behind his back and Mion approached him with the marker in one hand.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        120077,
+        120173
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 445,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        120412,
+        120441
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 446,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「きゅきゅきゅ、っと！」",
+      "en": "\"Aaand squip, squip, squip!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        120581,
+        120613
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 447,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが魅音が書いたのは顔面でなく、富竹さんの着ているシャツにだった。",
+      "en": "But she didn't write on Tomitake-san's face... She wrote on the shirt he was wearing.",
+      "flag": "Line_Normal",
+      "span": [
+        120948,
+        121035
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 448,
+      "type": "text",
+      "speaker": null,
+      "jp": "“今年こそメジャーデビューだね！　魅音”",
+      "en": "\"You'd better have your big break this year! -Mion\"",
+      "flag": "Line_Normal",
+      "span": [
+        121484,
+        121539
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 449,
+      "type": "text",
+      "speaker": null,
+      "jp": "　次にマジックを受け取ったレナは”今度写真も見せて下さいね☆　レナ”。",
+      "en": "Rena took up the marker next. \"Show me your photos next time, okay?☆ -Rena\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        121765,
+        121844
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 450,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ちょっぴり微笑ましくなり、苦笑いしてしまった。",
+      "en": "It was a little heartwarming, and I just had to laugh.",
+      "flag": "Line_Normal",
+      "span": [
+        122159,
+        122215
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 451,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        122685,
+        122718
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 452,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「はは、これじゃあ罰ゲームってより、寄せ書きじゃないか。」",
+      "en": "\"Haha, this is more like a farewell card than a penalty.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        122875,
+        122936
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 453,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        123201,
+        123232
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 454,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「ほほほ！　私は甘くはありませんのよ？",
+      "en": "\"Ho ho ho! I'm not as soft as the rest!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        123379,
+        123421
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 455,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　ちゃんと罰ゲームで行きますわぁ！」",
+      "en": " I'll make sure this is a proper penalty!\"",
+      "flag": "Line_Normal",
+      "span": [
+        123552,
+        123597
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 456,
+      "type": "text",
+      "speaker": null,
+      "jp": "“やーいビリ！　沙都子”",
+      "en": "\"Haha~ dead last! -Satoko\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        123877,
+        123907
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 457,
+      "type": "text",
+      "speaker": null,
+      "jp": "“次回はがんばりましょう。　梨花”",
+      "en": "\"Try harder next time. -Rika\"",
+      "flag": "Line_Normal",
+      "span": [
+        124209,
+        124242
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 458,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        124600,
+        124631
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 459,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「圭一さんもどうぞでございます。」",
+      "en": "\"Here you go, Keiichi-san.\"",
+      "flag": "Line_Normal",
+      "span": [
+        124776,
+        124807
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 460,
+      "type": "text",
+      "speaker": null,
+      "jp": "　なんて書いていいか戸惑ったが、この罰ゲームを考えれば……これが一番妥当だろう。",
+      "en": "I couldn't decide what to write, but based on what kind of penalty this was... this was probably the most appropriate.",
+      "flag": "Line_Normal",
+      "span": [
+        125184,
+        125304
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 461,
+      "type": "text",
+      "speaker": null,
+      "jp": "“また遊びに来てください。　圭一”",
+      "en": "\"Come back and play again. -Keiichi\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        125495,
+        125535
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 462,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹さんはずっと黙っていた。",
+      "en": "Tomitake-san was silent the entire time.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        125833,
+        125875
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 463,
+      "type": "text",
+      "speaker": null,
+      "jp": "　初めは面食らっている様子だったが、最後の方は違う表情を浮かべていた。",
+      "en": "At first he was quite bewildered, but now he had a different look on his face.",
+      "flag": "Line_Normal",
+      "span": [
+        126212,
+        126292
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 464,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        126561,
+        126594
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 465,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「これを着たまま帰京するのも…罰ゲームの内に入るのかな？」",
+      "en": "\"So I have to wear this all the way back to Tokyo as part of the penalty?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        126751,
+        126829
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 466,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        127224,
+        127253
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 467,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「もっちろん！　ちゃんと着たまま家に帰ってね〜！」",
+      "en": "\"Of course! You'd better wear it all the way home~!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        127406,
+        127462
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 468,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        127934,
+        127963
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 469,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あははは、次に来るときにも着てきてくれるといいな。",
+      "en": "\"Ahahaha, you could wear it when you come back.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        128117,
+        128167
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 470,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "…いいな！」",
+      "en": " It would be nice!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        128286,
+        128308
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 471,
+      "type": "text",
+      "speaker": null,
+      "jp": "　感極まった様子だった。",
+      "en": "He appeared deeply moved.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        128599,
+        128626
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 472,
+      "type": "text",
+      "speaker": null,
+      "jp": "　恥ずかしさとか、他にもいろんな感情のごちゃ混ぜになった、真っ赤な顔だった。",
+      "en": "Embarrassment mixed with a wealth of other emotions made him turn a bright red.",
+      "flag": "Line_Normal",
+      "span": [
+        128969,
+        129050
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 473,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        129388,
+        129421
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 474,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「わかった。次に来るときもこれを着てくるよ。",
+      "en": "\"Understood. I'll wear this the next time I come here.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        129571,
+        129628
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 475,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "約束する！」",
+      "en": " I promise!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        129747,
+        129762
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 476,
+      "type": "text",
+      "speaker": null,
+      "jp": "　みんなの歓声と拍手。",
+      "en": "Everyone cheered and applauded.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        130051,
+        130084
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 477,
+      "type": "text",
+      "speaker": null,
+      "jp": "　今夜でお別れする仲間への最高のプレゼントだった。",
+      "en": "It was the finest parting gift possible for a buddy heading out tonight.",
+      "flag": "Line_Normal",
+      "span": [
+        130401,
+        130475
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 478,
+      "type": "text",
+      "speaker": null,
+      "jp": "　境内の方に富竹さんの連れの女の人がいるのが見えた。",
+      "en": "I saw the woman who was with Tomitake-san standing near the festival grounds.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        130683,
+        130762
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 479,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹さんもそれに気付いているようで、もう別れの時が来たことを悟る。",
+      "en": "It seemed Tomitake-san noticed her too, and knew it was time to leave.",
+      "flag": "Line_Normal",
+      "span": [
+        131097,
+        131169
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 480,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        131496,
+        131525
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 481,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「お連れ様がお待ちみたいじゃ〜ん？",
+      "en": "\"Seems like your guest is waiting~!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        131670,
+        131708
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 482,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　そろそろお時間かなぁ？",
+      "en": " Isn't it about time?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        131833,
+        131856
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 483,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　ん〜？」",
+      "en": " Hmm~?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        131974,
+        131984
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 484,
+      "type": "speaker",
+      "speaker": "Tomitake",
+      "jp": "<color=#945c44>富竹</color>",
+      "en": "<color=#945c44>Tomitake</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        132363,
+        132396
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 485,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "「ん、",
+      "en": "\"Yeah,",
+      "flag": "Line_Continue",
+      "span": [
+        132527,
+        132536
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 486,
+      "type": "text",
+      "speaker": "Tomitake",
+      "jp": "ん〜、そうみたいだねぇ…はは。」",
+      "en": " that's certainly how it seems... haha.\"",
+      "flag": "Line_Normal",
+      "span": [
+        132702,
+        132745
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 487,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹さんは女の人の元へ歩いていき、待たせたことを詫びているようだった。",
+      "en": "Tomitake-san headed off towards her and seemed to apologize for making her wait.",
+      "flag": "Line_Normal",
+      "span": [
+        133059,
+        133141
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 488,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺たちはめいめいの言葉を富竹さんに投げかける。",
+      "en": "We all shouted stuff at Tomitake-san.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        133413,
+        133452
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 489,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その度に富竹さんは振り返り、手を振ってくれた。",
+      "en": "Each time we did, he looked back and waved his hand.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        133767,
+        133821
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 490,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……やがてその後姿は夜の闇に溶けこみ見えなくなった。",
+      "en": "...Eventually, he faded into the darkness of the night, out of sight.",
+      "flag": "Line_Normal",
+      "span": [
+        134142,
+        134213
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 491,
+      "type": "text",
+      "speaker": null,
+      "jp": "　わりとあっさりとした別れ際だったな。",
+      "en": "It was quite the casual farewell.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        134407,
+        134442
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 492,
+      "type": "text",
+      "speaker": null,
+      "jp": "　みんなにとってはこれが初めての別れじゃない。",
+      "en": "This wasn't the first time any of us had seen someone off.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        134755,
+        134815
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 493,
+      "type": "text",
+      "speaker": null,
+      "jp": "　もう何度もしてきたことなんだ。",
+      "en": "They had done the same thing many times before.",
+      "flag": "Line_Normal",
+      "span": [
+        135114,
+        135163
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 494,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        135431,
+        135460
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 495,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「…行っちゃったね。」",
+      "en": "\"...He's gone.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        135599,
+        135618
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 496,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        136005,
+        136034
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 497,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「じゃ、うちらも引き上げるかね！」",
+      "en": "\"Well, it's about time we take off too!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        136179,
+        136223
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 498,
+      "type": "text",
+      "speaker": null,
+      "jp": "　梨花ちゃんは実行委員さん同士で集まりがあるらしいので残るらしい。沙都子もそのオマケだ。",
+      "en": "Rika-chan had to stay behind with the other committee members, since they were having a meeting. Satoko was tagging along with her.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        136578,
+        136711
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 499,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺はいつもの下校チームで帰宅する。",
+      "en": "I headed back home with the usual suspects.",
+      "flag": "Line_Normal",
+      "span": [
+        137014,
+        137059
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 500,
+      "type": "text",
+      "speaker": null,
+      "jp": "　帰り道で、今日の戦果についていろいろと盛り上がった。",
+      "en": "The walk back was quite lively, with talk of the day's war stories.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        137429,
+        137498
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 501,
+      "type": "text",
+      "speaker": null,
+      "jp": "　あそこはああすればよかったとか、これにはやられた、とか。",
+      "en": "Should have done this, should have done that, that kind of stuff.",
+      "flag": "Line_Normal",
+      "span": [
+        137823,
+        137890
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 502,
+      "type": "text",
+      "speaker": null,
+      "jp": "　魅音と別れ、レナと２人。",
+      "en": "Rena and I parted ways with Mion, and then it was just the two of us.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        138151,
+        138222
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 503,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そして俺の自宅につきレナとも別れる。",
+      "en": "Then we got to my house and I parted ways with Rena as well.",
+      "flag": "Line_Normal",
+      "span": [
+        138527,
+        138589
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 504,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        138725,
+        138757
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 505,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「こんな時間だけど、…１人で大丈夫か？」",
+      "en": "\"It's already pretty late. Are you alright by yourself?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        138905,
+        138965
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 506,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        139359,
+        139388
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 507,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「うん、全然平気だよ！",
+      "en": "\"Yeah, I'm perfectly fine!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        139527,
+        139556
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 508,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　近いし。走って行くし。」",
+      "en": " It's close. I'm going to run, too.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        139682,
+        139721
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 509,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        139966,
+        139998
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 510,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「…ヘンなヤツがいたら大声出せよ。」",
+      "en": "\"...If you run into some weirdo, just yell.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        140144,
+        140192
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 511,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        140568,
+        140597
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 512,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「出したら…助けに来てくれるのかな？……かな？」",
+      "en": "\"If I do shout... will you come and save me, maybe? ...Maybe?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        140749,
+        140815
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 513,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        141051,
+        141083
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 514,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「聞こえたらな。」",
+      "en": "\"If I hear you.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        141220,
+        141240
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 515,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        141632,
+        141661
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 516,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「はぅ…！",
+      "en": "\"Hau...!",
+      "flag": "Line_Continue",
+      "span": [
+        141794,
+        141805
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 517,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　…………ぅ、うん！",
+      "en": " ...O-Okay!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        141965,
+        141978
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 518,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　聞こえるくらい、大きな声を出すね！」",
+      "en": " I'll scream loud enough so you can hear me!\"",
+      "flag": "Line_Normal",
+      "span": [
+        142110,
+        142158
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 519,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナはこれ以上ないくらい、ぶんぶんと腕を振りまわしながら元気よく去って行った。",
+      "en": "Merrily spinning her arms around at high speed, Rena dashed off.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        142483,
+        142549
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 520,
+      "type": "text",
+      "speaker": null,
+      "jp": "　大丈夫。あの状態のレナなら大の大人でもかなうまい。",
+      "en": "She was fine. In that mode, not even an adult could stand against her.",
+      "flag": "Line_Normal",
+      "span": [
+        142868,
+        142940
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 521,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナの賑やかな気配が消え、ようやく静寂が戻る。",
+      "en": "Rena's cheerful presence disappeared and it finally became quiet again.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        143144,
+        143217
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 522,
+      "type": "text",
+      "speaker": null,
+      "jp": "　誰もが微塵ほども口にしない祟りの話。",
+      "en": "The curse that not a soul mentioned, even under their breath.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        143541,
+        143604
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 523,
+      "type": "text",
+      "speaker": null,
+      "jp": "……知れば知るほどに不安になる、今夜。",
+      "en": " ...The more I learned about it tonight, the more unsettling it became.",
+      "flag": "Line_Normal",
+      "span": [
+        143678,
+        143751
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 524,
+      "type": "text",
+      "speaker": null,
+      "jp": "　みんなも…表情に出さないだけで、きっと不安に思っているに違いない…。",
+      "en": "It didn't show on any of their faces, but they were probably all quite concerned about it as well...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        144055,
+        144157
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 525,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが、何も起こらなければそれはただの杞憂だ。",
+      "en": "But if nothing happens tonight, then it all ends up being just crazy talk.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        144470,
+        144546
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 526,
+      "type": "text",
+      "speaker": null,
+      "jp": "　何も起こらないさ。不吉なことなど、何も。",
+      "en": "Nothing will happen. Nothing bad, nothing at all.",
+      "flag": "Line_Normal",
+      "span": [
+        144855,
+        144906
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 527,
+      "type": "speaker",
+      "speaker": "Keiichi's mom",
+      "jp": "<color=#f5e6d3>圭一の母</color>",
+      "en": "<color=#f5e6d3>Keiichi's mom</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        145059,
+        145097
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 528,
+      "type": "text",
+      "speaker": "Keiichi's mom",
+      "jp": "「どうしたの圭一、そんなところで。",
+      "en": "\"What's wrong, Keiichi? Why are you standing in a place like that?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        145242,
+        145311
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 529,
+      "type": "text",
+      "speaker": "Keiichi's mom",
+      "jp": "…中に入りなさい。風邪をひくわよ？」",
+      "en": " Come inside. You'll catch a cold.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        145442,
+        145480
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 530,
+      "type": "text",
+      "speaker": null,
+      "jp": "　お袋だった。",
+      "en": "It was my mom.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        145761,
+        145777
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 531,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        146023,
+        146055
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 532,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「母さんは行った？",
+      "en": "\"Did you go, Mom?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        146192,
+        146212
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 533,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　綿流しのお祭り。」",
+      "en": " To the Watanagashi festival?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        146335,
+        146368
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 534,
+      "type": "speaker",
+      "speaker": "Keiichi's mom",
+      "jp": "<color=#f5e6d3>圭一の母</color>",
+      "en": "<color=#f5e6d3>Keiichi's mom</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        146631,
+        146669
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 535,
+      "type": "text",
+      "speaker": "Keiichi's mom",
+      "jp": "「結局、お父さんが起きなかったからね。",
+      "en": "\"In the end your father didn't wake up,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        146816,
+        146858
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 536,
+      "type": "text",
+      "speaker": "Keiichi's mom",
+      "jp": "行きそびれちゃったわ。",
+      "en": " so I missed it.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        146982,
+        147000
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 537,
+      "type": "text",
+      "speaker": "Keiichi's mom",
+      "jp": "残念。」",
+      "en": " A little disappointing.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        147117,
+        147145
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 538,
+      "type": "text",
+      "speaker": null,
+      "jp": "　お袋はさも残念そうに舌を出すのだった。",
+      "en": "Mom stuck her tongue out with a bit of an embarrassed look on her face.",
+      "flag": "Line_Normal",
+      "span": [
+        147452,
+        147525
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

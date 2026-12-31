@@ -1,0 +1,139 @@
+{
+  "file": "zonik_015_vm0x_n01.txt",
+  "has_bom": false,
+  "total_entries": 10,
+  "text_entries": 9,
+  "speaker_entries": 1,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "鉈。",
+      "en": " was a hatchet.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        167,
+        184
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…だがあの鉈はなんだよッ？！",
+      "en": "But for that hatchet!?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        388,
+        412
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ごまかしも何もない！！！",
+      "en": "There was no excuse for that!!!",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        705,
+        738
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そのまんまの…鉈だッ？！？！",
+      "en": "A hatchet... just like that!!??",
+      "flag": "Line_Normal",
+      "span": [
+        1037,
+        1070
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1221,
+        1253
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「じゃあその鉈は何だよッ？！」",
+      "en": "\"Then what about that hatchet!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1396,
+        1432
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…そして頭上で両手が組まれた時、そこには鉈が握られていた。",
+      "en": "...Then as both of her hands met above her head... the hatchet that she held came into focus.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1780,
+        1875
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナはそのまま、鉈を振り上げたまま、厳かに口を開いた…。",
+      "en": "Rena stayed like that, with that hatchet raised above her head, and solemnly opened her mouth...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2221,
+        2319
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レナは鉈を大きく振り上げたまま……さらに一歩踏み込んでくる。",
+      "en": "Rena took one step forward... still holding the hatchet high above her head.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2673,
+        2751
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": null,
+      "jp": "　不釣合いな鉈の重さに大きく振られ、まるで風に乗るかのように軽々と飛ばされる。",
+      "en": "Thrown about by the unbalanced weight of the hatchet, she was sent backwards as if she had been carried off by the wind.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3115,
+        3237
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

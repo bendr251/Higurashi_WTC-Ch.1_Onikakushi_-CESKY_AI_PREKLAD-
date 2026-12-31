@@ -1,0 +1,100 @@
+{
+  "file": "zonik_tips_01_vm00_n01.txt",
+  "has_bom": false,
+  "total_entries": 7,
+  "text_entries": 6,
+  "speaker_entries": 1,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        185,
+        217
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「…ふ！",
+      "en": "\"...Heh!",
+      "flag": "Line_Continue",
+      "span": [
+        349,
+        360
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　だが諦めろ。",
+      "en": " Don't even.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        433,
+        447
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "俺に誕生日で挑もうったって無駄なことだ！！",
+      "en": " It's impossible to challenge me by birthday!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        581,
+        629
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "　……何ならひと月差ごとに１００円の賭けをしてもいいぜー！」",
+      "en": " ... I wouldn't even mind you if you bet a dollar per month!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        772,
+        836
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "　突然、賭けにされて狼狽するレナ。",
+      "en": "Rena panicked at suddenly being challenged to a wager.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1156,
+        1212
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…うろたえ具合から今月の小遣いは残り少ないと断定する。",
+      "en": "... Given how panicked she is, I am certain she doesn't have much allowance left this month.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1538,
+        1632
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

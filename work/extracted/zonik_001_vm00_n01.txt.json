@@ -1,0 +1,360 @@
+{
+  "file": "zonik_001_vm00_n01.txt",
+  "has_bom": false,
+  "total_entries": 27,
+  "text_entries": 20,
+  "speaker_entries": 7,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　魅音の目線が俺の胸元からつーっと下がって行き、",
+      "en": "Mion's gaze started at my chest then dropped straight down,",
+      "flag": "Line_Continue",
+      "span": [
+        223,
+        284
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "俺の下腹部に集まり始める。",
+      "en": " focusing on the point between my legs.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        364,
+        405
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…前に会った時にあんなに可愛かったってのは俺の股間のことかよ。",
+      "en": "...So she was saying it was my crotch that was cuter back then.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        737,
+        802
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ちなみに断っておくが、見せた試しはないぞ。……念のため。",
+      "en": "Before you ask, just to be clear, I've never actually tried to show it to her.",
+      "flag": "Line_Normal",
+      "span": [
+        1130,
+        1210
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1343,
+        1375
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「そうだよ立派になったぞ。",
+      "en": "\"I've grown quite splendidly.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1458,
+        1490
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "驚くぞ。」",
+      "en": " You'd be surprised.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1550,
+        1574
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1996,
+        2025
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「たくましくなっちゃった上にヒゲまで生やしちゃってさぁ〜☆」",
+      "en": "\"Not only is he bigger, but he has a little moustache now~☆\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2125,
+        2189
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2447,
+        2479
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「毎朝、元気全開で大変なんだ。",
+      "en": "\"Being so *engorged* with energy every morning is quite a problem, though.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2564,
+        2641
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "今度見せてやるから挨拶してみろ。」",
+      "en": " I'll introduce you next time, so be sure to greet him properly.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2713,
+        2781
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3044,
+        3073
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「今度なんて言わないで今がいいなぁ。",
+      "en": "\"Don't say 'next time.' Right now is just fine.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3161,
+        3211
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "朝の新鮮な空気を吸わせてあげたらぁ？」",
+      "en": " How about letting the little guy get a breath of fresh morning air?\"",
+      "flag": "Line_Normal",
+      "span": [
+        3285,
+        3357
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": null,
+      "jp": "　朝の新鮮な空気をここまで台無しにする下品トークは聞いたことないぞ…。",
+      "en": "I don't think I've ever heard talk so dirty you could smell it fouling up the morning air before.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3585,
+        3684
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": null,
+      "jp": "　魅音ってヤツはたまにノリにおっさんぽいところがあるのだ。",
+      "en": "Mion sure does act like an old man sometimes.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3924,
+        3971
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4227,
+        4259
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「よしわかった。",
+      "en": "\"Gotcha.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        4337,
+        4348
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "大公開だ。",
+      "en": " Time for the big reveal.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        4408,
+        4435
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "後悔するなよ…ッ？！？！」",
+      "en": " Hope you don't regret it...!!\"",
+      "flag": "Line_Normal",
+      "span": [
+        4503,
+        4537
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺がジッパーに手をかけたところで、レナが慌てふためきながらまくし立てた。",
+      "en": "As my hand reached for my fly, Rena began to ramble in a near panic.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4681,
+        4751
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4996,
+        5025
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「レナもシカトすんなー！２人がホテル街へ消えたって回覧板を」",
+      "en": "\"Don't you ignore me too, Rena! I'll put out a village-wide circular saying that you two disappeared into the hotel district together!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5183,
+        5322
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5625,
+        5656
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「圭一さんのお弁当はきっと貧乏臭くパンの耳に決まってますわ〜！",
+      "en": "\"Keiichi-san's lunch box is most assuredly filled with nothing but bread crusts like some sort of destitute plebeian~!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        5815,
+        5936
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　さぁ恥ずかしがらずにお見せなさいな！ほらほら！」",
+      "en": " Why don't you just show it to us? Come now!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6074,
+        6122
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

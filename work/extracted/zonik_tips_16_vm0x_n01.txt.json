@@ -1,0 +1,750 @@
+{
+  "file": "zonik_tips_16_vm0x_n01.txt",
+  "has_bom": false,
+  "total_entries": 57,
+  "text_entries": 38,
+  "speaker_entries": 19,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        167,
+        213
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「たとえば一般的な心理学見地から言えばじゃが、",
+      "en": "\"Well, from the popular consensus in psychology,",
+      "flag": "Line_Continue",
+      "span": [
+        364,
+        415
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "心理面が内向状態から外向状態に転じる時にもっとも自殺が多いと言われちょる」",
+      "en": " it's believed that people are most likely to attempt suicide when swinging from an introverted state to an extroverted one.\"",
+      "flag": "Line_Normal",
+      "span": [
+        519,
+        647
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        912,
+        958
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「内向状態のときは自信を喪失し非常に悲観的だ。",
+      "en": "\"Individuals in the introverted state suffer from low self-esteem and are quite pessimistic,",
+      "flag": "Line_Continue",
+      "span": [
+        1109,
+        1204
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "だが自殺もせん。",
+      "en": " but rarely commit suicide.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1279,
+        1308
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "自殺をする気力すらないからだ。",
+      "en": " They don't have the willpower to commit suicide. ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1486,
+        1538
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1647,
+        1693
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "…逆の状態もまた自殺をせん",
+      "en": "The opposite state doesn't lead to suicide, either.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1834,
+        1887
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "　今度は逆に、非常に自信過剰で行動的なので、自らを順風満帆と思う。",
+      "en": " That has an opposite effect, filling the person with confidence and making them feel as though they're walking on air.",
+      "flag": "Line_Continue",
+      "span": [
+        2033,
+        2154
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "だから自殺などせんのだ。」",
+      "en": " Thus, they do not commit suicide.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2234,
+        2272
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2548,
+        2579
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「…なるほどねぇ。",
+      "en": "\"...I see.",
+      "flag": "Line_Continue",
+      "span": [
+        2717,
+        2730
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "どっちの状態でも自殺をしないのに、状態が入れ替わる時に自殺するんですか。」",
+      "en": " Neither state causes suicide, but when the condition changes, they might do so?\"",
+      "flag": "Line_Normal",
+      "span": [
+        2834,
+        2918
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3104,
+        3150
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「内向状態には自殺願望はあるが、自殺という大仕事を遂げる気力すらもない。",
+      "en": "\"There is a desire to commit suicide when in an introverted state, but they do not have the willpower to commit such a formidable act.",
+      "flag": "Line_Continue",
+      "span": [
+        3314,
+        3451
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "だが外向状態が始まると徐々に気力が充実し、体の自由が利くようになってくる」",
+      "en": " But when they enter an extroverted state, they gain a burst of willpower and they can act freely again.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3555,
+        3663
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3917,
+        3948
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「なぁるほど！",
+      "en": "\"I see!",
+      "flag": "Line_Continue",
+      "span": [
+        4084,
+        4094
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　つまり自殺する気力が回復するわけですね。」",
+      "en": " So it means they gain the willpower to commit suicide.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4183,
+        4242
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4520,
+        4566
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「そういうことじゃの。",
+      "en": "\"That's how it goes.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        4705,
+        4728
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "だからこの時期に変な気を起こさんように、処方せんを施すわけじゃな。」",
+      "en": " That's why patients are prescribed medication during that time to keep them from acting on their impulses.\"",
+      "flag": "Line_Normal",
+      "span": [
+        4876,
+        4987
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5130,
+        5161
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「…では富竹氏はこの心理状態だったんですかねぇ？」",
+      "en": "\"...Then was Tomitake in this mental state?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5315,
+        5363
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5652,
+        5698
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「一般的に自殺はちゃんとした文化的な手法で行われる。",
+      "en": "\"Such people generally commit suicide by more 'civilized' means.",
+      "flag": "Line_Continue",
+      "span": [
+        5852,
+        5919
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "道具を使用してな。",
+      "en": " They prepare.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        5995,
+        6011
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "自虐行動とはまったく違うぞい！」",
+      "en": " It's completely different from self-harm!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6140,
+        6186
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6434,
+        6465
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「富竹氏の自殺は文化的じゃないですよねぇ。",
+      "en": "\"Tomitake's death wasn't civilized...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6615,
+        6655
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6947,
+        6978
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　……ではやっぱりなにかの中毒と考えるのが自然ですか。",
+      "en": "So one would think it was caused by some foreign substance.",
+      "flag": "Line_Continue",
+      "span": [
+        7134,
+        7195
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "最初に言った、自殺したくなる精神状態を起こす薬ってのを教えてください。」",
+      "en": " As I said from the start: tell me of a drug that causes someone to commit suicide.\"",
+      "flag": "Line_Normal",
+      "span": [
+        7298,
+        7385
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7542,
+        7588
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「鎮痛薬の一部には、心理を内向から外向に過剰転換させる効果があると報告されとる。",
+      "en": "\"There are reports that some analgesics can cause a violent psychological transition from introverted to extroverted.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7756,
+        7876
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8166,
+        8212
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "　……それから、催眠作用を持つ薬を異常摂取した場合にも異常行為が報告されとるが、あまり一般的ではないのう。",
+      "en": "...Overdoses of drugs with a hypnotic effect are also reported to cause erratic behavior, but it's not common.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8393,
+        8507
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8762,
+        8793
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「その二つは、検死の報告だと違うみたいですね。",
+      "en": "\"Neither showed up in the autopsy report.",
+      "flag": "Line_Continue",
+      "span": [
+        8945,
+        8989
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…他の可能性は？」",
+      "en": " Are there any other possibilities?\"",
+      "flag": "Line_Normal",
+      "span": [
+        9065,
+        9104
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9234,
+        9280
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「あとは病気しか考えられん。",
+      "en": "\"All I can think of is that it's some sort of illness.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9422,
+        9479
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9773,
+        9819
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "　甲状腺異常を引き起こす病気にしばしばそれに似た症状が報告されとる。",
+      "en": "Often, diseases affecting the thyroid are reported to cause similar symptoms.",
+      "flag": "Line_Continue",
+      "span": [
+        9981,
+        10060
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "だがそれらは概して特徴的な症状が多い。",
+      "en": " But they all have many characteristic symptoms of their own.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        10146,
+        10209
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "仏は違うの。」",
+      "en": " The deceased exhibited none of them.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10329,
+        10370
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10654,
+        10685
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「もっと突発的に発生するものはありませんかねぇ。",
+      "en": "\"I wonder, is there something that could happen more spontaneously?",
+      "flag": "Line_Continue",
+      "span": [
+        10838,
+        10908
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "今回のケースと合うような、突発性で自殺したくなるようなヤツです。」",
+      "en": " Something that fits this case and would cause someone to want to commit suicide all of a sudden.\"",
+      "flag": "Line_Normal",
+      "span": [
+        11008,
+        11109
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11248,
+        11294
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「他には、……そうじゃな。",
+      "en": "\"Let's see... as another possibility...",
+      "flag": "Line_Continue",
+      "span": [
+        11435,
+        11477
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "　脳障害によって精神に異常を発生する状態じゃな。",
+      "en": " There's a condition where brain injury causes psychological problems.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11641,
+        11713
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "これは薬物中毒でも起こるが、脳の外傷や一部の病気なんかでも起こる。」",
+      "en": " Drugs can be to blame, but it can also be caused by physical trauma, and some diseases.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11860,
+        11952
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        12253,
+        12299
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「かっかっか！",
+      "en": "\"Bwah ha ha!",
+      "flag": "Line_Continue",
+      "span": [
+        12434,
+        12449
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "　つまり、乱闘中に豆腐の角に頭ぶつけて、それで異常が発生したと言っとるんだ。」",
+      "en": " Basically, he knocked his noggin in the brawl and that made him go haywire.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12555,
+        12635
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

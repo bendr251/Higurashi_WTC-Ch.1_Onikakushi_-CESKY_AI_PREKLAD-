@@ -1,0 +1,1738 @@
+{
+  "file": "onik_tips_17.txt",
+  "has_bom": false,
+  "total_entries": 133,
+  "text_entries": 97,
+  "speaker_entries": 36,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        574,
+        605
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「……おんやぁ？",
+      "en": "\"...Herm?",
+      "flag": "Line_Continue",
+      "span": [
+        742,
+        754
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　今の皆さんは確か…。」",
+      "en": " Those guys just now...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        817,
+        844
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1087,
+        1119
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「議員バッヂが二人いたっすね。」",
+      "en": "\"They had National Diet badges.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1264,
+        1300
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1543,
+        1574
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「じゃー、県議と市議の園崎だ。」",
+      "en": "\"Then it's prefectural assembly member Sonozaki and city councilor Sonozaki.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1719,
+        1800
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2051,
+        2083
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「面白いっすね。",
+      "en": "\"That's interesting.",
+      "flag": "Line_Continue",
+      "span": [
+        2220,
+        2243
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "親戚同士で県議と市議やってんすか。」",
+      "en": " The prefectural assembly member and city councilor are related.\"",
+      "flag": "Line_Normal",
+      "span": [
+        2328,
+        2396
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2705,
+        2736
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「これがズルイんですよ。",
+      "en": "\"It's dirty is what it is.",
+      "flag": "Line_Continue",
+      "span": [
+        2877,
+        2906
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "お互いの名前で事前運動バンバン。",
+      "en": " Shouting out each other's name during elections.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2989,
+        3040
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "片方の選挙中にはもう片方が別に講演会を開いて、二重に選挙運動やってんですよ。",
+      "en": " While one is up for election, the other one holds an assembly, and they double up their campaign activities.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3192,
+        3303
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "堂々と。」",
+      "en": " Blatantly.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3422,
+        3437
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3694,
+        3726
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「よくわかんないんすけど、それって公選法違反じゃないんすか？」",
+      "en": "\"I don't know much about this stuff, but isn't that against the rules of the election?\"",
+      "flag": "Line_Normal",
+      "span": [
+        3886,
+        3977
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4184,
+        4215
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「事前運動にならない限り、政治活動は無制限ですからねぇ。",
+      "en": "\"As long as they have no prior consultation, there are no restrictions on their political activities.",
+      "flag": "Line_Continue",
+      "span": [
+        4372,
+        4476
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…熊ちゃん、そんなんじゃ選対本部付きになった時、大変ですよぅ？",
+      "en": " Kuma-chan, the Second Investigation Division is going to be pretty tough for you. ",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4573,
+        4658
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4767,
+        4798
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　公選法くらいは勉強して下さい。」",
+      "en": "You should at least brush up on election laws.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4944,
+        4994
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5253,
+        5285
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「俺、知能犯課は無理っす。",
+      "en": "\"I'm not cut out to handle intellectual crime.",
+      "flag": "Line_Continue",
+      "span": [
+        5427,
+        5476
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "バカですから。えっへっへっへ…！」",
+      "en": " 'Cause I'm dumb. Heheheh...!\"",
+      "flag": "Line_Normal",
+      "span": [
+        5559,
+        5592
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": null,
+      "jp": "　いたのは園崎県議と園崎市議。",
+      "en": "There was prefectural assembly member Sonozaki and city councilor Sonozaki.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5901,
+        5978
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それから…雛見沢の村長もいたな。",
+      "en": "Also... the Mayor of Hinamizawa.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6281,
+        6315
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……どいつもこいつも園崎家の息のかかった連中か。",
+      "en": "...So, they're all influenced by the Sonozaki family.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        6649,
+        6704
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": null,
+      "jp": "…面白くないですねぇ。",
+      "en": " What crap...",
+      "flag": "Line_Normal",
+      "span": [
+        6770,
+        6785
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6927,
+        6959
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「お見送りしてんのは…副署長とうちの課長っすね。」",
+      "en": "\"Looks like they were seen off by... the deputy chief and the department chief.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7113,
+        7197
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ピーンと来る。",
+      "en": "It came to me.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7480,
+        7496
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その日の夜、おでんを食いに行かないかと課長に誘われた時、やっぱりなぁと思った。",
+      "en": "That night, when the department chief invited me along to get some oden, I thought that was it.",
+      "flag": "Line_Normal",
+      "span": [
+        8045,
+        8142
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "speaker",
+      "speaker": "Takasugi",
+      "jp": "<color=#f5e6d3>高杉</color>",
+      "en": "<color=#f5e6d3>Takasugi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8666,
+        8699
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "「大石さんは友達多いから聞いてるかもしれないけど",
+      "en": "\"You have a lot of connections, so you might have heard something...",
+      "flag": "Line_Continue",
+      "span": [
+        8851,
+        8922
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "……聞いてるかな？」",
+      "en": " have you?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9083,
+        9097
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9331,
+        9362
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「いいえ。",
+      "en": "\"Nope.",
+      "flag": "Line_Continue",
+      "span": [
+        9496,
+        9505
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "何も。」",
+      "en": " Not a thing.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9574,
+        9591
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "speaker",
+      "speaker": "Takasugi",
+      "jp": "<color=#f5e6d3>高杉</color>",
+      "en": "<color=#f5e6d3>Takasugi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9864,
+        9897
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "「お母さん、ガンモにはんぺん頼みます。",
+      "en": "\"Ma'am, I'll take a tofu fritter and fish cake.",
+      "flag": "Line_Continue",
+      "span": [
+        10044,
+        10094
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "……署長んとこに議員の怒鳴り込みがあったんだよ。」",
+      "en": " ...The councilors stormed in on the police chief in a rage.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10186,
+        10250
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10507,
+        10538
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「あれま。そうなんですか。",
+      "en": "\"Oh, my. Is that so?",
+      "flag": "Line_Continue",
+      "span": [
+        10680,
+        10703
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…お母さん、私にもう一杯下さい。」",
+      "en": " Ma'am, I'll take another bowl.\"",
+      "flag": "Line_Normal",
+      "span": [
+        10787,
+        10822
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": null,
+      "jp": "　園崎は県議も市議も恫喝タイプだ。",
+      "en": "Prefectural assembly member Sonozaki and city councilor Sonozaki were both intimidating.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11011,
+        11101
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": null,
+      "jp": "　あんなヤクザと政治家のぎりぎりみたいなのに怒鳴りつけられたら、キャリアのハナタレ若署長にはキツイでしょうねぇ…。",
+      "en": "Our snot-nosed career police chief couldn't handle being yelled at by them. They're like yakuza...",
+      "flag": "Line_Normal",
+      "span": [
+        11485,
+        11585
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "speaker",
+      "speaker": "Takasugi",
+      "jp": "<color=#f5e6d3>高杉</color>",
+      "en": "<color=#f5e6d3>Takasugi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11729,
+        11762
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "「雛見沢事件の捜査の仕方で、君を指名して陳情してきたよ。」",
+      "en": "\"A petition with your name came up regarding how the investigation of the Hinamizawa incident is being handled.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11919,
+        12035
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        12275,
+        12306
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「ありゃ私？",
+      "en": "\"Goodness, me?",
+      "flag": "Line_Continue",
+      "span": [
+        12441,
+        12458
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　はてはて。」",
+      "en": " I've not the faintest.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12516,
+        12543
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "speaker",
+      "speaker": "Takasugi",
+      "jp": "<color=#f5e6d3>高杉</color>",
+      "en": "<color=#f5e6d3>Takasugi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        12800,
+        12833
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "「とぼけるなよ。",
+      "en": "\"No need to play dumb.",
+      "flag": "Line_Continue",
+      "span": [
+        12969,
+        12994
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "例の雛見沢の、過去の事件。",
+      "en": " You're reopening the past cases regarding Hinamizawa,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        13074,
+        13130
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "蒸し返してるだろ。」",
+      "en": " aren't you?\"",
+      "flag": "Line_Normal",
+      "span": [
+        13253,
+        13269
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        13417,
+        13448
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 57,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「私、富竹殺しで手一杯でそんな余裕ないですよ？",
+      "en": "\"I've already got my hands full with Tomitake's death.",
+      "flag": "Line_Continue",
+      "span": [
+        13600,
+        13657
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 58,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　なっはっはっは！」",
+      "en": " Nahahaha!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13738,
+        13752
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 59,
+      "type": "speaker",
+      "speaker": "Takasugi",
+      "jp": "<color=#f5e6d3>高杉</color>",
+      "en": "<color=#f5e6d3>Takasugi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        14003,
+        14036
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 60,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "「本当に？",
+      "en": "\"Really?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        14169,
+        14180
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 61,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "　本当にそうならいいんだけどさ…。」",
+      "en": " I hope so for your sake...\"",
+      "flag": "Line_Normal",
+      "span": [
+        14253,
+        14284
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 62,
+      "type": "text",
+      "speaker": null,
+      "jp": "　しばしの沈黙。",
+      "en": "There was a period of silence.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14455,
+        14487
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 63,
+      "type": "text",
+      "speaker": null,
+      "jp": "　お互い黙ってもくもくと箸を進めビールを飲み干す。",
+      "en": "While we were silent, we made headway on our food and drink.",
+      "flag": "Line_Normal",
+      "span": [
+        14804,
+        14866
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 64,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        15116,
+        15147
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 65,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「いやぁご馳走になっちゃいました。",
+      "en": "\"Whew, that was quite the feast.",
+      "flag": "Line_Continue",
+      "span": [
+        15293,
+        15328
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 66,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "今月は負けっぱなしだったんで財布辛かったんですよ。",
+      "en": " This month has been a bunch of losses for me, so my wallet was feeling the pinch.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        15418,
+        15502
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 67,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "助かりました。」",
+      "en": " Much appreciated.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15624,
+        15646
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 68,
+      "type": "speaker",
+      "speaker": "Takasugi",
+      "jp": "<color=#f5e6d3>高杉</color>",
+      "en": "<color=#f5e6d3>Takasugi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        15902,
+        15935
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 69,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "「いやいいよ。",
+      "en": "\"Nah, it's nothing.",
+      "flag": "Line_Continue",
+      "span": [
+        16070,
+        16092
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 70,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "また馬、教えてよ。",
+      "en": " Tell me a good horse again.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        16165,
+        16195
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 71,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "大石さんと同じ馬を買うから。」",
+      "en": " I'll bet on the same one as you.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16323,
+        16360
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 72,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        16635,
+        16666
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 73,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「なっはっはっは！",
+      "en": "\"Nahahahah!",
+      "flag": "Line_Continue",
+      "span": [
+        16804,
+        16818
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 74,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　最近はダメです。",
+      "en": " I haven't been doing well there lately.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        16892,
+        16934
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 75,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "馬の声がさっぱりですから！",
+      "en": " I haven't been able to read the horses at all!",
+      "flag": "Line_Continue",
+      "span": [
+        17061,
+        17110
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 76,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　…タクシー！！！」",
+      "en": " ...Taxi!!!\"",
+      "flag": "Line_Normal",
+      "span": [
+        17271,
+        17286
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 77,
+      "type": "text",
+      "speaker": null,
+      "jp": "　私は電車。",
+      "en": "I'm going by train.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17453,
+        17474
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 78,
+      "type": "text",
+      "speaker": null,
+      "jp": "　課長はハイヤー。",
+      "en": "The department chief is taking a taxi.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17759,
+        17799
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 79,
+      "type": "text",
+      "speaker": null,
+      "jp": "　自家用車は辛いですねぇ。",
+      "en": "I have my own car, but it'd be rash to drive it home.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        18119,
+        18174
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 80,
+      "type": "text",
+      "speaker": null,
+      "jp": "退職前にして飲酒運転でパーってわけには行きませんから。",
+      "en": " Can't blow it right before retirement with a DUI.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18256,
+        18308
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 81,
+      "type": "text",
+      "speaker": null,
+      "jp": "　舌はよく回っても、課長の腰から下はもうすっかり砕けている様子。",
+      "en": "Even though he could still rattle off, it looked like his legs were already jelly.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18640,
+        18724
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 82,
+      "type": "text",
+      "speaker": null,
+      "jp": "　タクシーに押し込み、課長の自宅の住所を伝える。",
+      "en": "Pushing him into the cab, I gave the driver the department chief's address.",
+      "flag": "Line_Normal",
+      "span": [
+        19039,
+        19116
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 83,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        19251,
+        19282
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 84,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「ではではまた明日。",
+      "en": "\"Well, see you again tomorrow.",
+      "flag": "Line_Continue",
+      "span": [
+        19421,
+        19454
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 85,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "よいお年を…！」",
+      "en": " Best wishes...!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19528,
+        19548
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 86,
+      "type": "speaker",
+      "speaker": "Takasugi",
+      "jp": "<color=#f5e6d3>高杉</color>",
+      "en": "<color=#f5e6d3>Takasugi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        19782,
+        19815
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 87,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "「大石さん。」",
+      "en": "\"Ooishi-san.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19950,
+        19967
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 88,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        20201,
+        20232
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 89,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「はいはい。」",
+      "en": "\"Yeah, yeah.\"",
+      "flag": "Line_Normal",
+      "span": [
+        20368,
+        20385
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 90,
+      "type": "speaker",
+      "speaker": "Takasugi",
+      "jp": "<color=#f5e6d3>高杉</color>",
+      "en": "<color=#f5e6d3>Takasugi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        20555,
+        20588
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 91,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "「過去の事件は全部個別に終わってる。",
+      "en": "\"The past incidents have all been closed.",
+      "flag": "Line_Continue",
+      "span": [
+        20734,
+        20778
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 92,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "縦に並べるのはやめるんだよ。",
+      "en": " Stop lumping them all together.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        20857,
+        20891
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 93,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "村の連中は半ば本気で祟りを信じてるんだから。」",
+      "en": " Those villagers half-believe it's really a curse.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        21027,
+        21081
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 94,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        21328,
+        21359
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 95,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「私だって祟りなんか信じちゃいませんよ。」",
+      "en": "\"Well, I'm not convinced.\"",
+      "flag": "Line_Normal",
+      "span": [
+        21509,
+        21539
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 96,
+      "type": "speaker",
+      "speaker": "Takasugi",
+      "jp": "<color=#f5e6d3>高杉</color>",
+      "en": "<color=#f5e6d3>Takasugi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        21673,
+        21706
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 97,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "「大石さんは来年で退職じゃないですか。",
+      "en": "\"You're going to be retiring next year, aren't you?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        21853,
+        21907
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 98,
+      "type": "speaker",
+      "speaker": "Takasugi",
+      "jp": "<color=#f5e6d3>高杉</color>",
+      "en": "<color=#f5e6d3>Takasugi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        22170,
+        22203
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 99,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "　退職金でローン返して、お母さんと北海道に引っ越すんじゃなかったっけ？」",
+      "en": "Weren't you going to pay off your mortgage with your severance pay and move up to Hokkaido with your mom?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22367,
+        22476
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 100,
+      "type": "speaker",
+      "speaker": "Takasugi",
+      "jp": "<color=#f5e6d3>高杉</color>",
+      "en": "<color=#f5e6d3>Takasugi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        22950,
+        22983
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 101,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "「署長は退職時特別昇給を見直すかもってさ。」",
+      "en": "\"The chief said he may have to reconsider issuing your special retirement salary raise.\"",
+      "flag": "Line_Normal",
+      "span": [
+        23133,
+        23225
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 102,
+      "type": "text",
+      "speaker": null,
+      "jp": "　官公署の退職金は、退職時の月給を掛け算して算出する。",
+      "en": "A public servant's severance payment is calculated based on their monthly salary when they retire.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        23434,
+        23534
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 103,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そこで、退職直前に特別昇格で二号給（２年分）給料を昇給させることによって、",
+      "en": "So, a special promotion of two pay grades is given before retirement.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        23912,
+        23983
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 104,
+      "type": "text",
+      "speaker": null,
+      "jp": "退職金を水増しするなんてことが、この辺の地方では慣習で行なわれている。",
+      "en": " This tops-up the employees severance payment. That tends to be how it's done around here.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        24073,
+        24165
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 105,
+      "type": "text",
+      "speaker": null,
+      "jp": "　もちろん、あまり褒められた慣習じゃないんですが…。",
+      "en": "Of course, it's not exactly a commendable custom...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        24486,
+        24539
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 106,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ちなみに二号給違うと退職金の額はかなり違う。",
+      "en": "Incidentally, the difference that two pay grades makes to the payout is quite significant.",
+      "flag": "Line_Normal",
+      "span": [
+        24853,
+        24945
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 107,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        25131,
+        25162
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 108,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「さすがインテリの若署長は言い出すことが模範的です。",
+      "en": "\"I'd expect no less of our egg-head chief, quite the model veiled threat.",
+      "flag": "Line_Continue",
+      "span": [
+        25317,
+        25393
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 109,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…でもまぁ。",
+      "en": " But... well...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        25464,
+        25481
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 110,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "私たちの給料が血税で支払われてることを思えば、",
+      "en": " Considering how our pay comes from the public's hard-earned taxes,",
+      "flag": "Line_Continue",
+      "span": [
+        25618,
+        25687
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 111,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "まぁ時代の流れですかねぇ。」",
+      "en": " it's the way of the times, I suppose.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        25766,
+        25808
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 112,
+      "type": "text",
+      "speaker": null,
+      "jp": "　本当はすごく笑えないのだが、取り合えず笑い飛ばしておく。",
+      "en": "It certainly wasn't a laughing matter, but I'll laugh through it, anyway.",
+      "flag": "Line_Normal",
+      "span": [
+        26131,
+        26206
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 113,
+      "type": "speaker",
+      "speaker": "Takasugi",
+      "jp": "<color=#f5e6d3>高杉</color>",
+      "en": "<color=#f5e6d3>Takasugi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        26397,
+        26430
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 114,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "「僕も模範的な事とは思わないよ。",
+      "en": "\"I don't think it's such a model response.",
+      "flag": "Line_Continue",
+      "span": [
+        26574,
+        26619
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 115,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "でもまぁ、大石さんはそれだけの退職金をもらってもおかしくない活躍をしてきたからさ。",
+      "en": " But given how hard you've worked, it's not at all odd for you to take home such a good package.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        26725,
+        26823
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 116,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "僕としてはぜひもらって欲しいんだよ。」",
+      "en": " Personally, I'd like you to get it.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        26955,
+        26995
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 117,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        27256,
+        27287
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 118,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「もらえるもんなら、そりゃー欲しいですけどね。",
+      "en": "\"If I can get it, well, of course I'd want it.",
+      "flag": "Line_Continue",
+      "span": [
+        27439,
+        27488
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 119,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…なっはっはっは！」",
+      "en": " Nahahahah!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        27563,
+        27578
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 120,
+      "type": "speaker",
+      "speaker": "Takasugi",
+      "jp": "<color=#f5e6d3>高杉</color>",
+      "en": "<color=#f5e6d3>Takasugi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        27821,
+        27854
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 121,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "「もらえるよ。",
+      "en": "\"You'll get it.",
+      "flag": "Line_Continue",
+      "span": [
+        27989,
+        28007
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 122,
+      "type": "text",
+      "speaker": "Takasugi",
+      "jp": "大石さんが大人なら。」",
+      "en": " As long you're an adult about this.\"",
+      "flag": "Line_Normal",
+      "span": [
+        28083,
+        28123
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 123,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        28265,
+        28296
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 124,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「運転手さん、引き止めてすみませんね。",
+      "en": "\"Sorry for holding you up here, Driver.",
+      "flag": "Line_Continue",
+      "span": [
+        28444,
+        28486
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 125,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "お願いします。」",
+      "en": " Thank you very much.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        28559,
+        28584
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 126,
+      "type": "text",
+      "speaker": null,
+      "jp": "　威勢良くドアを閉め、課長の会話を少し乱暴に遮る。",
+      "en": "I closed the door roughly, interrupting the department chief's conversation a bit rudely.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        28900,
+        28991
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 127,
+      "type": "text",
+      "speaker": null,
+      "jp": "　課長はまだ何か言いたげだったが、苦笑すると手を振った。こちらも手を振って応える。",
+      "en": "It looked like he still had something to say, but he just smiled wryly and waved. I waved in return.",
+      "flag": "Line_Normal",
+      "span": [
+        29340,
+        29442
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 128,
+      "type": "text",
+      "speaker": null,
+      "jp": "　タクシーは徐々に加速し、すぐに光の川に飲み込まれていった。",
+      "en": "The cab sped up gradually, and soon disappeared among the sea of lights.",
+      "flag": "Line_Normal",
+      "span": [
+        29657,
+        29731
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 129,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        30049,
+        30080
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 130,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「なっはっはっは！",
+      "en": "\"Nahahahah!",
+      "flag": "Line_Continue",
+      "span": [
+        30218,
+        30232
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 131,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "……まいったな。",
+      "en": " ...Oh, man...",
+      "flag": "Line_Continue",
+      "span": [
+        30391,
+        30407
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 132,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "ローン返済できるかなぁ…。」",
+      "en": " I wonder if I'll be able to repay that loan...\"",
+      "flag": "Line_Normal",
+      "span": [
+        30486,
+        30537
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

@@ -1,0 +1,1218 @@
+{
+  "file": "onik_tips_13.txt",
+  "has_bom": false,
+  "total_entries": 93,
+  "text_entries": 70,
+  "speaker_entries": 23,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        417,
+        463
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「自分で喉を掻き破った出血性ショック死。",
+      "en": "\"Hypovolemic shock induced by clawing out their own throat.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        611,
+        673
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        953,
+        999
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "　爪の間に肉や皮がびっしり詰まっとった。",
+      "en": "Tissue is packed under the nails.",
+      "flag": "Line_Continue",
+      "span": [
+        1147,
+        1182
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "他人の爪じゃない。",
+      "en": " Not someone else's nails.",
+      "flag": "Line_Continue",
+      "span": [
+        1242,
+        1270
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "間違いなく本人の爪じゃわい。",
+      "en": " It's undoubtedly by the individual's own nails.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        1335,
+        1385
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "傷の形も一致する。」",
+      "en": " The shape of the scars also matches.\"",
+      "flag": "Line_Normal",
+      "span": [
+        1508,
+        1549
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1865,
+        1896
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「えぇえぇ。",
+      "en": "\"Yeaaaah...",
+      "flag": "Line_Continue",
+      "span": [
+        2031,
+        2045
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "直接死因が自殺ってのはわかってますよ。」",
+      "en": " I know the immediate cause of death was suicide.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2116,
+        2169
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2432,
+        2478
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「わかっとるわい。",
+      "en": "\"I get it.",
+      "flag": "Line_Continue",
+      "span": [
+        2615,
+        2628
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "人為的にこういう症状が起こせんかと言っとるんだろう？」",
+      "en": " You're saying the cause of death is unnatural, right?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2706,
+        2764
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3153,
+        3184
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「背中が痒くて掻きすぎて、血が出ちゃうのとはちょっと訳がちがいますからねぇ。」",
+      "en": "\"It's not quite on the same level as when your back itches and you scratch a little too hard and draw blood, after all.\"",
+      "flag": "Line_Normal",
+      "span": [
+        3352,
+        3476
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": null,
+      "jp": "　富竹氏の指には爪が剥がれたものもある。",
+      "en": "Some of Tomitake's fingernails had been pulled out.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3785,
+        3838
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": null,
+      "jp": "　爪自体は割りと簡単に剥がれる。",
+      "en": "Fingernails actually rip off surprisingly easily.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4137,
+        4188
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だがとても痛い。",
+      "en": "But it really hurts.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4474,
+        4496
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だから普通は剥がれるような無茶はしない。",
+      "en": "Under normal circumstances, the pain would prevent you from completely pulling them out.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4805,
+        4895
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そして、富竹氏の遺体に残る数々のアザ。",
+      "en": "Also, there were a lot of bruises on Tomitake's body.",
+      "flag": "Line_Normal",
+      "span": [
+        5203,
+        5258
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…形状その他から素手の暴行によるもの、それも複数人に囲まれてであることは明白だ。",
+      "en": "...It's clear from the shape of them that he was assaulted first by someone—or a group of people.",
+      "flag": "Line_Normal",
+      "span": [
+        5513,
+        5612
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5845,
+        5891
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「分泌物から見て、仏は極度の興奮状態にあったのは間違いないのう。」",
+      "en": "\"According to the toxicology report, the deceased was in an extreme state of hysteria right before death.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6052,
+        6162
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6573,
+        6604
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「では乱闘になって、興奮のあまり自分の喉を引っ掻きだしたってことですか？",
+      "en": "\"Then he fought back and clawed out his own throat because of how hysterical he had become?",
+      "flag": "Line_Continue",
+      "span": [
+        6769,
+        6863
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　襲った連中、さぞや度肝を抜かれたでしょうなぁ。」",
+      "en": " The guys attacking him certainly would have been surprised by that.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6939,
+        7011
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": null,
+      "jp": "　確かに異常な環境で異常に興奮した人間は、健常者には考えられない行動を取ることはありえる。",
+      "en": "It is possible that, in such an abnormal environment, a person could perform acts that a sane individual couldn't possibly imagine.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7369,
+        7502
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": null,
+      "jp": "　無論、極めて稀有なケースだが。",
+      "en": "Of course, those are very rare cases.",
+      "flag": "Line_Normal",
+      "span": [
+        7801,
+        7840
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8089,
+        8135
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「実はな、大石くん。",
+      "en": "\"Actually, Ooishi-kun,",
+      "flag": "Line_Continue",
+      "span": [
+        8273,
+        8298
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "仏が武器にしたらしい角材な。",
+      "en": " that wood plank the deceased used as a weapon?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        8363,
+        8412
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "砂粒とかガードレールの塗装片とかそんなのしか出んかったぞい。」",
+      "en": " They only found sand and the paint from the guardrail on it.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8556,
+        8621
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8867,
+        8898
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「ホシの服の繊維とか、皮膚片とかは？」",
+      "en": "\"What about cloth fibers or skin?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9046,
+        9084
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9360,
+        9406
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「出んかった。",
+      "en": "\"Nothing.",
+      "flag": "Line_Continue",
+      "span": [
+        9541,
+        9553
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "仏は犯人を殴っとらん。",
+      "en": " The deceased didn't strike the assailants...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        9630,
+        9677
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "…あるいは殴った角材を、ホシが持ち去ったのかも知れんの。」",
+      "en": " Or it could be they took the plank he was fighting back with.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9819,
+        9885
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10147,
+        10178
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「なら、わざわざ角材なんて置いてきませんよ。",
+      "en": "\"In that case, they wouldn't have gone out of their way to replace it with another.",
+      "flag": "Line_Continue",
+      "span": [
+        10329,
+        10415
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "全部持ってっちゃいます。」",
+      "en": " They'd take them all.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10479,
+        10505
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10753,
+        10799
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「かっかっかっか！",
+      "en": "\"Har har har har!",
+      "flag": "Line_Continue",
+      "span": [
+        10936,
+        10956
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "　それもそうじゃのう。」",
+      "en": " That's true.\"",
+      "flag": "Line_Normal",
+      "span": [
+        11019,
+        11036
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11189,
+        11220
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「富竹氏は結構、体格もいいし肌も焼けてるし。",
+      "en": "\"Tomitake's pretty built and tanned...",
+      "flag": "Line_Continue",
+      "span": [
+        11371,
+        11412
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…スポーツマンですよねぇ。」",
+      "en": " He was quite athletic.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11477,
+        11504
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11753,
+        11799
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「ん？",
+      "en": "\"Hm?",
+      "flag": "Line_Continue",
+      "span": [
+        11930,
+        11937
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "　そうだな。",
+      "en": " That's right.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11994,
+        12010
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "よく運動しとるようだの。」",
+      "en": " He was pretty active.\"",
+      "flag": "Line_Normal",
+      "span": [
+        12136,
+        12162
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…生前に何のスポーツを嗜んでいたか想像はつかないが、身体能力は高い方だと思う。",
+      "en": "...I can't imagine what kind of sports he did when he was alive, but I think his physical strength would be on the higher side.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12640,
+        12769
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "text",
+      "speaker": null,
+      "jp": "　つまり、乱闘では決してひけを取らないはずなのだ。",
+      "en": "Meaning, he would be difficult to overpower in a brawl.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13086,
+        13143
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "text",
+      "speaker": null,
+      "jp": "　これだけ体格のいい男が、身に危険が迫って、死に物狂いで武器を振り回して。",
+      "en": "If a man with such a physique sensed he was in danger and swung the plank around frantically...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13485,
+        13582
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それが犯人にかすりもしないなんて、ちょっと普通では考えられない。",
+      "en": "It's just unthinkable that it wouldn't even nick the perpetrator.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13915,
+        13982
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "text",
+      "speaker": null,
+      "jp": "　しかも相手は素手。",
+      "en": "And his opponent was unarmed.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14270,
+        14301
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "text",
+      "speaker": null,
+      "jp": "　こっちは角材なんだから、１回くらいは殴れたと思うのだが…。",
+      "en": "This guy had a wooden plank, so you'd think he'd hit them at least once...",
+      "flag": "Line_Normal",
+      "span": [
+        14630,
+        14706
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 57,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        15000,
+        15031
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 58,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「こんだけ体格のいい相手を取り囲んで襲おうとしたら、",
+      "en": "\"To surround and take down someone of his physique...",
+      "flag": "Line_Continue",
+      "span": [
+        15186,
+        15242
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 59,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "…何人くらいいりますかねぇ。」",
+      "en": " I wonder how many people it would take.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15308,
+        15352
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 60,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        15616,
+        15662
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 61,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「あほぅ。",
+      "en": "\"Ya dimwit...",
+      "flag": "Line_Continue",
+      "span": [
+        15795,
+        15811
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 62,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "それは大石くんの方が得意だろうが。",
+      "en": " If anything, that's your specialty.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        15879,
+        15917
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 63,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "悪タレ時代を思い出さんかい！」",
+      "en": " Have you forgotten your 'Bad Cop' days?\"",
+      "flag": "Line_Normal",
+      "span": [
+        16045,
+        16089
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 64,
+      "type": "text",
+      "speaker": null,
+      "jp": "　私が彼と喧嘩するなら何人ほしい？",
+      "en": "If I was to take down this guy, how many would I need?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16278,
+        16334
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 65,
+      "type": "text",
+      "speaker": null,
+      "jp": "　群が時に大型獣を倒すように、多人数で襲うのは狩りの鉄則だ。",
+      "en": "When a group wants to take down big prey it's fundamental to attack with numbers.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16661,
+        16744
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 66,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……４人くらいはほしい。",
+      "en": "...I'd guess about four.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17042,
+        17068
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 67,
+      "type": "text",
+      "speaker": null,
+      "jp": "　多少の体格差があってもこれだけいればなんとかなる。",
+      "en": "Even if there was a gap in their strength, they'd manage.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17387,
+        17446
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 68,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        17692,
+        17738
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 69,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「だとすると、結構犯人は多人数だの。",
+      "en": "\"Then there were quite a few perpetrators.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17884,
+        17929
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 70,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        18184,
+        18230
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 71,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "　祭りで泥酔した４人以上のグループが怪しいとなるかの？」",
+      "en": "So any drunk-and-disorderly groups of more than four are suspicious?\"",
+      "flag": "Line_Normal",
+      "span": [
+        18386,
+        18458
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 72,
+      "type": "text",
+      "speaker": null,
+      "jp": "　………４人以上のグループ。",
+      "en": "...A group of four or more.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18741,
+        18770
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 73,
+      "type": "text",
+      "speaker": null,
+      "jp": "　しかし…それだけの人数がいれば、遺体をもっと目に付きにくいところに隠せなかっただろうか？",
+      "en": "Just... if they had that many, then couldn't they have hidden the body in a less obvious location?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19129,
+        19229
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 74,
+      "type": "text",
+      "speaker": null,
+      "jp": "　あるいは…瀕死の状態で監禁されていたのをなんとか抜け出してきたのか…。",
+      "en": "Or... did he somehow break away from that fatal predicament...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19572,
+        19636
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 75,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だとしたら自殺する理由がわからない。",
+      "en": "Then there would be no reason to commit suicide.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19942,
+        19992
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 76,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それ以上に、あの異常な死に方の理由がわからない……。",
+      "en": "Moreover, I still can't comprehend the irregular way he died...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        20323,
+        20388
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 77,
+      "type": "text",
+      "speaker": null,
+      "jp": "謎だらけだ。",
+      "en": " It's full of mysteries.",
+      "flag": "Line_Normal",
+      "span": [
+        20449,
+        20475
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 78,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        20650,
+        20696
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 79,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「こっちもそこは重視しとる。",
+      "en": "\"That's under serious consideration on my end, too.",
+      "flag": "Line_Continue",
+      "span": [
+        20838,
+        20892
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 80,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "徹底的に調べるつもりだが…あまり期待できんな。",
+      "en": " I'll be examining it as thoroughly as possible, but don't get your hopes up.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        20966,
+        21045
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 81,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "何しろ、過去にこんな例はないんだからな。」",
+      "en": " After all, we've never encountered a death like this before.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        21179,
+        21244
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 82,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        21497,
+        21528
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 83,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「期待はしませんよ。",
+      "en": "\"I'm not hoping for much.",
+      "flag": "Line_Continue",
+      "span": [
+        21667,
+        21695
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 84,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "ですが結果を楽しみにしてます。」",
+      "en": " But I am looking forward to the results.\"",
+      "flag": "Line_Normal",
+      "span": [
+        21762,
+        21807
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 85,
+      "type": "speaker",
+      "speaker": "Kumagai",
+      "jp": "<color=#8f6d8f>熊谷</color>",
+      "en": "<color=#8f6d8f>Kumagai</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        21942,
+        21974
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 86,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "「大石さん〜！",
+      "en": "\"Ooishi-san~!",
+      "flag": "Line_Continue",
+      "span": [
+        22110,
+        22126
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 87,
+      "type": "text",
+      "speaker": "Kumagai",
+      "jp": "　課長が呼んでるっすー！」",
+      "en": " The chief is calling you!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22190,
+        22220
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 88,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        22470,
+        22501
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 89,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「すみません、ではまた来年お会いしましょう。」",
+      "en": "\"Thanks. See ya 'round.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        22653,
+        22681
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 90,
+      "type": "speaker",
+      "speaker": "Forensic Investigator",
+      "jp": "<color=#f5e6d3>鑑識</color>",
+      "en": "<color=#f5e6d3>Forensic Investigator</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        22920,
+        22966
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 91,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "「おう。",
+      "en": "\"Yeah.",
+      "flag": "Line_Continue",
+      "span": [
+        23098,
+        23107
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 92,
+      "type": "text",
+      "speaker": "Forensic Investigator",
+      "jp": "いいお年をの！」",
+      "en": " Best wishes!\"",
+      "flag": "Line_Normal",
+      "span": [
+        23166,
+        23183
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

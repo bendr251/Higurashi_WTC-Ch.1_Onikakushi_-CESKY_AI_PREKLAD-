@@ -1,0 +1,347 @@
+{
+  "file": "onik_tips_15.txt",
+  "has_bom": false,
+  "total_entries": 26,
+  "text_entries": 26,
+  "speaker_entries": 0,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "昭和５７年７月１日",
+      "en": "July 1, 1982",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        563,
+        577
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "総総管イ１−１２号",
+      "en": "To departments 1 through 12,",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        988,
+        1018
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "ＸＸ県警察本部",
+      "en": "XX Prefectural Police headquarters.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1447,
+        1484
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "本部長　ＸＸＸ",
+      "en": "Director-General XXX",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1877,
+        1899
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "各警察署長・施設管理者殿",
+      "en": "To the chief constable and all facility managers.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2352,
+        2403
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "雛見沢村における事件について（通達）",
+      "en": "Regarding cases situated in the Hinamizawa village. (Notice)",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2868,
+        2930
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　鹿骨市雛見沢村の近年の事件は、すでに一部マスコミでも報道されるように、",
+      "en": "As cases in Shishibone city, Hinamizawa village have been reported by certain sections of mass media,",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3305,
+        3408
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": null,
+      "jp": "世間の好奇の目を引き地域住民の穏便な生活に重大な影響を及ぼしつつある、大変憂慮すべき事態となっている。",
+      "en": "it has drawn global attention, which is causing serious repercussions for the local residents. This has become a very serious situation.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3889,
+        4027
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "　地域住民の生活と財産を保護するため、以下の遵守を通達する。",
+      "en": "To protect the livelihood and prosperity of the residents, the following notice has been issued.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4468,
+        4566
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": null,
+      "jp": "（１）秘匿捜査指定",
+      "en": "1. Designate the following criminal investigations as classified.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4854,
+        4921
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": null,
+      "jp": "　興宮署昭和５７年第Ｘ号",
+      "en": "Okinomiya station 1982 case number X:",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5327,
+        5366
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": null,
+      "jp": "　　雛見沢村主婦殺人事件（６月ＸＸ日発生）",
+      "en": "Hinamizawa village housewife murder (Dated June XX)",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5787,
+        5840
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": null,
+      "jp": "　興宮署昭和５７年第Ｘ号",
+      "en": "Okinomiya station 1982 case number X:",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6245,
+        6284
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": null,
+      "jp": "　　雛見沢村生徒失踪事件（６月ＸＸ日発生）",
+      "en": "Hinamizawa village student disappearance (Dated June XX)",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6705,
+        6763
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": null,
+      "jp": "（２）情報の非開示",
+      "en": "2. Non-disclosure of information.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7051,
+        7086
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": null,
+      "jp": "　興宮署昭和５４年第Ｘ号",
+      "en": "Okinomiya station 1979 case number X:",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7492,
+        7531
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": null,
+      "jp": "　　雛見沢村現場監督殺人事件（６月ＸＸ日発生）",
+      "en": "Hinamizawa village site foreman murder (Dated June XX)",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7956,
+        8012
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": null,
+      "jp": "　白川署昭和５５年第Ｘ号",
+      "en": "Shira station 1980 case number X:",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8417,
+        8452
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": null,
+      "jp": "　　白川自然公園転落事故（６月ＸＸ日発生）",
+      "en": "Shirakawa natural park falling incident (Dated June XX)",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8873,
+        8930
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": null,
+      "jp": "　興宮署昭和５６年第Ｘ号",
+      "en": "Okinomiya station 1981 case number X:",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9335,
+        9374
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": null,
+      "jp": "　　雛見沢村神主妻失踪事件（６月ＸＸ日発生）",
+      "en": "Hinamizawa village Shinto priest's wife's disappearance (Dated June XX)",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9797,
+        9870
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": null,
+      "jp": "（３）関係各機関への報道自粛要請",
+      "en": "3. Requesting self-restraint from each organization concerning the release of sensitive information.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10172,
+        10274
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": null,
+      "jp": "　別添資料１・２・３参照",
+      "en": "Please see attached reference materials 1, 2, and 3.",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10677,
+        10731
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": null,
+      "jp": "担当　ＸＸ県警察本部",
+      "en": "Management: XX Prefecture Police headquarters",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11180,
+        11227
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": null,
+      "jp": "内線ＸＸＸＸ",
+      "en": "Internal line: XXXX",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        11666,
+        11687
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": null,
+      "jp": "警務部ＸＸ・ＸＸ",
+      "en": "Police Affairs department XX XX",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        12098,
+        12131
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

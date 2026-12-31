@@ -1,0 +1,464 @@
+{
+  "file": "zomake_01_vm0x_n01.txt",
+  "has_bom": false,
+  "total_entries": 35,
+  "text_entries": 23,
+  "speaker_entries": 12,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        236,
+        265
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あははは！",
+      "en": "\"Ahaha!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        399,
+        409
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "今回の「鬼隠し」は、全体の謎に挑む人たちが最初に通るお話。",
+      "en": " This ~Onikakushi~ chapter is the first story that readers challenging the mystery of the entire series get to experience.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        551,
+        675
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "だから実質上のプロローグの位置づけなんだって。」",
+      "en": " So it's actually supposed to be somewhat of a prologue.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        812,
+        872
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1115,
+        1144
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　この最悪のバッドエンドを回避するために、プレイヤーさんが物語を模索していくのがこの作品の醍ご味だし」",
+      "en": "The player digging through the story in order to avoid a bad ending is the point of these types of games after all.\"",
+      "flag": "Line_Normal",
+      "span": [
+        1323,
+        1442
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1796,
+        1825
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「…まだ第一話ですよ。ボクは次のお話が楽しみなのです。」",
+      "en": "\"...It's still just the first chapter. I'm looking forward to the next one.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1981,
+        2061
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2492,
+        2521
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「これから、どんな話が待ち受けてるんだろう？",
+      "en": "\"Just what kind of plot awaits us from here on?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        2671,
+        2721
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　レナは聞いてるー？」",
+      "en": " Rena, do you know?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2845,
+        2868
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3457,
+        3486
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「うん。",
+      "en": "\"Yeah.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3618,
+        3627
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "今回はレナをパートナーに選んだ物語だったけど、",
+      "en": " This episode has Rena as your closest friend,",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3763,
+        3811
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "他にも魅ぃちゃん、沙都子ちゃんをパートナーに選んだお話もあるみたいだね。」",
+      "en": " but it seems like there are stories featuring Mii-chan and Satoko-chan, too.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3961,
+        4040
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4445,
+        4476
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「他のシナリオにはどんな展開があるんですの？」",
+      "en": "\"What kind of plot developments can we expect from the other scenarios?\"",
+      "flag": "Line_Normal",
+      "span": [
+        4627,
+        4703
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5091,
+        5120
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「今回の「鬼隠」では、雛見沢で近年起こった連続怪死事件が紹介されたでしょ？",
+      "en": "\"In this chapter, they introduced the string of mysterious deaths that were happening in Hinamizawa recently, right?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        5285,
+        5404
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "　たとえば魅ぃちゃんのシナリオでは雛見沢の古い歴史なんかが紹介されるんだって」",
+      "en": " The next chapter will introduce some of the history of Hinamizawa.\"",
+      "flag": "Line_Normal",
+      "span": [
+        5556,
+        5627
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5930,
+        5959
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「………きっと喋るワード数が多すぎて居残りなのです。」",
+      "en": "\"...He probably had too many lines in his script, and had to stay behind recording.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6114,
+        6202
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6763,
+        6794
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「そりゃ古手さん、仕方がありませんよ。",
+      "en": "\"Well, you can hardly blame him.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        6942,
+        6977
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "前原さんの台詞だけで普通のアドベンチャーゲームなら全員分の量がありますからね〜。",
+      "en": "　Maebara-san has enough lines to cover a full cast in a normal novel game, you see~",
+      "flag": "Line_WaitForInput",
+      "span": [
+        7131,
+        7216
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "んっふっふっふ！」",
+      "en": " hehehehe!\"",
+      "flag": "Line_Normal",
+      "span": [
+        7339,
+        7353
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "speaker",
+      "speaker": "Ooishi",
+      "jp": "<color=#a59da9>大石</color>",
+      "en": "<color=#a59da9>Ooishi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7533,
+        7564
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "「なるほど。",
+      "en": "\"I see.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        7699,
+        7709
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "過去に酷い扱いを受けた某家の人たちが先祖の恨みを晴らすために…ってな感じですか？",
+      "en": " A member of some repressed family looking to air out an old grudge of their ancestors... something like that?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        7863,
+        7975
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "text",
+      "speaker": "Ooishi",
+      "jp": "　うーん………私はそれにも反対ですねぇ。」",
+      "en": " Hmmm... I don't like that.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8110,
+        8141
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8587,
+        8616
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……収録の残り台詞数でボクたちの誰か一人でも抜いたら、圭一も参加できるのですよ。」",
+      "en": "\"...You can come if you get some character art for yourself.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8786,
+        8851
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9355,
+        9386
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「梨花、あの量でそれは不可能ですわ…。」",
+      "en": "\"Rika, that's a secret...\"",
+      "flag": "Line_Normal",
+      "span": [
+        9534,
+        9564
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　これはなにかの嫌がらせかーー！！！！」",
+      "en": " Everybody's just picking on me!!!!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9713,
+        9752
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

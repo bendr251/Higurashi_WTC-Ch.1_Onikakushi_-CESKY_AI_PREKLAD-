@@ -1,0 +1,464 @@
+{
+  "file": "zonik_001_vm0x_n01.txt",
+  "has_bom": false,
+  "total_entries": 35,
+  "text_entries": 23,
+  "speaker_entries": 12,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　魅音の手が地上1mくらいのところで揺れる。",
+      "en": "Mion then lowered her hand to about 1 meter above the ground.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        198,
+        261
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        511,
+        543
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「俺は先月引っ越してきたばかりなんだが……？」",
+      "en": "\"But you've only known me for a month...\"",
+      "flag": "Line_Normal",
+      "span": [
+        696,
+        741
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1053,
+        1082
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「こんなに立派に育ってくれて…",
+      "en": "\"You've grown up so magnificently...",
+      "flag": "Line_Continue",
+      "span": [
+        1225,
+        1264
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "…おじさん苦労した甲斐があったよ」",
+      "en": " All the trouble this old man had to go through was worth it.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1332,
+        1397
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ご丁寧にハンカチまで取り出して泣きまねをする。",
+      "en": "She gently took out a handkerchief and pretended to weep into it.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1711,
+        1778
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": null,
+      "jp": "　朝から土曜8時のノリかよ。",
+      "en": "Just what is she trying to pull off at 8 o'clock in the morning...?",
+      "flag": "Line_Normal",
+      "span": [
+        2070,
+        2139
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2419,
+        2451
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「誰が苦労したんだ誰が」",
+      "en": "\"Wasn't it me who went through the trouble there?!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2593,
+        2648
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2903,
+        2932
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「たくましくなっちゃった上に、ヒゲまで生やしちゃってさぁ〜」",
+      "en": "\"You've grown up so much, you even have a beard~!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3090,
+        3144
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3384,
+        3416
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「まだヒゲなんか生えるかっ！」",
+      "en": "\"My beard hasn't started growing yet!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3561,
+        3603
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3852,
+        3881
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「いや、生えてるね。先週ヒゲ剃り買ったでしょ？」",
+      "en": "\"No, it's already growing. You got yourself a razor for it last week, right?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4033,
+        4114
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4363,
+        4395
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「あれは、親父の……って、何でお前が知ってる？」",
+      "en": "\"That was my father's... Wait, how do you know that?\"",
+      "flag": "Line_Normal",
+      "span": [
+        4549,
+        4606
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": null,
+      "jp": "　その問いに、魅音はちっちっち、と人差し指を目の前で振った。",
+      "en": "Mion sneered at the question, and then wagged her index finger right in my face.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4821,
+        4903
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……何の真似だ。",
+      "en": "...Just what is she playing at?",
+      "flag": "Line_Normal",
+      "span": [
+        5173,
+        5206
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5673,
+        5702
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「あっはっはっは、魅音さんの情報収集能力を舐めちゃあいけないよ？",
+      "en": "\"Hahaha, NEVER underestimate Mion-san's intelligence gathering skills!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        5862,
+        5935
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": " 圭ちゃんの昨日の夕食からレナのスリーサイズまで、すべておじさんはお見通しさ」",
+      "en": " From your last meal to Rena's measurements, this old man knows it all.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6217,
+        6292
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そう言って、不敵に笑う魅音の肩を俺はポンと叩く",
+      "en": "My interest piqued, I placed my hand on her shoulder while she was still smirking.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6606,
+        6690
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6936,
+        6968
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「……ちなみにレナのスリーサイズは？」",
+      "en": "\"...I'll bite, what are Rena's measurements?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7117,
+        7166
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        7539,
+        7568
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「やっぱ気になるぅ？",
+      "en": "\"Just as I thought, you really want to knoooow?",
+      "flag": "Line_WaitForInput",
+      "span": [
+        7706,
+        7756
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　ちなみに高いよ〜、いくら出す？」",
+      "en": " By the way, it's expensive~ How much would you pay?\"",
+      "flag": "Line_Normal",
+      "span": [
+        7909,
+        7965
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "text",
+      "speaker": null,
+      "jp": "　よからぬ交渉に感づいたのか、レナが慌てふためきながらまくし立てた。",
+      "en": "Catching on to our awful discussion, Rena became flustered and began to ramble in a near panic.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8187,
+        8284
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8527,
+        8556
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「レナもシカトすんなー！２人がラブラブだって村中に回覧板を」",
+      "en": "\"Don't you ignore me too, Rena! I'll put out a village-wide circular saying how you two are madly in love!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8714,
+        8825
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9128,
+        9159
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「圭一さんのお弁当はみみっちく日の丸弁当に決まってますわ〜！",
+      "en": "\"Keiichi-san's lunch box is most assuredly a plain, miserly rice and seaweed~!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        9317,
+        9398
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "　さぁ恥ずかしがらずにお見せなさいな！ほらほら！」",
+      "en": " Why don't you just show it to us? Come now!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9536,
+        9584
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

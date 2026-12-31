@@ -1,0 +1,659 @@
+{
+  "file": "onik_000.txt",
+  "has_bom": false,
+  "total_entries": 50,
+  "text_entries": 49,
+  "speaker_entries": 1,
+  "entries": [
+    {
+      "id": 0,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…誰かが、ずっと謝っている気がした。",
+      "en": "...Somebody has been apologizing for a while now.",
+      "flag": "Line_Normal",
+      "span": [
+        809,
+        860
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": null,
+      "jp": "　彼女は何を謝っているのだろう。",
+      "en": "I wonder what she's apologizing for.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1047,
+        1085
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それに聞き耳を立てるのは悪い気がしたので、意識的に聞かないようにした。",
+      "en": "It felt wrong to eavesdrop, so I tried to ignore it.",
+      "flag": "Line_Normal",
+      "span": [
+        1423,
+        1477
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": null,
+      "jp": "　親類の葬儀のために戻った、久しぶりの都会だった。",
+      "en": "It had been a while since I'd last went to the city. I only returned to attend the funeral of a relative.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1682,
+        1789
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": null,
+      "jp": "　つい先月まで住んでいたにも関わらず、都会の賑やかさに圧倒された。",
+      "en": "Even though I'd lived there until last month, I found the bustle of the city to be overwhelming.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2121,
+        2219
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "speaker": null,
+      "jp": "　高層ビルに何車線もの道路。",
+      "en": "Those skyscrapers and the multi-lane roads.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2515,
+        2560
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": null,
+      "jp": "　歌うように騒がしい横断歩道のメロディ。",
+      "en": "The melodious cacophony of the crosswalk.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2866,
+        2909
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "speaker": null,
+      "jp": "　駅前での騒々しい選挙演説すらも今では懐かしかった。",
+      "en": "Even the campaign speeches blaring in front of the station felt nostalgic.",
+      "flag": "Line_Normal",
+      "span": [
+        3227,
+        3303
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": null,
+      "jp": "　今、住んでいる土地にはそんな賑やかなものはない。",
+      "en": "The place where I live now isn't nearly as lively.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3508,
+        3560
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "speaker": null,
+      "jp": "　あるのはセミの声と清流のせせらぎ。",
+      "en": "There's only the chirping of locusts and the babbling of brooks.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        3875,
+        3941
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": null,
+      "jp": "そして、ひぐらしの声。",
+      "en": " And the cry of the higurashi—the evening cicadas.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4007,
+        4059
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そんな静けさに寂しさでなく、安らぎを感じ始めたのは最近だ。",
+      "en": "Rather than making me feel lonely, that quietness had begun to instill a sense of serenity.",
+      "flag": "Line_Normal",
+      "span": [
+        4387,
+        4480
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": null,
+      "jp": "　確かに今住む土地には何もない。",
+      "en": "There is nothing where I'm living now.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4667,
+        4707
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": null,
+      "jp": "　気の利いたハンバーガー屋はおろか、自動販売機すらない。",
+      "en": "I don't just mean there aren't any burger joints. There aren't even vending machines.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5029,
+        5116
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": null,
+      "jp": "　レコード屋もないし、レストランもないし、",
+      "en": "No music stores, no restaurants...",
+      "flag": "Line_WaitForInput",
+      "span": [
+        5435,
+        5471
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": null,
+      "jp": "ゲームセンターもない。",
+      "en": " and no arcades.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5537,
+        5555
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "speaker": null,
+      "jp": "　アイスクリーム屋なんてもってのほかだ。",
+      "en": "An ice cream parlor? No chance.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5861,
+        5894
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": null,
+      "jp": "　最寄りの町まで行けばあるにはあるが、自転車で１時間もかかる。",
+      "en": "The nearest town has some stuff like that, but it's an hour away by bike.",
+      "flag": "Line_Normal",
+      "span": [
+        6224,
+        6299
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": null,
+      "jp": "　だが、考えてみればそれに不便を感じる必要はなかった。",
+      "en": "But come to think of it, it wasn't really a big deal.",
+      "flag": "Line_Normal",
+      "span": [
+        6508,
+        6563
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "speaker": null,
+      "jp": "　前の町には確かにレコード屋もゲームセンターもアイスクリーム屋もあったが、別にそれらを頻繁に利用していたわけじゃない。",
+      "en": "There were music stores and arcades and ice cream parlors where I used to live, but it wasn't like I ever hung out at any of them.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6836,
+        6968
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": null,
+      "jp": "　アイスクリーム屋に至っては、１０年も住みながらついに一度も入ることはなかったのだから。",
+      "en": "I had lived in the city for ten years and never once been to an ice cream parlor.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7324,
+        7407
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…一度くらいは食べに行けばよかった。",
+      "en": "...I should have gone at least once.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7715,
+        7753
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": null,
+      "jp": "　今更ながらちょっと後悔。",
+      "en": "It's only now that I'm starting to regret that a little.",
+      "flag": "Line_Normal",
+      "span": [
+        8045,
+        8103
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…誰かが、まだ謝り続けている。",
+      "en": "...Somebody is still apologizing.",
+      "flag": "Line_Normal",
+      "span": [
+        8305,
+        8340
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": null,
+      "jp": "　彼女は誰に謝っているのだろう。",
+      "en": "Who is she apologizing to?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8555,
+        8583
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": null,
+      "jp": "　これだけ謝っているのだから、もう許してやればいいのに。",
+      "en": "She's apologized so much, so just forgive her already.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8905,
+        8961
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": null,
+      "jp": "　彼女だって、こんなにも謝り続けることはないはずだ。",
+      "en": "There's no reason anyone should ever need to apologize so much.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9279,
+        9344
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": null,
+      "jp": "　いつまでも彼女を許そうとしない誰かに、俺は少し苛立ちを覚えた。",
+      "en": "I started to feel a bit annoyed at whoever was refusing to forgive her.",
+      "flag": "Line_Normal",
+      "span": [
+        9676,
+        9749
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": null,
+      "jp": "　どんな過ちだって、許されないことはないはずだ。",
+      "en": "No matter how bad the mistake, there's nothing that can't be forgiven.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9952,
+        10024
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "text",
+      "speaker": null,
+      "jp": "　取り返せないミスなんかない。",
+      "en": "There's no such thing as an irreparable mistake.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10320,
+        10370
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": null,
+      "jp": "　次から気をつければいい。",
+      "en": "You just need to be more careful next time.",
+      "flag": "Line_Normal",
+      "span": [
+        10662,
+        10707
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…それでも彼女は謝り続けている。",
+      "en": "...She's still apologizing, even now.",
+      "flag": "Line_Normal",
+      "span": [
+        10898,
+        10937
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "speaker": null,
+      "jp": "　では…取り返しのつかない過ちを犯してしまったのだろうか？",
+      "en": "Then... has she really done something that can't be fixed?",
+      "flag": "Line_Normal",
+      "span": [
+        11152,
+        11212
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": null,
+      "jp": "　一体彼女が何を犯したのか知らないが、取り返しがつかないものなら、なおのこと許してやるべきだ。",
+      "en": "I have no idea what she's done, but if it can't be fixed, then that's all the more reason to forgive her.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11461,
+        11568
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": null,
+      "jp": "　彼女がいくら謝ったって、どうにもならないのだから。",
+      "en": "No matter how much she apologizes, nothing will change.",
+      "flag": "Line_Normal",
+      "span": [
+        11886,
+        11943
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "text",
+      "speaker": null,
+      "jp": "　それでも彼女は、こんなにもみじめな声で謝り続けている…。",
+      "en": "But even so, she keeps apologizing in such a heartbreaking voice...",
+      "flag": "Line_Normal",
+      "span": [
+        12158,
+        12227
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": null,
+      "jp": "　なあ、彼女に謝られている誰かさんよ。",
+      "en": "Hey, you. The one she's apologizing to...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12420,
+        12463
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": null,
+      "jp": "　もういい加減に彼女を許してやれよ。",
+      "en": "Why don't you just go ahead and forgive her?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12765,
+        12811
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "text",
+      "speaker": null,
+      "jp": "　こんなにも…みじめな声で謝っているんだから……。",
+      "en": "She's apologizing... in such a pathetic voice...",
+      "flag": "Line_Normal",
+      "span": [
+        13135,
+        13185
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "speaker",
+      "speaker": "Keiichi's dad",
+      "jp": "<color=#f5e6d3>圭一の父</color>",
+      "en": "<color=#f5e6d3>Keiichi's dad</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        13321,
+        13359
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": "Keiichi's dad",
+      "jp": "「圭一、そろそろ着くぞ。",
+      "en": "\"Keiichi, we're almost there.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        13499,
+        13531
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "text",
+      "speaker": "Keiichi's dad",
+      "jp": "起きなさい。」",
+      "en": " Wake up.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13651,
+        13664
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "text",
+      "speaker": null,
+      "jp": "　親父に小突かれようやくまどろみから目を覚ました。",
+      "en": "I was finally roused from my nap by my father's prodding.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13980,
+        14039
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ようやく列車が終点に着いたようだった。",
+      "en": "It seemed the train had reached its final stop.",
+      "flag": "Line_Normal",
+      "span": [
+        14526,
+        14575
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "text",
+      "speaker": null,
+      "jp": "　新幹線やら電車やらを乗り継ぎ数時間。",
+      "en": "We'd spent hours riding everything from the bullet train to the local routes.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14800,
+        14879
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": null,
+      "jp": "　窓の外の風景は、半日前までいた都会と同じ国であることを、",
+      "en": "It was hard to believe that the landscape beyond the window and the city I was in half a day ago were in the same country.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15203,
+        15327
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": null,
+      "jp": "　いや、同じ時代であることすら疑わせる。",
+      "en": "No... that they were even from the same era.",
+      "flag": "Line_Normal",
+      "span": [
+        15633,
+        15679
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ここからさらに車で山道を走る。",
+      "en": "From there, we'd take a car deeper into the mountains.",
+      "flag": "Line_Normal",
+      "span": [
+        15948,
+        16004
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": null,
+      "jp": "　うっそうと木々が茂る山道が急に開けるとそこが…、",
+      "en": "Past where the dense forest encroaching on the mountain road suddenly opened up...",
+      "flag": "Line_Normal",
+      "span": [
+        16942,
+        17026
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そこが今の俺の住む土地、雛見沢（ひなみざわ）だ。",
+      "en": "There, where I live now. Hinamizawa.",
+      "flag": "Line_Normal",
+      "span": [
+        18386,
+        18424
+      ],
+      "raw_newlines": false
+    }
+  ]
+}

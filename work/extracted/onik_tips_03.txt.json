@@ -1,0 +1,893 @@
+{
+  "file": "onik_tips_03.txt",
+  "has_bom": false,
+  "total_entries": 68,
+  "text_entries": 50,
+  "speaker_entries": 18,
+  "entries": [
+    {
+      "id": 0,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        606,
+        635
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 1,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「…圭ちゃんってさ、すごいお金持ちってわけでもないの？」",
+      "en": "\"...So Kei-chan, you're not stinking rich?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        791,
+        838
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 2,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1092,
+        1124
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「何だよ、突然。",
+      "en": "\"What is this all of a sudden?",
+      "flag": "Line_Continue",
+      "span": [
+        1260,
+        1293
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "…俺がいつリムジンで登校したよ？」",
+      "en": " Did I come to school in a limo before?\"",
+      "flag": "Line_Normal",
+      "span": [
+        1376,
+        1419
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 5,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        1678,
+        1707
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「月の小遣いはいくらもらってる？」",
+      "en": "\"How much do you get for a monthly allowance?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        1852,
+        1902
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 7,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2137,
+        2169
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「１０００円。」",
+      "en": "\"About $10...\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2305,
+        2323
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 9,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        2752,
+        2783
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「あら。結構、小市民的ですのねぇ。」",
+      "en": "\"My, that's a rather plebeian amount.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        2929,
+        2971
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 11,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        3390,
+        3419
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……お弁当のおかずも普通ですよ。",
+      "en": "\"...His lunch is made up of normal stuff.",
+      "flag": "Line_Continue",
+      "span": [
+        3564,
+        3608
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "お金持ちじゃないです。」",
+      "en": " He isn't rich.\"",
+      "flag": "Line_Normal",
+      "span": [
+        3686,
+        3705
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "speaker": null,
+      "jp": "　一体の何の話だ？！",
+      "en": "What are they talking about!?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        3956,
+        3987
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "speaker": null,
+      "jp": "　いきなり小遣いの額を聞かれ、それで小市民だの金持ちじゃないだの！",
+      "en": "To be asked out of nowhere how much I get and then told that's a plebeian amount!",
+      "flag": "Line_Normal",
+      "span": [
+        4320,
+        4403
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 16,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        4679,
+        4708
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あはははは。ごめんねごめんね！」",
+      "en": "\"Ahahahaha. Sorry, sorry!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        4853,
+        4883
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "speaker": null,
+      "jp": "　俺の怪訝な表情を悟ったらしく、レナがカラカラと笑った。",
+      "en": "Rena seemed to pick up on my dubious expression and started giggling.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        5206,
+        5277
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 19,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        5708,
+        5737
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「圭ちゃん家ってさ、すっごく大きいでしょ？",
+      "en": "\"Kei-chan... your house, you know... It's pretty big, yeah?",
+      "flag": "Line_Continue",
+      "span": [
+        5886,
+        5948
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 21,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　だから建築中から雛見沢中で前原屋敷って呼ばれて注目の的だったんだよ。」",
+      "en": " So the architecture has people all around Hinamizawa calling it the Maebara Manor, and it sorta stands out.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6050,
+        6162
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 22,
+      "type": "text",
+      "speaker": null,
+      "jp": "　ま、前原屋敷ぃ〜？！",
+      "en": "M-Maebara Manor~!?",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        6451,
+        6471
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 23,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        6865,
+        6894
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「あんなに大きいお家だから、どんなお金持ちなのかなって、みんなで噂し合ってたの。」",
+      "en": "\"Since the house is so big, everybody is gossiping, wondering exactly how rich you are.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7063,
+        7155
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "speaker": null,
+      "jp": "　あぁなるほど。",
+      "en": "I see.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        7442,
+        7450
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 26,
+      "type": "text",
+      "speaker": null,
+      "jp": "納得。",
+      "en": " Now I get it.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        7508,
+        7524
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 27,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……確かに家は図体だけはでかいからな。",
+      "en": "...Well, the frame of it is huge.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        7848,
+        7883
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "speaker": null,
+      "jp": "そういう誤解もありえるな。",
+      "en": " I see how it could cause some misunderstandings.",
+      "flag": "Line_Normal",
+      "span": [
+        7951,
+        8002
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 29,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        8368,
+        8399
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 30,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「私の推理では、お家を建てるのにお金をかけ過ぎて、貧乏になってしまったと考えてますのよ〜！」",
+      "en": "\"From my deduction, I wager they spent too much money on building the house, and that is why they are now broke~!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        8573,
+        8691
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 31,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        9083,
+        9112
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 32,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……貧乏でかわいそかわいそです。」",
+      "en": "\"...Being broke, how very, very unfortunate.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        9258,
+        9307
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 33,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…梨花ちゃんが哀れみながら俺の頭をなでなでしてくれる。",
+      "en": "...Rika-chan took pity on me as she patted my head.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        9653,
+        9706
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 34,
+      "type": "text",
+      "speaker": null,
+      "jp": "金持ち扱いから瞬時に貧乏人扱いかよ…。",
+      "en": " I go from being treated like a millionaire to a beggar...",
+      "flag": "Line_Normal",
+      "span": [
+        9780,
+        9840
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 35,
+      "type": "speaker",
+      "speaker": "Keiichi",
+      "jp": "<color=#956f6e>圭一</color>",
+      "en": "<color=#956f6e>Keiichi</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10011,
+        10043
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 36,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "「あー、諸君らの楽しい想像をぶち壊すようで悪いが、うちは金持ちでも貧乏でもないぞ。",
+      "en": "\"Yeah, sorry for ruining your imagination, but we aren't millionaires or poor.",
+      "flag": "Line_Continue",
+      "span": [
+        10212,
+        10293
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 37,
+      "type": "text",
+      "speaker": "Keiichi",
+      "jp": "極めて平均的な普通の家庭だ。」",
+      "en": " We're the image of a normal, average household.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        10374,
+        10426
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 38,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        10929,
+        10958
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 39,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「あれだけ大きな家は普通とは言わないって！",
+      "en": "\"You can't call it normal with that huge house!",
+      "flag": "Line_Continue",
+      "span": [
+        11107,
+        11157
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 40,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　しかも玄関は立派で、門は大型車も入れるようになってるし！！",
+      "en": " The entranceway is all grand, and the gate is large enough for a large truck to get through!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        11253,
+        11349
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 41,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　絶対、普通じゃないって！」",
+      "en": " That's not normal at all!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        11476,
+        11506
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 42,
+      "type": "text",
+      "speaker": null,
+      "jp": "　家のでかさが裕福さの尺度だとでも言わんばかりだな。",
+      "en": "They do say the bigger your house, the more prosperous you are.",
+      "flag": "Line_Normal",
+      "span": [
+        11825,
+        11890
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 43,
+      "type": "text",
+      "speaker": null,
+      "jp": "　我が家がやたらとでかいのは、親父のアトリエを含むからだ。",
+      "en": "The reason the house is so big is because Dad's studio is in it, too.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12252,
+        12323
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 44,
+      "type": "text",
+      "speaker": null,
+      "jp": "　作業場はいくつもあるし、過去の作品があちこちに飾られ…。",
+      "en": "There are a bunch of different workshops, and lots of his works are hung up in different places.",
+      "flag": "Line_WaitForInput",
+      "span": [
+        12664,
+        12762
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 45,
+      "type": "text",
+      "speaker": null,
+      "jp": "しかもサイズはどれもデカイ。",
+      "en": " All of them are huge, too.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        12831,
+        12860
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 46,
+      "type": "text",
+      "speaker": null,
+      "jp": "　そんなこんなで、家族が生活する部分はせいぜい全体の三分の一ってところか。",
+      "en": "For those reasons, the family actually uses only a third of the house for day-to-day living.",
+      "flag": "Line_Normal",
+      "span": [
+        13202,
+        13296
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 47,
+      "type": "text",
+      "speaker": null,
+      "jp": "　将来、自宅で個展を開くことも考えての設計なので、人や車の出入りに気遣ったものになっているのだ。",
+      "en": "He planned it out so people and cars could come in to see the gallery he opens up in the house someday.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        13547,
+        13652
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 48,
+      "type": "text",
+      "speaker": null,
+      "jp": "　……ちなみに魅音が立派な玄関と言ってるのはこのアトリエ側の玄関で、普段は締め切られている。",
+      "en": "...By the way, the entranceway Mion is talking about is the one for the studio, and is normally sealed off.",
+      "flag": "Line_Normal",
+      "span": [
+        14015,
+        14124
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 49,
+      "type": "text",
+      "speaker": null,
+      "jp": "　実際に前原家が使用している玄関はごくごく平均的な、ささやかなものなのだ。",
+      "en": " The entranceway the Maebara family actually uses is a very plain and simple one.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        14251,
+        14334
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 50,
+      "type": "text",
+      "speaker": null,
+      "jp": "　見かけと中身は大違い、ってことだな。",
+      "en": "The interior is much different from how it looks on the outside.",
+      "flag": "Line_Normal",
+      "span": [
+        14640,
+        14706
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 51,
+      "type": "speaker",
+      "speaker": "Mion",
+      "jp": "<color=#5ec69a>魅音</color>",
+      "en": "<color=#5ec69a>Mion</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        15062,
+        15091
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 52,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "「ぜひ今度、圭ちゃんの家を探検してみたいよなぁ。",
+      "en": "\"I'd really like a chance to explore Kei-chan's house...",
+      "flag": "Line_Continue",
+      "span": [
+        15243,
+        15302
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 53,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "…お金持ちじゃないと主張しながらもあの邸宅！！",
+      "en": " Claiming not to be rich, but having a home like that!!",
+      "flag": "Line_WaitForInput",
+      "span": [
+        15391,
+        15448
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 54,
+      "type": "text",
+      "speaker": "Mion",
+      "jp": "　一体何が隠されているのか！！」",
+      "en": " What could be hidden there!?\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        15577,
+        15610
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 55,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        16006,
+        16035
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 56,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「か、かぁいいものが隠されてるといいなぁ！　はぅ〜！」",
+      "en": "\"M-Maybe there's something kyute hidden! Hau~!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16190,
+        16241
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 57,
+      "type": "speaker",
+      "speaker": "Satoko",
+      "jp": "<color=#fcdb77>沙都子</color>",
+      "en": "<color=#fcdb77>Satoko</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        16721,
+        16752
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 58,
+      "type": "text",
+      "speaker": "Satoko",
+      "jp": "「きっと家具を買うお金もなくなってて、殺風景な部屋がいっぱいなのですわ！」",
+      "en": "\"They probably had no money to purchase furniture, so it's filled with spartan rooms!\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        16917,
+        17007
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 59,
+      "type": "speaker",
+      "speaker": "Rika",
+      "jp": "<color=#6972c1>梨花</color>",
+      "en": "<color=#6972c1>Rika</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        17391,
+        17420
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 60,
+      "type": "text",
+      "speaker": "Rika",
+      "jp": "「……絨毯のお部屋なら、ぜひごろごろしてみたいですよ。」",
+      "en": "\"...If there are carpeted rooms, I would love to try rolling around on the floor.\"",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        17576,
+        17662
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 61,
+      "type": "speaker",
+      "speaker": "Rena",
+      "jp": "<color=#f0953d>レナ</color>",
+      "en": "<color=#f0953d>Rena</color>",
+      "flag": "Line_ContinueAfterTyping",
+      "span": [
+        17921,
+        17950
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 62,
+      "type": "text",
+      "speaker": "Rena",
+      "jp": "「わぁぁ〜！　それいいねそれいいね！　レナもごろごろしたい〜！」",
+      "en": "\"Waa~! That'd be great, so great! I want to roll around, too~!\"",
+      "flag": "Line_Normal",
+      "span": [
+        18110,
+        18177
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 63,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…なんか楽しそうに想像が膨らんでいってるな…。",
+      "en": "...Seems like their imaginations were just piling on...",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18384,
+        18441
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 64,
+      "type": "text",
+      "speaker": null,
+      "jp": "　でもまぁ。…遠くない将来、みんなを自宅に招待してもいいかもな。",
+      "en": "Well... Sometime in the near future, it wouldn't be too bad to invite them all to my house.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        18774,
+        18867
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 65,
+      "type": "text",
+      "speaker": null,
+      "jp": "　…親父は女の子には甘いから、アトリエの見学を許してくれるかもしれない。",
+      "en": "...Dad is a sucker for the ladies, so he might even let them look around his studio.",
+      "flag": "Line_Normal",
+      "span": [
+        19209,
+        19295
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 66,
+      "type": "text",
+      "speaker": null,
+      "jp": "　セミの声はいよいよ賑やかで、空はどこまでも高い。",
+      "en": "The cry of the higurashi crescendoed, as the sky towered over everything.",
+      "flag": "GetGlobalFlag(GLinemodeSp)",
+      "span": [
+        19587,
+        19662
+      ],
+      "raw_newlines": false
+    },
+    {
+      "id": 67,
+      "type": "text",
+      "speaker": null,
+      "jp": "　暑いけど澄んだ、初夏の匂いがした。",
+      "en": "It was hot but the air was clear. It smelled like the beginning of summer.",
+      "flag": "Line_Normal",
+      "span": [
+        19965,
+        20041
+      ],
+      "raw_newlines": false
+    }
+  ]
+}
