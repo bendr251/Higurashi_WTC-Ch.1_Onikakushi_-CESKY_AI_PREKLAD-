@@ -12,14 +12,14 @@
   <img src="https://img.shields.io/badge/Autor-bendr251-5a2e6e?style=for-the-badge" alt="Autor bendr251" />
 </p>
 
-Kompletní neoficiální český překlad vizuální novely **Higurashi When They Cry Hou – Ch.1 Onikakushi** vytvořený **bendr251** pomocí **Gemini Neon**. Překlad je navržen přímo pro hru s nainstalovaným **07th-Modem** – zachovává **japonský dabing**, pohyb rtů, hudbu i necenzurovaný obsah.
+Kompletní neoficiální český překlad vizuální novely **Higurashi When They Cry Hou – Ch.1 Onikakushi** vytvořený **bendr251** pomocí **umělé inteligence**. Překlad je navržen přímo pro hru s nainstalovaným **07th-Modem** – zachovává **japonský dabing**, pohyb rtů, hudbu i necenzurovaný obsah.
 
 ---
 
-## ⚠️DŮLEŽITÉ - POŽADAVKY NA INSTALACI ČEŠTINY⚠️
+## ⚠️DŮLEŽITÉ - POŽADAVKY PRO INSTALACI ČEŠTINY⚠️
 
 1. Nainstalovaná originální hra **Higurashi When They Cry Hou – Ch.1 Onikakushi** (Steam / MangaGamer / GOG).
-2. Správně nainstalovaný **[07th-Mod](https://07th-mod.com)** (skripty, grafika, UI a japonský dabing).
+2. Nainstalovaný **[07th-Mod](https://07th-mod.com)** (skripty, grafika, UI a japonský dabing).
 
 > **Poznámka:** Instalátor před spuštěním instalace automaticky kontroluje přítomnost 07th-Modu. Bez něj instalaci z bezpečnostních důvodů nespustí.
 
@@ -31,7 +31,6 @@ Kompletní neoficiální český překlad vizuální novely **Higurashi When The
 - Byl použit model Gemini Neon
 - **PŘEKLAD NENÍ ZATÍM CELÝ RUČNĚ ZKONTROLOVÁN!!** V překladu se mohou nacházet chyby nebo bugy. 
 
----
 
 ## Co překlad obsahuje
 
@@ -48,26 +47,25 @@ Kompletní neoficiální český překlad vizuální novely **Higurashi When The
   - Lze zapnout přímo v instalátoru. Obsahuje automatickou kontrolu verze (`SHA-256`), takže při jiné verzi 07th-Modu tuto část bezpečně přeskočí a hru nerozbije.
 
 
-
 ## Jak nainstalovat
 
 <p align="center">
   <img src="tools/installer_src/preview_exe_v1_2.png" alt="Náhled instalátoru češtiny" width="760" />
 </p>
 
-1. Stáhni si samostatný grafický instalátor **[Instalator/Higurashi_Onikakushi_Cestina_Instalator.exe](Instalator/Higurashi_Onikakushi_Cestina_Instalator.exe)** *(nebo ze sekce **Releases** na GitHubu)*.
-2. Spusť instalátor (není potřeba nic dalšího doinstalovávat, běží nativně na Windows 10/11).
-3. Zkontroluj automaticky nalezenou složku se hrou, případně ji vyber přes **Procházet…** *(Steam: pravý klik na hru → Spravovat → Procházet místní soubory)*.
-4. Ověř stavová světýlka:
+1. Stáhněte si samostatný instalátor ze sekce **Releases** .
+2. Spusťte instalátor.
+3. Nastavte v instalátoru cestu nainstalované hry, případně instalátor najde nainstalovanou Steam verzi sám.
+4. Instalátor zobrazuje různé stavy hry:
    - 🟢 **Hra Onikakushi** – hra byla nalezena
    - 🟢 **07th-Mod (vyžadováno)** – 07th-Mod je správně nainstalován
    - ⚪ / 🟢 **Stav češtiny** – ukazuje, zda už čeština ve složce je
-5. *(Volitelně)* Zaškrtni **Přeložit také F10 menu 07th-Modu**, pokud chceš v češtině i pokročilé menu pod klávesou `F10`.
-6. Klikni na **Nainstalovat češtinu** – instalátor automaticky zazálohuje původní soubory, nakopíruje češtinu a rovnou překompiluje herní skripty.
-7. Spusť hru jako obvykle.
+5. *(Volitelně)* Zaškrtnite **Přeložit také F10 menu 07th-Modu**, pokud chcete v češtině i mod menu pod klávesou `F10`.
+6. Klikněte na **Nainstalovat češtinu** – instalátor automaticky zazálohuje původní soubory, nakopíruje češtinu a rovnou překompiluje herní skripty.
+7. Spusťte hru jako obvykle.
 
 ### Odinstalace (návrat k originálu)
-Spusť znovu `Higurashi_Onikakushi_Cestina_Instalator.exe` a klikni na **Odinstalovat (originál)** – instalátor vrátí všechny původní soubory ze zálohy `_backup_pred_cestinou`.
+Spusťte znovu `Higurashi_Onikakushi_Cestina_Instalator.exe` a klikněte na **Odinstalovat (originál)** – instalátor vrátí všechny původní soubory ze zálohy `_backup_pred_cestinou`.
 
 ---
 
@@ -77,19 +75,19 @@ Překlad dbá na jednotný tón a osobnost všech postav (překládáno z angli�
 
 - **Jména a honorifiky:** Mezinárodní přepis jmen s přirozeným českým skloňováním (`Keiichi`, `Rena`, `Mion`, `Satoko`, `Rika`, `Oyashiro-sama`, `Hinamizawa`) a zachované japonské honorifiky (`-kun`, `-chan`, `-san`, `-sama`, `-sensei`).
 - **Typické hlášky postav:** Zachované ikonické výrazy, které ladí s japonským dabingem – Renino *„Hauu~!“*, *„Omochikaeri~!“* a krátká rytmická zdvojení (*„…viď? Viď?“ / „…asi? Asi?“*), Rikino *„Mii~“* a *„Nipah~☆“*, Mionin *„starej pardál“* a Satokoin vznešený tón s *„Óhohohoho!“*.
-- Podrobný glosář najdeš v souboru [GLOSAR_A_STYL.md](GLOSAR_A_STYL.md).
+- Podrobný glosář najdete v souboru [GLOSAR_A_STYL.md](GLOSAR_A_STYL.md).
 
 ---
 
 ## Historie verzí
 
-Aktuální verze: **v1.3** – kompletní seznam změn najdeš v souboru [CHANGELOG.md](CHANGELOG.md).
+Aktuální verze: **v1.3** – kompletní seznam změn najdete v souboru [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
 ## Hlášení chyb
 
-Pokud při hraní narazíš na překlep, divnou formulaci nebo grafickou chybu, založ prosím **Issue** zde na GitHubu (ideálně přidej screenshot nebo větu ze hry, ať se dá místo rychle dohledat).
+Pokud v překladu naleznete nějaké chyby nebo bugy tak prosím to prosím ohlašte! Díky moc!
 
 ---
 
