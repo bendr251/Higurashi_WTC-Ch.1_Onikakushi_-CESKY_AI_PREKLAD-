@@ -12,7 +12,9 @@
   <img src="https://img.shields.io/badge/Autor-bendr251-5a2e6e?style=for-the-badge" alt="Autor bendr251" />
 </p>
 
-Kompletní neoficiální český překlad vizuální novely **Higurashi When They Cry Hou – Ch.1 Onikakushi** vytvořený **bendr251** pomocí **umělé inteligence**. Překlad je navržen přímo pro hru s nainstalovaným **07th-Modem** – zachovává **japonský dabing**, pohyb rtů, hudbu i necenzurovaný obsah.
+Kompletní neoficiální český překlad pro vizuální novelu **Higurashi When They Cry Hou – Ch.1 Onikakushi**
+Překlad by vytvořen pro hru s nainstalovaným **07th-Modem**. Překlad zachovává **japonský dabing**, pohyb rtů, hudbu i necenzurovaný obsah.
+
 
 ---
 
