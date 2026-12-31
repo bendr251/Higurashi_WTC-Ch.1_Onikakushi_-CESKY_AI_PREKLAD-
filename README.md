@@ -16,6 +16,23 @@ Kompletní neoficiální český překlad vizuální novely **Higurashi When The
 
 ---
 
+## ⚠️DŮLEŽITÉ - POŽADAVKY NA INSTALACI ČEŠTINY⚠️
+
+1. Nainstalovaná originální hra **Higurashi When They Cry Hou – Ch.1 Onikakushi** (Steam / MangaGamer / GOG).
+2. Správně nainstalovaný **[07th-Mod](https://07th-mod.com)** (skripty, grafika, UI a japonský dabing).
+
+> **Poznámka:** Instalátor před spuštěním instalace automaticky kontroluje přítomnost 07th-Modu. Bez něj instalaci z bezpečnostních důvodů nespustí.
+
+---
+
+## ⚠️DŮLEŽITÉ - PŘEKLAD VYTVOŘENÝ UMĚLOU INTELIGENCÍ⚠️
+
+- Tento překlad byl vytvořen za pomocí umělé inteligence.
+- Byl použit model Gemini Neon
+- **PŘEKLAD NENÍ ZATÍM CELÝ RUČNĚ ZKONTROLOVÁN!!** V překladu se mohou nacházet chyby nebo bugy. 
+
+---
+
 ## Co překlad obsahuje
 
 - **100 % herních textů (15 895 přeložených řetězců napříč 80 skripty):**
@@ -30,16 +47,7 @@ Kompletní neoficiální český překlad vizuální novely **Higurashi When The
 - **Volitelný český překlad pokročilého F10 menu 07th-Modu:**
   - Lze zapnout přímo v instalátoru. Obsahuje automatickou kontrolu verze (`SHA-256`), takže při jiné verzi 07th-Modu tuto část bezpečně přeskočí a hru nerozbije.
 
----
 
-## Požadavky
-
-1. Nainstalovaná originální hra **Higurashi When They Cry Hou – Ch.1 Onikakushi** (Steam / MangaGamer / GOG).
-2. Správně nainstalovaný **[07th-Mod](https://07th-mod.com)** (skripty, grafika, UI a japonský dabing).
-
-> **Poznámka:** Instalátor před spuštěním instalace automaticky kontroluje přítomnost 07th-Modu. Bez něj instalaci z bezpečnostních důvodů nespustí.
-
----
 
 ## Jak nainstalovat
 
@@ -90,4 +98,4 @@ Pokud při hraní narazíš na překlep, divnou formulaci nebo grafickou chybu, 
 - **07th Expansion (Ryukishi07)** – původní hra *Higurashi When They Cry*
 - **MangaGamer** – anglické vydání *Higurashi When They Cry Hou*
 - **07th-Mod Team** – modifikace s japonským dabingem, grafikou a vylepšeným enginem ([07th-mod.com](https://07th-mod.com))
-- **bendr251** & **Gemini Neon** – český překlad, grafika UI a instalátor
+
