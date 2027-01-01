@@ -5,6 +5,12 @@ Kompatibilita: **07th-Mod** (japonský dabing + necenzurovaný obsah)
 
 ---
 
+## v1.5.3 (2027-01-01)
+### Sjednocení zobrazené verze ve hře
+- **Aktualizováno číslo verze v herním rozhraní:** Popisek verze v levém dolním rohu obrazovky *Nastavení* i v hlavičce pokročilého F10 menu 07th-Modu nyní správně zobrazuje **v1.5.3** v souladu s instalátorem.
+
+---
+
 ## v1.5.2 (2027-01-01)
 ### Vylepšení instalátoru
 - **Oranžová kontrolka pro dostupnou aktualizaci:** Pokud instalátor ve hře najde starší verzi češtiny, kontrolka **Stav češtiny** i její popisek se nově rozsvítí oranžově (aktualizována i legenda v okně *Nápověda*), aby bylo na první pohled vidět, že je k dispozici novější verze.

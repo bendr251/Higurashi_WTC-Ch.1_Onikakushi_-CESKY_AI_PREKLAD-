@@ -65,7 +65,7 @@ namespace HigurashiCzInstaller
 
     public class MainWindow : Window
     {
-        private const string VersionStr = "1.5.2";
+        private const string VersionStr = "1.5.3";
         private const string AuthorStr = "bendr251";
         private const string ModUrl = "https://07th-mod.com";
         private const string MarkerFileName = "_cestina_cz_info.json";
@@ -77,7 +77,8 @@ namespace HigurashiCzInstaller
             "2D467024782ACE13AFD1A3C74F80D733A9BBB0ADC381B52A42B1AF9FE0F4B06F", // CZ v1.2 DLL
             "A4178427692626DFB93C0AB4951BEC7D78B428211F9B68ABC6CD620571A33C26", // CZ v1.3 DLL
             "80380E9ABA841BFD1F3D04C64620BF31248FC7F3330D465E376289FD8DD1AB0A", // CZ v1.4 DLL
-            "9BC07AA36378510D00D369F9C1366063B9E69ECDA2B75C3C51E192C856361925"  // CZ v1.5 DLL
+            "9BC07AA36378510D00D369F9C1366063B9E69ECDA2B75C3C51E192C856361925", // CZ v1.5 DLL
+            "1874A6FE0C72A65AFBA69A9D00BCB8DA1482328A1F26E5148E1FB6CC9D7AC9F5"  // CZ v1.5.3 DLL
         };
 
         private TextBox _txtPath;
