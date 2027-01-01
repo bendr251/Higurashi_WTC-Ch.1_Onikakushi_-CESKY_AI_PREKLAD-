@@ -65,7 +65,7 @@ namespace HigurashiCzInstaller
 
     public class MainWindow : Window
     {
-        private const string VersionStr = "1.5";
+        private const string VersionStr = "1.5.1";
         private const string AuthorStr = "bendr251";
         private const string ModUrl = "https://07th-mod.com";
         private const string MarkerFileName = "_cestina_cz_info.json";

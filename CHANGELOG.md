@@ -5,6 +5,18 @@ Kompatibilita: **07th-Mod** (japonský dabing + necenzurovaný obsah)
 
 ---
 
+## v1.5.1 (2027-01-01)
+### Vylepšení a opravy instalátoru
+- **Chytrá detekce aktualizací:** Při nalezení starší verze češtiny instalátor přehledně nabídne **Aktualizovat češtinu (vX.Y → v1.5.1)** a automaticky zachová vaši předchozí volbu překladu F10 menu.
+- **Lepší vyhledání hry:** Instalátor nově automaticky načítá všechny knihovny Steamu (i na jiných discích nebo ve vlastních složkách).
+- **Bezpečnější instalace a odinstalace:**
+  - Před úpravou souborů instalátor zkontroluje, zda právě neběží hra, a ověří práva zápisu (u složek v *Program Files* nabídne automatické spuštění jako správce).
+  - Záloha původních souborů se vytváří bezpečně tak, aby při případném přerušení nezůstala neúplná, a po čisté odinstalaci se uklidí (takže po aktualizaci 07th-Modu vznikne vždy aktuální záloha).
+  - Při přeinstalaci bez zaškrtnutého F10 menu instalátor korektně vrátí původní anglické F10 menu ze zálohy.
+  - Přidána ochrana proti nechtěnému zavření okna během instalace a bezpečné ošetření dlouhé kompilace skriptů.
+
+---
+
 ## v1.5 (2026-12-31)
 ### Kompletní AI literární korektura celé hry
 - **Kompletní redakce všech 80 skriptů hry (12 658 řádků):** Celý hlavní příběh (Prolog, Den 0, kapitoly 1–11), všech 20 Tipů, bonusová část (*Závěrečná debata*) i obě větve 07th-Modu prošly systematickou jazykovou a literární korekturou v kontextu scén.
@@ -12,15 +24,6 @@ Kompatibilita: **07th-Mod** (japonský dabing + necenzurovaný obsah)
   - Odstraněny kostrbaté formulace, doslovné překlady z angličtiny („překladatelština“) a zbytečné opakování slov v těsně sousedících větách.
   - Opraveny drobné významové nepřesnosti, slovní záměny a předložkové vazby (např. *odplata* → *oplátka*, *zajížďka* → *zacházka* při chůzi pěšky, *kámen na tuš* → *mistička na tuš*, *odpočítávala* → *počítala* na prstech, *na zapadákově* → *v zapadákově*).
   - Sjednocen a uhlazen mluvený projev postav i přirozené přechody u rozdělených dialogů (včetně Reniných dovětků *„…viď? Viď?“* a *„…dobře? Dobře!“* místo strojeného *„…asi?“ / „…ano?“*).
-
-### Vylepšení a opravy instalátoru
-- **Chytrá detekce aktualizací:** Při nalezení starší verze češtiny instalátor přehledně nabídne **Aktualizovat češtinu (vX.Y → v1.5)** a automaticky zachová vaši předchozí volbu překladu F10 menu.
-- **Lepší vyhledání hry:** Instalátor nově automaticky načítá všechny knihovny Steamu (i na jiných discích nebo ve vlastních složkách).
-- **Bezpečnější instalace a odinstalace:**
-  - Před úpravou souborů instalátor zkontroluje, zda právě neběží hra, a ověří práva zápisu (u složek v *Program Files* nabídne automatické spuštění jako správce).
-  - Záloha původních souborů se vytváří bezpečně tak, aby při případném přerušení nezůstala neúplná, a po čisté odinstalaci se uklidí (takže po aktualizaci 07th-Modu vznikne vždy aktuální záloha).
-  - Při přeinstalaci bez zaškrtnutého F10 menu instalátor korektně vrátí původní anglické F10 menu ze zálohy.
-  - Přidána ochrana proti nechtěnému zavření okna během instalace a bezpečné ošetření dlouhé kompilace skriptů.
 
 ---
 
