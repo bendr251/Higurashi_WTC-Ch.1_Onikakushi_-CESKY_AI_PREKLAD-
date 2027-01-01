@@ -61,7 +61,7 @@ Překlad by vytvořen pro hru s nainstalovaným **07th-Modem**. Překlad zachov�
 4. Instalátor zobrazuje různé stavy hry:
    - 🟢 **Hra Onikakushi** – hra byla nalezena
    - 🟢 **07th-Mod (vyžadováno)** – 07th-Mod je správně nainstalován
-   - ⚪ / 🟢 **Stav češtiny** – ukazuje, zda už čeština ve složce je
+   - ⚪ / 🟠 / 🟢 **Stav češtiny** – ukazuje, zda už čeština ve složce je (oranžová = dostupná novější verze)
 5. *(Volitelně)* Zaškrtnite **Přeložit také F10 menu 07th-Modu**, pokud chcete v češtině i mod menu pod klávesou `F10`.
 6. Klikněte na **Nainstalovat češtinu** – instalátor automaticky zazálohuje původní soubory, nakopíruje češtinu a rovnou překompiluje herní skripty.
 7. Spusťte hru jako obvykle.

@@ -984,12 +984,12 @@ namespace HigurashiCzInstaller
                 {
                     if (!string.IsNullOrEmpty(_lastCheck.CzechVersion))
                     {
-                        SetLed(_ledCz, _glowCz, _lblCzSub, "#2EE87A", "Starší verze v" + _lastCheck.CzechVersion + " (nová v" + VersionStr + ")", "#9CF5BE");
+                        SetLed(_ledCz, _glowCz, _lblCzSub, "#F5B041", "Starší verze v" + _lastCheck.CzechVersion + " (nová v" + VersionStr + ")", "#FCD796");
                         _btnInstall.Content = "✦  Aktualizovat češtinu (v" + _lastCheck.CzechVersion + " → v" + VersionStr + ")";
                     }
                     else
                     {
-                        SetLed(_ledCz, _glowCz, _lblCzSub, "#2EE87A", _lastCheck.CzechDetail, "#9CF5BE");
+                        SetLed(_ledCz, _glowCz, _lblCzSub, "#F5B041", _lastCheck.CzechDetail, "#FCD796");
                         _btnInstall.Content = "✦  Aktualizovat češtinu (→ v" + VersionStr + ")";
                     }
                 }
@@ -1560,7 +1560,7 @@ namespace HigurashiCzInstaller
             });
             stack.Children.Add(new TextBlock
             {
-                Text = "• Zelená = vše v pořádku / nainstalováno\n• Oranžová = neúplná instalace 07th-Modu\n• Červená = chybí hra nebo 07th-Mod (instalace bude zrušena)",
+                Text = "• Zelená = vše v pořádku / aktuální verze nainstalována\n• Oranžová = neúplný 07th-Mod nebo starší verze češtiny (dostupná aktualizace)\n• Červená = chybí hra nebo 07th-Mod (instalace bude zrušena)",
                 Foreground = B("#D8C7D0"),
                 FontSize = 12.5,
                 LineHeight = 20,

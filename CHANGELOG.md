@@ -7,7 +7,7 @@ Kompatibilita: **07th-Mod** (japonský dabing + necenzurovaný obsah)
 
 ## v1.5.1 (2027-01-01)
 ### Vylepšení a opravy instalátoru
-- **Chytrá detekce aktualizací:** Při nalezení starší verze češtiny instalátor přehledně nabídne **Aktualizovat češtinu (vX.Y → v1.5.1)** a automaticky zachová vaši předchozí volbu překladu F10 menu.
+- **Chytrá detekce aktualizací:** Při nalezení starší verze češtiny rozsvítí kontrolku stavu oranžově, přehledně nabídne **Aktualizovat češtinu (vX.Y → v1.5.1)** a automaticky zachová vaši předchozí volbu překladu F10 menu.
 - **Lepší vyhledání hry:** Instalátor nově automaticky načítá všechny knihovny Steamu (i na jiných discích nebo ve vlastních složkách).
 - **Bezpečnější instalace a odinstalace:**
   - Před úpravou souborů instalátor zkontroluje, zda právě neběží hra, a ověří práva zápisu (u složek v *Program Files* nabídne automatické spuštění jako správce).
