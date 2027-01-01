@@ -16,6 +16,7 @@ using System.Windows.Media;
 using System.Windows.Media.Effects;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
+using Microsoft.Win32;
 using WinForms = System.Windows.Forms;
 
 namespace HigurashiCzInstaller
@@ -67,9 +68,10 @@ namespace HigurashiCzInstaller
         private const string ModUrl = "https://07th-mod.com";
         private const string MarkerFileName = "_cestina_cz_info.json";
         private const string BackupFolderName = "_backup_pred_cestinou";
+        private const string OriginalDllSha256 = "EAAECAED730F6FBFED1D620E796543D2ED186D56245BC86B694797DE6E0A3B37";
         private static readonly string[] AllowedDllSha256 = new[]
         {
-            "EAAECAED730F6FBFED1D620E796543D2ED186D56245BC86B694797DE6E0A3B37", // Original 07th-Mod DLL
+            OriginalDllSha256,                                                  // Original 07th-Mod DLL
             "2D467024782ACE13AFD1A3C74F80D733A9BBB0ADC381B52A42B1AF9FE0F4B06F", // CZ v1.2 DLL
             "A4178427692626DFB93C0AB4951BEC7D78B428211F9B68ABC6CD620571A33C26", // CZ v1.3 DLL
             "80380E9ABA841BFD1F3D04C64620BF31248FC7F3330D465E376289FD8DD1AB0A", // CZ v1.4 DLL
@@ -113,6 +115,7 @@ namespace HigurashiCzInstaller
         private TextBlock[] _stepLabels = new TextBlock[5];
 
         private bool _busy = false;
+        private int _currentStep = -1;
         private CheckResult _lastCheck = new CheckResult();
         private readonly string _screenshotPath;
         private readonly string _helpShotPath;
@@ -141,6 +144,17 @@ namespace HigurashiCzInstaller
                 if (_renaNormal != null) Icon = _renaNormal;
             }
             catch { }
+
+            Closing += (s, e) =>
+            {
+                if (_busy)
+                {
+                    e.Cancel = true;
+                    MessageBox.Show(
+                        "Probíhá instalace nebo odinstalace. Počkej prosím na její dokončení.",
+                        "Akce probíhá", MessageBoxButton.OK, MessageBoxImage.Warning);
+                }
+            };
 
             BuildUI();
 
@@ -620,6 +634,7 @@ namespace HigurashiCzInstaller
         private void SetStepState(int idx, int state)
         {
             if (idx < 0 || idx >= 5) return;
+            if (state == 1) _currentStep = idx;
             if (state == 0)
             {
                 _stepPills[idx].Background = B("#23192B");
@@ -712,9 +727,39 @@ namespace HigurashiCzInstaller
                 @"C:\Program Files (x86)\Steam\steamapps\common\Higurashi When They Cry",
                 @"C:\Program Files\Steam\steamapps\common\Higurashi When They Cry",
                 @"D:\SteamLibrary\steamapps\common\Higurashi When They Cry",
-                @"E:\SteamLibrary\steamapps\common\Higurashi When They Cry",
-                @"E:\Higurashi Překlad\Higurashi When They Cry"
+                @"E:\SteamLibrary\steamapps\common\Higurashi When They Cry"
             };
+
+            // Read Steam install path & libraryfolders.vdf so custom Steam libraries are found automatically
+            try
+            {
+                var steamRoots = new List<string>();
+                string reg1 = Registry.GetValue(@"HKEY_CURRENT_USER\Software\Valve\Steam", "SteamPath", null) as string;
+                string reg2 = Registry.GetValue(@"HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Valve\Steam", "InstallPath", null) as string;
+                string reg3 = Registry.GetValue(@"HKEY_LOCAL_MACHINE\SOFTWARE\Valve\Steam", "InstallPath", null) as string;
+                foreach (var r in new[] { reg1, reg2, reg3 })
+                {
+                    if (!string.IsNullOrWhiteSpace(r))
+                        steamRoots.Add(r.Replace('/', System.IO.Path.DirectorySeparatorChar));
+                }
+
+                foreach (var sr in steamRoots.Distinct(StringComparer.OrdinalIgnoreCase))
+                {
+                    candidates.Add(System.IO.Path.Combine(sr, @"steamapps\common\Higurashi When They Cry"));
+                    string vdfPath = System.IO.Path.Combine(sr, @"steamapps\libraryfolders.vdf");
+                    if (File.Exists(vdfPath))
+                    {
+                        string vdf = File.ReadAllText(vdfPath, Encoding.UTF8);
+                        foreach (Match m in Regex.Matches(vdf, "\"path\"\\s+\"([^\"]+)\""))
+                        {
+                            string libPath = m.Groups[1].Value.Replace(@"\\", @"\");
+                            candidates.Add(System.IO.Path.Combine(libPath, @"steamapps\common\Higurashi When They Cry"));
+                        }
+                    }
+                }
+            }
+            catch { }
+
             try
             {
                 foreach (var drv in DriveInfo.GetDrives())
@@ -732,16 +777,42 @@ namespace HigurashiCzInstaller
 
             foreach (var c in candidates.Distinct(StringComparer.OrdinalIgnoreCase))
             {
-                if (File.Exists(System.IO.Path.Combine(c, "HigurashiEp01.exe")))
-                    return c;
+                try
+                {
+                    if (File.Exists(System.IO.Path.Combine(c, "HigurashiEp01.exe")))
+                        return c;
+                }
+                catch { }
             }
             return "";
+        }
+
+        private static bool IsBackupValid(string bakDir)
+        {
+            try
+            {
+                return Directory.Exists(bakDir) && Directory.Exists(System.IO.Path.Combine(bakDir, "Update"));
+            }
+            catch
+            {
+                return false;
+            }
         }
 
         private CheckResult InspectGameFolder(string dir)
         {
             var res = new CheckResult();
-            if (string.IsNullOrWhiteSpace(dir) || !Directory.Exists(dir))
+            bool dirExists = false;
+            try
+            {
+                dirExists = !string.IsNullOrWhiteSpace(dir) && Directory.Exists(dir);
+            }
+            catch
+            {
+                dirExists = false;
+            }
+
+            if (!dirExists)
             {
                 res.GameFound = false;
                 res.ModState = ModStatus.NoGame;
@@ -774,7 +845,15 @@ namespace HigurashiCzInstaller
 
             bool hasInit = File.Exists(System.IO.Path.Combine(updDir, "init.txt"));
             bool hasOnik1 = File.Exists(System.IO.Path.Combine(updDir, "onik_001.txt"));
-            bool hasVoice = Directory.Exists(voiceDir) && Directory.EnumerateFileSystemEntries(voiceDir).Any();
+            bool hasVoice = false;
+            try
+            {
+                hasVoice = Directory.Exists(voiceDir) && Directory.EnumerateFileSystemEntries(voiceDir).Any();
+            }
+            catch
+            {
+                hasVoice = false;
+            }
             bool hasCg = Directory.Exists(cgDir);
             bool hasVerJson = File.Exists(verJson);
 
@@ -857,7 +936,7 @@ namespace HigurashiCzInstaller
                 res.CzechDetail = "Zatím nenainstalována";
             }
 
-            res.BackupExists = Directory.Exists(System.IO.Path.Combine(dataDir, BackupFolderName));
+            res.BackupExists = IsBackupValid(System.IO.Path.Combine(dataDir, BackupFolderName));
             return res;
         }
 
@@ -912,6 +991,76 @@ namespace HigurashiCzInstaller
             }
         }
 
+        private static bool IsGameRunning()
+        {
+            try
+            {
+                return Process.GetProcessesByName("HigurashiEp01").Length > 0;
+            }
+            catch
+            {
+                return false;
+            }
+        }
+
+        private static bool CanWriteToDirectory(string dir)
+        {
+            try
+            {
+                string testFile = System.IO.Path.Combine(dir, ".cz_write_test_" + Guid.NewGuid().ToString("N") + ".tmp");
+                using (File.Create(testFile)) { }
+                File.Delete(testFile);
+                return true;
+            }
+            catch (UnauthorizedAccessException)
+            {
+                return false;
+            }
+            catch
+            {
+                return false;
+            }
+        }
+
+        private bool EnsureCanModifyGame(string dataDir)
+        {
+            if (IsGameRunning())
+            {
+                SetRenaExpression(_renaSad);
+                AppendLog("[CHYBA] Akce zrušena: Hra HigurashiEp01.exe právě běží.");
+                MessageBox.Show(
+                    "Hra Higurashi When They Cry (HigurashiEp01.exe) právě běží!\n\nZavři prosím nejprve hru a poté akci opakuj.",
+                    "Hra je spuštěná", MessageBoxButton.OK, MessageBoxImage.Warning);
+                SetRenaExpression(_renaNormal);
+                return false;
+            }
+
+            if (!CanWriteToDirectory(dataDir))
+            {
+                SetRenaExpression(_renaSad);
+                AppendLog("[CHYBA] Nedostatečná oprávnění pro zápis do: " + dataDir);
+                var ans = MessageBox.Show(
+                    "Instalátor nemá oprávnění zapisovat do složky se hrou (pravděpodobně je v Program Files).\n\nChceš instalátor automaticky restartovat jako správce?",
+                    "Vyžadována práva správce", MessageBoxButton.YesNo, MessageBoxImage.Warning);
+                if (ans == MessageBoxResult.Yes)
+                {
+                    try
+                    {
+                        var exe = Assembly.GetExecutingAssembly().Location;
+                        Process.Start(new ProcessStartInfo(exe) { UseShellExecute = true, Verb = "runas" });
+                        Close();
+                    }
+                    catch (Exception ex)
+                    {
+                        AppendLog("[CHYBA] Nepodařilo se spustit jako správce: " + ex.Message);
+                    }
+                }
+                SetRenaExpression(_renaNormal);
+                return false;
+            }
+            return true;
+        }
+
         private async void OnInstallClick(object sender, RoutedEventArgs e)
         {
             if (_busy) return;
@@ -939,8 +1088,13 @@ namespace HigurashiCzInstaller
                 return;
             }
 
+            string dataDir = System.IO.Path.Combine(gameDir, "HigurashiEp01_Data");
+            if (!EnsureCanModifyGame(dataDir))
+                return;
+
             bool installModMenu = _chkModMenu.IsChecked == true;
             SetBusy(true);
+            _currentStep = -1;
             SetRenaExpression(_renaHappy);
             for (int i = 0; i < 5; i++) SetStepState(i, 0);
             SetProgress(0, "Zahajuji instalaci češtiny...");
@@ -948,19 +1102,30 @@ namespace HigurashiCzInstaller
 
             try
             {
-                await Task.Run(() => RunInstallation(gameDir, installModMenu));
+                string compileWarning = await Task.Run(() => RunInstallation(gameDir, installModMenu));
 
                 SetProgress(100, "Instalace úspěšně dokončena!");
                 AppendLog("=== HOTOVO! Čeština byla úspěšně nainstalována. ===");
                 RefreshStatus();
 
-                MessageBox.Show(
-                    "Český překlad pro Higurashi When They Cry Hou – Ch.1 Onikakushi byl úspěšně nainstalován!\n\n" +
-                    "Původní soubory byly bezpečně zazálohovány a české skripty byly zkompilovány.\nHru nyní můžeš normálně spustit.",
-                    "Instalace dokončena", MessageBoxButton.OK, MessageBoxImage.Information);
+                if (string.IsNullOrEmpty(compileWarning))
+                {
+                    MessageBox.Show(
+                        "Český překlad pro Higurashi When They Cry Hou – Ch.1 Onikakushi byl úspěšně nainstalován!\n\n" +
+                        "Původní soubory byly bezpečně zazálohovány a české skripty byly zkompilovány.\nHru nyní můžeš normálně spustit.",
+                        "Instalace dokončena", MessageBoxButton.OK, MessageBoxImage.Information);
+                }
+                else
+                {
+                    MessageBox.Show(
+                        "Český překlad byl nainstalován, ale předkompilace skriptů neproběhla čistě:\n\n" +
+                        compileWarning + "\n\nHru můžeš normálně spustit – skripty se zkompilují automaticky při prvním spuštění.",
+                        "Instalace dokončena s upozorněním", MessageBoxButton.OK, MessageBoxImage.Warning);
+                }
             }
             catch (Exception ex)
             {
+                if (_currentStep >= 0) SetStepState(_currentStep, 3);
                 SetRenaExpression(_renaSad);
                 AppendLog("[CHYBA] " + ex.Message);
                 SetProgress(0, "Instalace selhala.");
@@ -970,6 +1135,7 @@ namespace HigurashiCzInstaller
             finally
             {
                 SetBusy(false);
+                _currentStep = -1;
                 SetRenaExpression(_renaNormal);
                 RefreshStatus();
             }
@@ -987,7 +1153,7 @@ namespace HigurashiCzInstaller
             }
         }
 
-        private void RunInstallation(string gameDir, bool installModMenu)
+        private string RunInstallation(string gameDir, bool installModMenu)
         {
             string exePath = System.IO.Path.Combine(gameDir, "HigurashiEp01.exe");
             string dataDir = System.IO.Path.Combine(gameDir, "HigurashiEp01_Data");
@@ -996,24 +1162,40 @@ namespace HigurashiCzInstaller
             string compDir = System.IO.Path.Combine(saDir, "CompiledUpdateScripts");
             string dllPath = System.IO.Path.Combine(dataDir, "Managed", "Assembly-CSharp.dll");
             string bakDir = System.IO.Path.Combine(dataDir, BackupFolderName);
+            string bakTmpDir = bakDir + "_tmp";
 
-            // STEP 1: Backup
+            // STEP 1: Atomic Backup
             Dispatcher.Invoke(() => { SetStepState(0, 1); SetProgress(10, "Vytvářím zálohu původních souborů..."); });
-            if (!Directory.Exists(bakDir))
+            if (!IsBackupValid(bakDir))
             {
+                // Clean up any incomplete backup or leftover temp folder
+                if (Directory.Exists(bakDir))
+                    Directory.Delete(bakDir, true);
+                if (Directory.Exists(bakTmpDir))
+                    Directory.Delete(bakTmpDir, true);
+
                 LogAsync("Vytvářím zálohu původních souborů do " + BackupFolderName + "...");
-                Directory.CreateDirectory(bakDir);
-                CopyDirectory(updDir, System.IO.Path.Combine(bakDir, "Update"));
-                CopyIfExists(System.IO.Path.Combine(dataDir, "tips.json"), System.IO.Path.Combine(bakDir, "tips.json"));
-                CopyIfExists(System.IO.Path.Combine(dataDir, "sharedassets0.assets"), System.IO.Path.Combine(bakDir, "sharedassets0.assets"));
-                CopyIfExists(dllPath, System.IO.Path.Combine(bakDir, "Assembly-CSharp.dll"));
-                foreach (var sub in new[] { "text", "scenario", "tips" })
+                try
                 {
-                    string srcCg = System.IO.Path.Combine(saDir, "CG", sub);
-                    if (Directory.Exists(srcCg))
-                        CopyDirectory(srcCg, System.IO.Path.Combine(bakDir, "CG_" + sub));
+                    Directory.CreateDirectory(bakTmpDir);
+                    CopyDirectory(updDir, System.IO.Path.Combine(bakTmpDir, "Update"));
+                    CopyIfExists(System.IO.Path.Combine(dataDir, "tips.json"), System.IO.Path.Combine(bakTmpDir, "tips.json"));
+                    CopyIfExists(System.IO.Path.Combine(dataDir, "sharedassets0.assets"), System.IO.Path.Combine(bakTmpDir, "sharedassets0.assets"));
+                    CopyIfExists(dllPath, System.IO.Path.Combine(bakTmpDir, "Assembly-CSharp.dll"));
+                    foreach (var sub in new[] { "text", "scenario", "tips" })
+                    {
+                        string srcCg = System.IO.Path.Combine(saDir, "CG", sub);
+                        if (Directory.Exists(srcCg))
+                            CopyDirectory(srcCg, System.IO.Path.Combine(bakTmpDir, "CG_" + sub));
+                    }
+                    Directory.Move(bakTmpDir, bakDir);
+                    LogAsync("Záloha původních souborů dokončena.");
                 }
-                LogAsync("Záloha původních souborů dokončena.");
+                catch
+                {
+                    try { if (Directory.Exists(bakTmpDir)) Directory.Delete(bakTmpDir, true); } catch { }
+                    throw;
+                }
             }
             else
             {
@@ -1094,11 +1276,24 @@ namespace HigurashiCzInstaller
                             }
                         }
                     }
+                    else if (File.Exists(dllPath))
+                    {
+                        // If reinstalling without F10 menu translation, restore original DLL from backup if CZ DLL was installed
+                        string curHash = ComputeSha256(dllPath);
+                        bool isCzDll = AllowedDllSha256.Contains(curHash, StringComparer.OrdinalIgnoreCase)
+                                       && !curHash.Equals(OriginalDllSha256, StringComparison.OrdinalIgnoreCase);
+                        string bakDll = System.IO.Path.Combine(bakDir, "Assembly-CSharp.dll");
+                        if (isCzDll && File.Exists(bakDll))
+                        {
+                            File.Copy(bakDll, dllPath, true);
+                            LogAsync("Obnoven původní Assembly-CSharp.dll ze zálohy (F10 menu bez překladu).");
+                        }
+                    }
                     Dispatcher.Invoke(() => { SetStepState(3, 2); SetProgress(80, "Kompiluji české skripty..."); SetStepState(4, 1); });
                 }
             }
 
-            // STEP 5: Clear .mg cache, write marker, ALWAYS compile scripts cleanly!
+            // STEP 5: Clear .mg cache, compile scripts cleanly, then write marker!
             if (Directory.Exists(compDir))
             {
                 foreach (var mg in Directory.GetFiles(compDir, "*.mg"))
@@ -1107,9 +1302,7 @@ namespace HigurashiCzInstaller
                 }
             }
 
-            string markerJson = "{\n  \"version\": \"" + VersionStr + "\",\n  \"author\": \"" + AuthorStr + "\",\n  \"modMenuCz\": " + (modMenuInstalled ? "true" : "false") + ",\n  \"installedAt\": \"" + DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss") + "\"\n}\n";
-            File.WriteAllText(System.IO.Path.Combine(dataDir, MarkerFileName), markerJson, Encoding.UTF8);
-
+            string compileWarning = null;
             LogAsync("Kompiluji české skripty herním enginem (chvilku strpení)...");
             var psi = new ProcessStartInfo
             {
@@ -1123,12 +1316,30 @@ namespace HigurashiCzInstaller
             {
                 if (proc != null)
                 {
-                    proc.WaitForExit(120000);
-                    LogAsync("Kompilace skriptů dokončena (kód: " + proc.ExitCode + ").");
+                    bool exited = proc.WaitForExit(120000);
+                    if (!exited)
+                    {
+                        try { proc.Kill(); } catch { }
+                        compileWarning = "Kompilace skriptů přesáhla časový limit (2 minuty) a byla ukončena.";
+                        LogAsync("[UPOZORNĚNÍ] " + compileWarning);
+                    }
+                    else if (proc.ExitCode != 0)
+                    {
+                        compileWarning = "Kompilace skriptů skončila s návratovým kódem " + proc.ExitCode + ".";
+                        LogAsync("[UPOZORNĚNÍ] " + compileWarning);
+                    }
+                    else
+                    {
+                        LogAsync("Kompilace skriptů dokončena (kód: 0).");
+                    }
                 }
             }
 
+            string markerJson = "{\n  \"version\": \"" + VersionStr + "\",\n  \"author\": \"" + AuthorStr + "\",\n  \"modMenuCz\": " + (modMenuInstalled ? "true" : "false") + ",\n  \"installedAt\": \"" + DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss") + "\"\n}\n";
+            File.WriteAllText(System.IO.Path.Combine(dataDir, MarkerFileName), markerJson, Encoding.UTF8);
+
             Dispatcher.Invoke(() => { SetStepState(4, 2); });
+            return compileWarning;
         }
 
         private async void OnUninstallClick(object sender, RoutedEventArgs e)
@@ -1138,12 +1349,15 @@ namespace HigurashiCzInstaller
             string dataDir = System.IO.Path.Combine(gameDir, "HigurashiEp01_Data");
             string bakDir = System.IO.Path.Combine(dataDir, BackupFolderName);
 
-            if (!Directory.Exists(bakDir))
+            if (!IsBackupValid(bakDir))
             {
-                MessageBox.Show("Ve složce hry nebyla nalezena záloha původních souborů (" + BackupFolderName + ").",
+                MessageBox.Show("Ve složce hry nebyla nalezena platná záloha původních souborů (" + BackupFolderName + ").",
                     "Záloha nenalezena", MessageBoxButton.OK, MessageBoxImage.Warning);
                 return;
             }
+
+            if (!EnsureCanModifyGame(dataDir))
+                return;
 
             SetRenaExpression(_renaSad);
             var ans = MessageBox.Show(
@@ -1188,6 +1402,9 @@ namespace HigurashiCzInstaller
                     }
                     string marker = System.IO.Path.Combine(dataDir, MarkerFileName);
                     if (File.Exists(marker)) File.Delete(marker);
+
+                    // Remove backup folder after clean restore so future 07th-Mod updates get a fresh backup
+                    try { Directory.Delete(bakDir, true); } catch { }
                 });
 
                 SetProgress(100, "Původní soubory byly obnoveny.");
