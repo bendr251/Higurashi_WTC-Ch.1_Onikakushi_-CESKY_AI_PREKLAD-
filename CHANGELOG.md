@@ -5,6 +5,14 @@ Kompatibilita: **07th-Mod** (japonský dabing + necenzurovaný obsah)
 
 ---
 
+## v1.5.4 (2027-01-01)
+### Drobné opravy instalátoru a sjednocení verze
+- **Opraveno zalamování textu v okně Nápověda:** Text u popisu oranžové kontrolky se už na pravém okraji neořezává.
+- **Opraveno přepínání volby F10 menu při změně složky:** Při přepnutí na jinou složku bez češtiny se zaškrtávátko F10 menu správně vrátí do výchozího (nezaškrtnutého) stavu.
+- **Aktualizována verze na v1.5.4** v instalátoru, v herním Nastavení i v hlavičce F10 menu 07th-Modu.
+
+---
+
 ## v1.5.3 (2027-01-01)
 ### Sjednocení zobrazené verze ve hře
 - **Aktualizováno číslo verze v herním rozhraní:** Popisek verze v levém dolním rohu obrazovky *Nastavení* i v hlavičce pokročilého F10 menu 07th-Modu nyní správně zobrazuje **v1.5.3** v souladu s instalátorem.

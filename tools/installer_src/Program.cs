@@ -65,7 +65,7 @@ namespace HigurashiCzInstaller
 
     public class MainWindow : Window
     {
-        private const string VersionStr = "1.5.3";
+        private const string VersionStr = "1.5.4";
         private const string AuthorStr = "bendr251";
         private const string ModUrl = "https://07th-mod.com";
         private const string MarkerFileName = "_cestina_cz_info.json";
@@ -78,7 +78,8 @@ namespace HigurashiCzInstaller
             "A4178427692626DFB93C0AB4951BEC7D78B428211F9B68ABC6CD620571A33C26", // CZ v1.3 DLL
             "80380E9ABA841BFD1F3D04C64620BF31248FC7F3330D465E376289FD8DD1AB0A", // CZ v1.4 DLL
             "9BC07AA36378510D00D369F9C1366063B9E69ECDA2B75C3C51E192C856361925", // CZ v1.5 DLL
-            "1874A6FE0C72A65AFBA69A9D00BCB8DA1482328A1F26E5148E1FB6CC9D7AC9F5"  // CZ v1.5.3 DLL
+            "1874A6FE0C72A65AFBA69A9D00BCB8DA1482328A1F26E5148E1FB6CC9D7AC9F5", // CZ v1.5.3 DLL
+            "E0837096A70CD7550DE4046C81FC4FB466DCBCE10981E825D1CC505E258FFDE1"  // CZ v1.5.4 DLL
         };
 
         private TextBox _txtPath;
@@ -1006,12 +1007,11 @@ namespace HigurashiCzInstaller
                 _btnInstall.Content = "✦  Nainstalovat češtinu";
             }
 
-            // Preserve existing F10 Mod Menu opt-in when selecting a folder that already has it installed
+            // Sync F10 Mod Menu opt-in to the selected folder's state (checked only if already installed there)
             if (!_busy && !string.Equals(_lastSyncedPath, curPath, StringComparison.OrdinalIgnoreCase))
             {
                 _lastSyncedPath = curPath;
-                if (_lastCheck.CzechInstalled && _lastCheck.ModMenuInstalled)
-                    _chkModMenu.IsChecked = true;
+                _chkModMenu.IsChecked = _lastCheck.CzechInstalled && _lastCheck.ModMenuInstalled;
             }
 
             if (!_busy)
@@ -1564,6 +1564,7 @@ namespace HigurashiCzInstaller
                 Text = "• Zelená = vše v pořádku / aktuální verze nainstalována\n• Oranžová = neúplný 07th-Mod nebo starší verze češtiny (dostupná aktualizace)\n• Červená = chybí hra nebo 07th-Mod (instalace bude zrušena)",
                 Foreground = B("#D8C7D0"),
                 FontSize = 12.5,
+                TextWrapping = TextWrapping.Wrap,
                 LineHeight = 20,
                 Margin = new Thickness(0, 0, 0, 12)
             });
