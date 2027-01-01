@@ -5,7 +5,7 @@
 <h1 align="center">Higurashi When They Cry Hou – Ch.1 Onikakushi<br/>Český překlad (07th-Mod)</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Verze-v1.5-c92434?style=for-the-badge" alt="Verze v1.5" />
+  <img src="https://img.shields.io/badge/Verze-v1.5.3-c92434?style=for-the-badge" alt="Verze v1.5.3" />
   <img src="https://img.shields.io/badge/Překlad-100%25%20(15%20895%20řetězců)-2ea44f?style=for-the-badge" alt="100% přeloženo" />
   <img src="https://img.shields.io/badge/Kompatibilita-07th--Mod-e58a3c?style=for-the-badge" alt="Kompatibilní s 07th-Modem" />
   <img src="https://img.shields.io/badge/Platforma-Windows-0078d6?style=for-the-badge" alt="Windows" />
@@ -61,7 +61,7 @@ Překlad by vytvořen pro hru s nainstalovaným **07th-Modem**. Překlad zachov�
 4. Instalátor zobrazuje různé stavy hry:
    - 🟢 **Hra Onikakushi** – hra byla nalezena
    - 🟢 **07th-Mod (vyžadováno)** – 07th-Mod je správně nainstalován
-   - ⚪ / 🟢 **Stav češtiny** – ukazuje, zda už čeština ve složce je
+   - ⚪ / 🟠 / 🟢 **Stav češtiny** – ukazuje, zda už čeština ve složce je (oranžová = dostupná novější verze)
 5. *(Volitelně)* Zaškrtnite **Přeložit také F10 menu 07th-Modu**, pokud chcete v češtině i mod menu pod klávesou `F10`.
 6. Klikněte na **Nainstalovat češtinu** – instalátor automaticky zazálohuje původní soubory, nakopíruje češtinu a rovnou překompiluje herní skripty.
 7. Spusťte hru jako obvykle.
@@ -83,7 +83,7 @@ Překlad dbá na jednotný tón a osobnost všech postav (překládáno z angli�
 
 ## Historie verzí
 
-Aktuální verze: **v1.5** – kompletní seznam změn najdete v souboru [CHANGELOG.md](CHANGELOG.md).
+Aktuální verze: **v1.5.3** – kompletní seznam změn najdete v souboru [CHANGELOG.md](CHANGELOG.md).
 
 ---
 

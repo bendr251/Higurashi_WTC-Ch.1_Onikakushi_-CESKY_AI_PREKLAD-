@@ -474,7 +474,7 @@ def build_config_bg_red():
     f_foot = ImageFont.truetype(F_ARIAL_BD, 15)
     draw.text((1012, 682), "* Některé herní prvky jsou ve vyšších rozlišeních škálovány.", font=f_foot,
               fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0, 230), anchor="rm")
-    draw.text((22, 682), "Přeložil bendr251 pomocí Gemini Neon  •  v1.5", font=f_foot,
+    draw.text((22, 682), "Přeložil bendr251 pomocí Gemini Neon  •  v1.5.3", font=f_foot,
               fill=(255, 235, 238, 255), stroke_width=2, stroke_fill=(0, 0, 0, 235), anchor="lm")
     im.save(os.path.join(UI_CZ, "47_configbg.png"))
 

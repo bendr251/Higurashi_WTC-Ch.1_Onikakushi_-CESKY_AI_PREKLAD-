@@ -5,6 +5,30 @@ Kompatibilita: **07th-Mod** (japonský dabing + necenzurovaný obsah)
 
 ---
 
+## v1.5.3 (2027-01-01)
+### Sjednocení zobrazené verze ve hře
+- **Aktualizováno číslo verze v herním rozhraní:** Popisek verze v levém dolním rohu obrazovky *Nastavení* i v hlavičce pokročilého F10 menu 07th-Modu nyní správně zobrazuje **v1.5.3** v souladu s instalátorem.
+
+---
+
+## v1.5.2 (2027-01-01)
+### Vylepšení instalátoru
+- **Oranžová kontrolka pro dostupnou aktualizaci:** Pokud instalátor ve hře najde starší verzi češtiny, kontrolka **Stav češtiny** i její popisek se nově rozsvítí oranžově (aktualizována i legenda v okně *Nápověda*), aby bylo na první pohled vidět, že je k dispozici novější verze.
+
+---
+
+## v1.5.1 (2027-01-01)
+### Vylepšení a opravy instalátoru
+- **Chytrá detekce aktualizací:** Při nalezení starší verze češtiny instalátor přehledně nabídne **Aktualizovat češtinu (vX.Y → v1.5.1)** a automaticky zachová vaši předchozí volbu překladu F10 menu.
+- **Lepší vyhledání hry:** Instalátor nově automaticky načítá všechny knihovny Steamu (i na jiných discích nebo ve vlastních složkách).
+- **Bezpečnější instalace a odinstalace:**
+  - Před úpravou souborů instalátor zkontroluje, zda právě neběží hra, a ověří práva zápisu (u složek v *Program Files* nabídne automatické spuštění jako správce).
+  - Záloha původních souborů se vytváří bezpečně tak, aby při případném přerušení nezůstala neúplná, a po čisté odinstalaci se uklidí (takže po aktualizaci 07th-Modu vznikne vždy aktuální záloha).
+  - Při přeinstalaci bez zaškrtnutého F10 menu instalátor korektně vrátí původní anglické F10 menu ze zálohy.
+  - Přidána ochrana proti nechtěnému zavření okna během instalace a bezpečné ošetření dlouhé kompilace skriptů.
+
+---
+
 ## v1.5 (2026-12-31)
 ### Kompletní AI literární korektura celé hry
 - **Kompletní redakce všech 80 skriptů hry (12 658 řádků):** Celý hlavní příběh (Prolog, Den 0, kapitoly 1–11), všech 20 Tipů, bonusová část (*Závěrečná debata*) i obě větve 07th-Modu prošly systematickou jazykovou a literární korekturou v kontextu scén.
