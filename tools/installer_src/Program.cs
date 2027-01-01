@@ -36,6 +36,8 @@ namespace HigurashiCzInstaller
         public string ModDetail;
         public string ModMissingReason;
         public bool CzechInstalled;
+        public string CzechVersion;
+        public bool ModMenuInstalled;
         public string CzechDetail;
         public bool BackupExists;
     }
@@ -116,6 +118,7 @@ namespace HigurashiCzInstaller
 
         private bool _busy = false;
         private int _currentStep = -1;
+        private string _lastSyncedPath = null;
         private CheckResult _lastCheck = new CheckResult();
         private readonly string _screenshotPath;
         private readonly string _helpShotPath;
@@ -414,7 +417,7 @@ namespace HigurashiCzInstaller
 
             var btnRow = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(0, 2, 0, 8) };
 
-            _btnInstall = MakeGradientButton("✦  Nainstalovat češtinu", "#DF293B", "#A61B2B", "#FF5C6C", 15, 310, 46);
+            _btnInstall = MakeGradientButton("✦  Nainstalovat češtinu", "#DF293B", "#A61B2B", "#FF5C6C", 15, 360, 46);
             _btnInstall.Margin = new Thickness(0, 0, 14, 0);
             _btnInstall.Click += OnInstallClick;
             _btnInstall.MouseEnter += (s, e) => { if (!_busy) SetRenaExpression(_renaHappy); };
@@ -898,15 +901,20 @@ namespace HigurashiCzInstaller
             if (File.Exists(markerPath))
             {
                 res.CzechInstalled = true;
-                string ver = VersionStr;
+                string ver = null;
                 try
                 {
                     string mj = File.ReadAllText(markerPath, Encoding.UTF8);
                     var m = Regex.Match(mj, "\"version\"\\s*:\\s*\"([^\"]+)\"");
                     if (m.Success) ver = m.Groups[1].Value;
+                    var mm = Regex.Match(mj, "\"modMenuCz\"\\s*:\\s*(true|false)", RegexOptions.IgnoreCase);
+                    if (mm.Success) res.ModMenuInstalled = mm.Groups[1].Value.Equals("true", StringComparison.OrdinalIgnoreCase);
                 }
                 catch { }
-                res.CzechDetail = "Nainstalována (v" + ver + " • by " + AuthorStr + ")";
+                res.CzechVersion = ver;
+                res.CzechDetail = !string.IsNullOrEmpty(ver)
+                    ? "Nainstalována (v" + ver + " • by " + AuthorStr + ")"
+                    : "Nainstalována (by " + AuthorStr + ")";
             }
             else if (File.Exists(flowPath))
             {
@@ -940,10 +948,20 @@ namespace HigurashiCzInstaller
             return res;
         }
 
+        private static int CompareVersions(string installedVer, string targetVer)
+        {
+            if (string.IsNullOrWhiteSpace(installedVer)) return -1;
+            Version v1, v2;
+            if (Version.TryParse(installedVer.Trim(), out v1) && Version.TryParse(targetVer.Trim(), out v2))
+                return v1.CompareTo(v2);
+            return string.Compare(installedVer.Trim(), targetVer.Trim(), StringComparison.OrdinalIgnoreCase);
+        }
+
         private void RefreshStatus()
         {
             if (_txtPath == null) return;
-            _lastCheck = InspectGameFolder(_txtPath.Text.Trim());
+            string curPath = _txtPath.Text.Trim();
+            _lastCheck = InspectGameFolder(curPath);
 
             if (_lastCheck.GameFound)
                 SetLed(_ledGame, _glowGame, _lblGameSub, "#2EE87A", "Nalezena (HigurashiEp01.exe)", "#9CF5BE");
@@ -961,13 +979,38 @@ namespace HigurashiCzInstaller
 
             if (_lastCheck.CzechInstalled)
             {
-                SetLed(_ledCz, _glowCz, _lblCzSub, "#2EE87A", _lastCheck.CzechDetail, "#9CF5BE");
-                _btnInstall.Content = "✦  Přeinstalovat češtinu";
+                int cmp = CompareVersions(_lastCheck.CzechVersion, VersionStr);
+                if (cmp < 0)
+                {
+                    if (!string.IsNullOrEmpty(_lastCheck.CzechVersion))
+                    {
+                        SetLed(_ledCz, _glowCz, _lblCzSub, "#2EE87A", "Starší verze v" + _lastCheck.CzechVersion + " (nová v" + VersionStr + ")", "#9CF5BE");
+                        _btnInstall.Content = "✦  Aktualizovat češtinu (v" + _lastCheck.CzechVersion + " → v" + VersionStr + ")";
+                    }
+                    else
+                    {
+                        SetLed(_ledCz, _glowCz, _lblCzSub, "#2EE87A", _lastCheck.CzechDetail, "#9CF5BE");
+                        _btnInstall.Content = "✦  Aktualizovat češtinu (→ v" + VersionStr + ")";
+                    }
+                }
+                else
+                {
+                    SetLed(_ledCz, _glowCz, _lblCzSub, "#2EE87A", _lastCheck.CzechDetail, "#9CF5BE");
+                    _btnInstall.Content = "✦  Přeinstalovat češtinu";
+                }
             }
             else
             {
                 SetLed(_ledCz, _glowCz, _lblCzSub, "#7A7080", _lastCheck.CzechDetail, "#B8A6B0");
                 _btnInstall.Content = "✦  Nainstalovat češtinu";
+            }
+
+            // Preserve existing F10 Mod Menu opt-in when selecting a folder that already has it installed
+            if (!_busy && !string.Equals(_lastSyncedPath, curPath, StringComparison.OrdinalIgnoreCase))
+            {
+                _lastSyncedPath = curPath;
+                if (_lastCheck.CzechInstalled && _lastCheck.ModMenuInstalled)
+                    _chkModMenu.IsChecked = true;
             }
 
             if (!_busy)
