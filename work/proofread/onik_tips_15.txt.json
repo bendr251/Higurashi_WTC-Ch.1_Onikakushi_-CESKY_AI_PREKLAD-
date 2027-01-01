@@ -1,0 +1,33 @@
+{
+  "file": "onik_tips_15.txt",
+  "total_lines": 26,
+  "fixes": [
+    {
+      "id": 7,
+      "speaker": "Vypravěč",
+      "en": "it has drawn global attention, which is causing serious repercussions for the local residents. This has become a very serious situation.",
+      "old_cz": "přitahují zvědavou pozornost veřejnosti a závažným způsobem narušují poklidný život místních obyvatel. Situace se tak stává nanejvýš znepokojivou.",
+      "new_cz": "přitahují zvědavé pohledy veřejnosti a závažným způsobem narušují poklidný život místních obyvatel. Situace se tak stává nanejvýš znepokojivou.",
+      "severity": "minor",
+      "reason": "Spojení \"zvědavá pozornost\" je lehce pleonastické a kostrbaté; \"zvědavé pohledy\" zní přirozeněji a přesně odpovídá JP originálu (好奇の目)."
+    },
+    {
+      "id": 9,
+      "speaker": "Vypravěč",
+      "en": "1. Designate the following criminal investigations as classified.",
+      "old_cz": "1. Označení následujících případů za utajené vyšetřování.",
+      "new_cz": "1. Zařazení následujících případů do režimu utajeného vyšetřování.",
+      "severity": "major",
+      "reason": "Původní \"Označení následujících případů za utajené vyšetřování\" je věcně kostrbaté (případ nelze označit za vyšetřování). Nová formulace je přesná a přirozeně úřední."
+    },
+    {
+      "id": 13,
+      "speaker": "Vypravěč",
+      "en": "Hinamizawa village student disappearance (Dated June XX)",
+      "old_cz": "Zmizení studenta ve vesnici Hinamizawa (ze dne XX. června)",
+      "new_cz": "Zmizení žáka ve vesnici Hinamizawa (ze dne XX. června)",
+      "severity": "minor",
+      "reason": "Překlad EN \"student\" jako \"student\" je u žáka vesnické základní školy nepřirozený anglicismus; v češtině lépe sedí \"žáka\"."
+    }
+  ]
+}

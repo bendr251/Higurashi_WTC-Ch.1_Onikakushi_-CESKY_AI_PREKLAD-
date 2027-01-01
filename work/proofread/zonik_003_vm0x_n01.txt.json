@@ -1,0 +1,33 @@
+{
+  "file": "zonik_003_vm0x_n01.txt",
+  "total_lines": 37,
+  "fixes": [
+    {
+      "id": 29,
+      "speaker": "Vypravěč",
+      "en": "Rena dropped the hatchet she was holding onto the grass after being startled by my voice.",
+      "old_cz": "Rena se mého hlasu také lekla a upustila sekáček, který držela v ruce, do trávy.",
+      "new_cz": "Rena se mého hlasu také lekla a upustila sekáček z ruky do trávy.",
+      "severity": "minor",
+      "reason": "Kostrbatý slovosled s dodatečně pověšeným 'do trávy' až za vztažnou větou podle anglické předlohy."
+    },
+    {
+      "id": 41,
+      "speaker": "Vypravěč",
+      "en": "Tomitake-san said that \"they still haven't found\" something in an 'incident.'",
+      "old_cz": "Tomitake-san mluvil o nějakém 'případu' a hned na to řekl, že něco \"pořád ještě nenašli\".",
+      "new_cz": "Tomitake-san mluvil o nějakém 'případu' a hned nato řekl, že něco \"pořád ještě nenašli\".",
+      "severity": "minor",
+      "reason": "Pravopisná chyba: časové příslovce 'nato' (poté) se píše dohromady ('hned nato')."
+    },
+    {
+      "id": 46,
+      "speaker": "Vypravěč",
+      "en": "If it was just as Tomitake-san said, that undoubtedly pointed to the fact that there had been a murder.",
+      "old_cz": "Pokud bylo pravda to, co říkal Tomitake-san, nepochybně to ukazovalo na to, že se tu stala vražda.",
+      "new_cz": "Jestli to bylo tak, jak říkal Tomitake-san, nepochybně to naznačovalo, že se tu stala vražda.",
+      "severity": "minor",
+      "reason": "Trojnásobné opakování zájmena 'to' ('bylo pravda to... to ukazovalo na to') působí těžkopádně; 'naznačovalo' navíc přesněji odpovídá originálu."
+    }
+  ]
+}

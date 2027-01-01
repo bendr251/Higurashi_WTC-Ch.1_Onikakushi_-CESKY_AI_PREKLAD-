@@ -1,0 +1,51 @@
+{
+  "file": "zonik_003_vm00_n01.txt",
+  "total_lines": 36,
+  "fixes": [
+    {
+      "id": 12,
+      "speaker": "Keiichi",
+      "en": "\"Okay, now move out of the way.",
+      "old_cz": "\"No tak, uhni stranou.",
+      "new_cz": "\"Hele, uhni.",
+      "severity": "minor",
+      "reason": "Odstranění opakování \"No tak / Tak\" s následujícím řádkem a pleonasmu \"uhni stranou\"; lépe vystihuje klukovský tón Keiichiho."
+    },
+    {
+      "id": 17,
+      "speaker": "Rena",
+      "en": " There's a chain on the Colonel Sanders at the store... This one, though... I should be able to take this one home...",
+      "old_cz": " Ten plukovník Sanders u obchodu má řetěz... Ale tohohle... bych si mohla odnést domů...",
+      "new_cz": " Ten plukovník Sanders u obchodu je na řetězu... Ale tohohle... bych si mohla odnést domů...",
+      "severity": "major",
+      "reason": "Doslovné \"má řetěz\" působí zavádějícím dojmem (jako by nosil řetěz na sobě), přitom je figurína u obchodu přivázaná / na řetězu proti krádeži."
+    },
+    {
+      "id": 27,
+      "speaker": "Rena",
+      "en": "\"Eek! S-S-Sorry...!!!",
+      "old_cz": "\"Ík! P-P-Promiň...!!!",
+      "new_cz": "\"Áá! P-P-Promiň...!!!",
+      "severity": "major",
+      "reason": "Nepřirozený anglicismus \"Ík!\" (doslovný přepis anglického \"Eek!\"); česky při leknutí přirozeně \"Áá!\"."
+    },
+    {
+      "id": 41,
+      "speaker": "Vypravěč",
+      "en": "Tomitake-san said, \"one arm wasn't found\" in the 'incident.'",
+      "old_cz": "Tomitake-san mluvil o 'incidentu' a říkal, že \"jednu ruku nenašli\".",
+      "new_cz": "Tomitake-san mluvil o 'případu' a říkal, že \"jednu ruku nenašli\".",
+      "severity": "major",
+      "reason": "Nekonzistence s Tomitakeho replikou ze zonik_002_vm00_n01.txt (\"případ\") a zbytečný anglicismus \"incident\" (JP \"事件\")."
+    },
+    {
+      "id": 44,
+      "speaker": "Vypravěč",
+      "en": "\"...It was quite a disturbing incident.",
+      "old_cz": "\"...Byl to dost znepokojivý incident.",
+      "new_cz": "\"...Byl to dost znepokojivý případ.",
+      "severity": "major",
+      "reason": "Přímá vzpomínka na Tomitakeho slova ze zonik_002_vm00_n01.txt (ID 19-20), kde řekl \"případ\"; navíc \"znepokojivý incident\" působí jako překladatelština."
+    }
+  ]
+}

@@ -13,8 +13,9 @@ import zipfile
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
-WORK_ROOT = r"E:\Higurashi Překlad\Překlad"
-GAME_DATA = r"E:\Higurashi Překlad\Higurashi When They Cry\HigurashiEp01_Data"
+WORK_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GAME_DIR = os.environ.get("HIGURASHI_GAME_DIR", r"E:\Higurashi Překlad\Higurashi When They Cry")
+GAME_DATA = os.path.join(GAME_DIR, "HigurashiEp01_Data")
 SA_CG = os.path.join(GAME_DATA, "StreamingAssets", "CG")
 SRC_DIR = os.path.join(WORK_ROOT, "tools", "installer_src")
 os.makedirs(SRC_DIR, exist_ok=True)
@@ -194,15 +195,18 @@ def build_payload_zip():
 
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
         cnt = 0
-        for fp in sorted(glob.glob(os.path.join(upd_src, "*.txt"))):
-            zf.write(fp, "Update/" + os.path.basename(fp))
-            cnt += 1
+        for fn in sorted(os.listdir(upd_src)):
+            if fn.endswith(".txt"):
+                zf.write(os.path.join(upd_src, fn), "Update/" + fn)
+                cnt += 1
         zf.write(tips_src, "tips.json")
         cnt += 1
         for sub in ["text", "scenario", "tips"]:
-            for fp in sorted(glob.glob(os.path.join(cg_src, sub, "*.png"))):
-                zf.write(fp, f"CG/{sub}/{os.path.basename(fp)}")
-                cnt += 1
+            sub_dir = os.path.join(cg_src, sub)
+            for fn in sorted(os.listdir(sub_dir)):
+                if fn.endswith(".png"):
+                    zf.write(os.path.join(sub_dir, fn), f"CG/{sub}/{fn}")
+                    cnt += 1
         zf.write(assets_src, "sharedassets0.assets")
         cnt += 1
         dll_src = os.path.join(WORK_ROOT, "work", "Assembly-CSharp_cz.dll")

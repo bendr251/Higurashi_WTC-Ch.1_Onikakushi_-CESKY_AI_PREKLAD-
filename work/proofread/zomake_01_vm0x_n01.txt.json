@@ -1,0 +1,33 @@
+{
+  "file": "zomake_01_vm0x_n01.txt",
+  "total_lines": 23,
+  "fixes": [
+    {
+      "id": 19,
+      "speaker": "Rena",
+      "en": " The next chapter will introduce some of the history of Hinamizawa.\"",
+      "old_cz": " V dalším scénáři, tom s Mii-chan, nám prý zase představí něco ze staré historie Hinamizawy.\"",
+      "new_cz": " V dalším scénáři, třeba v tom s Mii-chan, prý zase poodhalí něco z dávné historie Hinamizawy.\"",
+      "severity": "minor",
+      "reason": "Opakování vazby \"nám představili / nám představí\" s předchozí větou a pleonasmus \"staré historie\" (přirozenější je \"dávné historie\"; JP má navíc \"třeba\")."
+    },
+    {
+      "id": 28,
+      "speaker": "Ooishi",
+      "en": " A member of some repressed family looking to air out an old grudge of their ancestors... something like that?",
+      "old_cz": " Někdo z kdysi utlačovaného rodu, kdo chce pomstít dávnou zášť svých předků... něco na ten způsob?",
+      "new_cz": " Někdo z kdysi utlačovaného rodu, kdo chce pomstít dávnou křivdu svých předků... něco na ten způsob?",
+      "severity": "major",
+      "reason": "Chybná kolokace \"pomstít zášť\" — pomstít lze křivdu, nikoli zášť (sjednoceno i s variantou vm00)."
+    },
+    {
+      "id": 31,
+      "speaker": "Rika",
+      "en": "\"...You can come if you get some character art for yourself.\"",
+      "old_cz": "\"...Když v počtu zbývajících replik k nahrání předběhneš aspoň jednu z nás, můžeš se přidat i ty, Keiichi, však víš.\"",
+      "new_cz": "\"...Když ti bude zbývat nahrát míň replik než aspoň jedné z nás, můžeš se přidat i ty, Keiichi, však víš.\"",
+      "severity": "minor",
+      "reason": "Těžkopádný jmenný řetězec \"v počtu zbývajících replik k nahrání\" zní pro Riku zbytečně úředně a kostrbatě."
+    }
+  ]
+}

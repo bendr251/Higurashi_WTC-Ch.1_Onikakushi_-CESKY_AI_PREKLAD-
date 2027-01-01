@@ -1,0 +1,33 @@
+{
+  "file": "zonik_tips_16_vm00_n01.txt",
+  "total_lines": 38,
+  "fixes": [
+    {
+      "id": 10,
+      "speaker": "Forensic Investigator",
+      "en": " Thus, they do not commit suicide.\"",
+      "old_cz": " Proto tedy sebevraždu nepáchá.\"",
+      "new_cz": " Proto sebevraždu nespáchá.\"",
+      "severity": "minor",
+      "reason": "Odstranění pleonasmu 'Proto tedy' a přirozenější dokonavý vid 'nespáchá'."
+    },
+    {
+      "id": 33,
+      "speaker": "Ooishi",
+      "en": " As I said from the start: tell me of a drug that causes someone to commit suicide.\"",
+      "old_cz": " Jak jsem říkal hned na začátku: povězte mi o nějaké droze, která v člověku vyvolá chuť zabít se.\"",
+      "new_cz": " Jak jsem říkal hned na začátku: povězte mi o nějaké droze, která v člověku vyvolá nutkání zabít se.\"",
+      "severity": "minor",
+      "reason": "Spojení 'chuť zabít se' zní v češtině nepatřičně; přirozenější je 'nutkání zabít se'."
+    },
+    {
+      "id": 44,
+      "speaker": "Forensic Investigator",
+      "en": "Something like Graves' disease, which affects the thyroid, and is known to cause symptoms that resemble bipolar disorder.",
+      "old_cz": "Třeba něco jako Basedowova choroba, která postihuje štítnou žlázu a je známo, že vyvolává příznaky podobné bipolární poruše.",
+      "new_cz": "Třeba něco jako Basedowova choroba — postihuje štítnou žlázu a je o ní známo, že vyvolává příznaky podobné bipolární poruše.",
+      "severity": "major",
+      "reason": "Rozbitá větná vazba ('která postihuje ... a je známo, že') přenesená doslovně z angličtiny."
+    }
+  ]
+}

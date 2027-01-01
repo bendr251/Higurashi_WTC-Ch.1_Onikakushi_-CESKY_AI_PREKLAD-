@@ -1,0 +1,15 @@
+{
+  "file": "&opening.txt",
+  "total_lines": 3,
+  "fixes": [
+    {
+      "id": 0,
+      "speaker": "Vypravěč",
+      "en": "Video opening might contain minor spoilers. Do you want to enable it anyway?",
+      "old_cz": "Úvodní video může obsahovat drobné spoilery. Chceš jej přesto zapnout?",
+      "new_cz": "Úvodní video může obsahovat drobné spoilery. Chcete ho přesto zapnout?",
+      "severity": "minor",
+      "reason": "Systémová hláška míchala hovorové tykání (\"Chceš\") s knižním zájmenem (\"jej\"); přirozené vykání s \"ho\" lépe sedí jak k UI, tak ke zdvořilé japonské formulaci."
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "file": "onik_tips_20.txt",
+  "total_lines": 121,
+  "fixes": [
+    {
+      "id": 16,
+      "speaker": "Vypravěč",
+      "en": "I remembered insisting that the noodles I picked were the right kind.",
+      "old_cz": "Moje vzpomínkové já zapáleně hájí správnost své volby.",
+      "new_cz": "Moje já ve vzpomínce zapáleně hájí správnost své volby.",
+      "severity": "minor",
+      "reason": "Spojení \"vzpomínkové já\" zní uměle; \"Moje já ve vzpomínce\" působí přirozeněji."
+    },
+    {
+      "id": 22,
+      "speaker": "Vypravěč",
+      "en": "Then... was she spying at me from my blind spot...?",
+      "old_cz": "Takže... mě pozorovala z místa mimo můj zrak, ze slepého úhlu...?",
+      "new_cz": "Takže... mě pozorovala z místa mimo můj dohled, ze slepého úhlu...?",
+      "severity": "minor",
+      "reason": "\"mimo můj zrak\" je v češtině neobratné; \"mimo můj dohled\" je běžné a plynulé spojení."
+    },
+    {
+      "id": 23,
+      "speaker": "Vypravěč",
+      "en": "I go through the sound and presences again, looking.",
+      "old_cz": "Znovu projíždím všechny zvuky a cizí přítomnost kolem sebe.",
+      "new_cz": "Znovu projíždím všechny zvuky a pátrám po každé přítomnosti kolem sebe.",
+      "severity": "minor",
+      "reason": "Spojení \"projíždím cizí přítomnost\" je významově neobratné; rozdělení na dvě slovesa zní přirozeněji a plynule navazuje na ID 24."
+    },
+    {
+      "id": 25,
+      "speaker": "Vypravěč",
+      "en": "They were all mixed about... moving as they please.",
+      "old_cz": "Všichni jsou tu jen tak halabala... každý si chodí po svém.",
+      "new_cz": "Všichni jsou tu jen tak rozptýlení... každý si chodí po svém.",
+      "severity": "minor",
+      "reason": "\"halabala\" znamená \"ledabyle, odbytě\" a u popisu nakupujících v obchodě působí nepatřičně."
+    },
+    {
+      "id": 30,
+      "speaker": "Vypravěč",
+      "en": "I would definitely notice if someone was right behind me... even when I wasn't on my guard.",
+      "old_cz": "Sebevíc bezstarostný jsem tehdy mohl být... ale kdyby se mi někdo držel těsně za zády, určitě bych si toho všiml.",
+      "new_cz": "Ať jsem byl tehdy sebevíc bezstarostný... kdyby se mi někdo držel těsně za zády, určitě bych si toho všiml.",
+      "severity": "minor",
+      "reason": "Kostrbatý slovosled v úvodní větě (\"Sebevíc bezstarostný jsem tehdy mohl být...\")."
+    },
+    {
+      "id": 33,
+      "speaker": "Vypravěč",
+      "en": "...There was definitely a presence like a shadow behind me.",
+      "old_cz": "...Za mými zády skutečně byla jakási stínová přítomnost.",
+      "new_cz": "...Za mými zády skutečně byla přítomnost připomínající stín.",
+      "severity": "minor",
+      "reason": "\"stínová přítomnost\" působí jako překladatelština a v češtině evokuje spíš politickou \"stínovou vládu\"; \"přítomnost připomínající stín\" je literárnější a přirozenější."
+    },
+    {
+      "id": 40,
+      "speaker": "Vypravěč",
+      "en": "No way to see what it was. Realizing it now after the fact was horrifying and repulsive...",
+      "old_cz": "Uvědomit si to až teď... kdy už si to nijak nemůžu ověřit... je tak děsivé a odporné...",
+      "new_cz": "Uvědomit si to až teď... kdy už to nijak nemůžu ověřit... je tak děsivé a hrůzné...",
+      "severity": "minor",
+      "reason": "Opakování \"si to ... si to\" a méně přiléhavé slovo \"odporné\" pro hororové JP \"おぞましい\" (hrůzné, děsivé)."
+    },
+    {
+      "id": 41,
+      "speaker": "Vypravěč",
+      "en": "In that moment of time, I was running around gleefully...",
+      "old_cz": "Světem minulého času... bezstarostně probíhám uličkami.",
+      "new_cz": "Světem minulého času... bezstarostně běžím dál.",
+      "severity": "minor",
+      "reason": "Neobratné zdvojení instrumentálu kudy (\"Světem ... uličkami\") u jednoho slovesa; uličky v originále nejsou."
+    },
+    {
+      "id": 58,
+      "speaker": "Vypravěč",
+      "en": "In that moment, the pit-pat of those footsteps were following me the entire time.",
+      "old_cz": "Světem minulého času mě ty pleskavé kroky bez ustání pronásledují.",
+      "new_cz": "Ve světě minulého času mě ty pleskavé kroky bez ustání pronásledují.",
+      "severity": "minor",
+      "reason": "Sloveso \"pronásledovat\" vyžaduje v češtině spíše lokál (\"ve světě\") než holý instrumentál (\"světem\")."
+    },
+    {
+      "id": 64,
+      "speaker": "Vypravěč",
+      "en": " The shadow-like presence was right at my back.",
+      "old_cz": " S tou stínovou přítomností stále přímo za zády.",
+      "new_cz": " S tou přítomností připomínající stín stále přímo za zády.",
+      "severity": "minor",
+      "reason": "Sjednocení s ID 33 – odstranění nepřirozeného spojení \"stínovou přítomností\"."
+    },
+    {
+      "id": 69,
+      "speaker": "Vypravěč",
+      "en": "I was just standing there.",
+      "old_cz": "Stál jsem na místě jako přibitý.",
+      "new_cz": "Stál jsem celou dobu na místě.",
+      "severity": "minor",
+      "reason": "Idiom \"jako přibitý\" implikuje strnutí šokem, což neodpovídá běžné vzpomínce na klidný rozhovor s rodiči (JP \"立ち尽くしたままだった\", EN \"I was just standing there.\")."
+    },
+    {
+      "id": 81,
+      "speaker": "Vypravěč",
+      "en": "I was tired.",
+      "old_cz": "Na dnešek už jsem ospalý.",
+      "new_cz": "Dneska už jsem moc ospalý.",
+      "severity": "major",
+      "reason": "Vazba \"Na dnešek už jsem ospalý\" je v češtině nepřirozená (správně \"na dnešek už mám dost\", ale \"dneska už jsem ospalý\")."
+    },
+    {
+      "id": 82,
+      "speaker": "Vypravěč",
+      "en": "I wanted to end it.",
+      "old_cz": "Chci s tím skoncovat.",
+      "new_cz": "Chci toho už nechat.",
+      "severity": "major",
+      "reason": "\"Chci s tím skoncovat\" v češtině silně evokuje sebevražedný úmysl, zatímco Keiichi v kontextu (JP \"やめにしたい\") chce jen přestat vzpomínat a jít spát."
+    },
+    {
+      "id": 83,
+      "speaker": "Vypravěč",
+      "en": "Someone turn on the light.",
+      "old_cz": "Někdo prosím rozsviťte.",
+      "new_cz": "Rozsviťte někdo, prosím.",
+      "severity": "major",
+      "reason": "Neshoda podmětu s přísudkem a chybějící čárky kolem \"prosím\"; \"Rozsviťte někdo, prosím.\" zní v češtině přirozeně."
+    },
+    {
+      "id": 88,
+      "speaker": "Vypravěč",
+      "en": "That's impossible...!?",
+      "old_cz": "To je blbost...?!",
+      "new_cz": "To přece není možné...?!",
+      "severity": "minor",
+      "reason": "\"To je blbost...?!\" tónově ruší vypjatou hororovou atmosféru scény (JP \"こんなバカな…？！\", EN \"That's impossible...!?\")."
+    },
+    {
+      "id": 89,
+      "speaker": "Vypravěč",
+      "en": "Now that's just breaking the rules!",
+      "old_cz": "Už od začátku porušuješ pravidla!!",
+      "new_cz": "Pořád jen porušuješ pravidla!!",
+      "severity": "major",
+      "reason": "Významová nepřesnost: JP \"さっきから\" znamená \"už chvíli / od před chvíle\", nikoli \"od začátku\" (na začátku stín pravidla dodržoval a porušil je až v posledních dvou krocích)."
+    },
+    {
+      "id": 102,
+      "speaker": "Vypravěč",
+      "en": "...It's just that I was scared and didn't want to.",
+      "old_cz": "...Jen se moc bojím na to, abych se otočil.",
+      "new_cz": "...Jen se prostě bojím otočit.",
+      "severity": "minor",
+      "reason": "Kostrbatá vazba \"moc bojím na to, abych se otočil\"; kratší formulace je přirozenější a údernější."
+    },
+    {
+      "id": 106,
+      "speaker": "Vypravěč",
+      "en": "As if my entire being was trying to force me to stop, it began to administer a pain like a needle being stuck into my every pore...",
+      "old_cz": "Každá buňka v mém těle se mi v tom zapovězeném činu snaží zabránit a v každém póru na kůži mě začíná bodat bolest ostrá jako jehly...",
+      "new_cz": "Každá buňka v mém těle se mi v tom zapovězeném činu snaží zabránit — jako by se mi do všech pórů na kůži zabodávaly jehly...",
+      "severity": "minor",
+      "reason": "Opakování \"Každá ... každém\" a těžkopádné spojení \"bodat bolest ostrá jako jehly\"; upravená věta působí plynuleji a věrněji zachycuje obraz zabodávaných jehel z JP."
+    },
+    {
+      "id": 113,
+      "speaker": "Vypravěč",
+      "en": "A scream I was unable to vocalize.",
+      "old_cz": "Byl to němý válečný pokřik, který se mi dral z hrudi bez jediného hlásku.",
+      "new_cz": "Byl to němý řev, který zůstal uvězněný v mé hrudi.",
+      "severity": "minor",
+      "reason": "Pleonasmus \"němý ... bez jediného hlásku\" a lehce nepatřičné spojení \"válečný pokřik\" pro JP \"胸の中での雄叫び\"."
+    },
+    {
+      "id": 120,
+      "speaker": "Vypravěč",
+      "en": "Just as a person's mouth might bite into an apple, slurp the juices, and finally discover that it was an apple... my mind began to process the scene before my eyes by 'eating the apple.'",
+      "old_cz": "Přesně tak, jako člověk kousne do jablka, vsrkne jeho šťávu a teprve tehdy pozná, že je to jablko... i můj mozek začal obraz před mýma očima zpracovávat, jako by 'jedl jablko'.",
+      "new_cz": "Tak jako člověk kousne do jablka, nasaje jeho šťávu a teprve tehdy pozná, že je to jablko... začal i můj mozek zpracovávat obraz před mýma očima, jako by 'jedl jablko'.",
+      "severity": "minor",
+      "reason": "Sloveso \"vsrkne\" zní u šťávy z jablka nepřirozeně a úvod \"Přesně tak, jako ... i můj mozek\" je těžkopádný."
+    },
+    {
+      "id": 122,
+      "speaker": "Vypravěč",
+      "en": "Slurp the juices... and discover the apple.",
+      "old_cz": "Vsrkne šťávu... a pozná, že je to jablko.",
+      "new_cz": "Nasaje šťávu... a pozná, že je to jablko.",
+      "severity": "minor",
+      "reason": "Sjednocení s úpravou v ID 120 (přirozenější \"nasaje\" místo \"vsrkne\")."
+    }
+  ]
+}

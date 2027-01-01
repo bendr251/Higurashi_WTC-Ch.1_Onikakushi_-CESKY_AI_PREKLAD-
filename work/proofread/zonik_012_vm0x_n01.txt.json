@@ -1,0 +1,24 @@
+{
+  "file": "zonik_012_vm0x_n01.txt",
+  "total_lines": 2,
+  "fixes": [
+    {
+      "id": 1,
+      "speaker": "Ooishi",
+      "en": "\"It seems that, after her three day suspension, she didn't return to school.",
+      "old_cz": "\"Zdá se, že ani po skončení třídenního vyloučení se do školy nevrátila.",
+      "new_cz": "\"Zdá se, že se ani po skončení třídenního vyloučení do školy nevrátila.",
+      "severity": "major",
+      "reason": "Chybný český slovosled příklonky \"se\" (musí stát hned na druhé pozici za spojkou \"že\")."
+    },
+    {
+      "id": 2,
+      "speaker": "Ooishi",
+      "en": " She went to a neurologist and was given weeks of counseling and medication.\"",
+      "old_cz": " Mezitím navštěvovala neurologa a po několik týdnů užívala léky a podstupovala terapii.\"",
+      "new_cz": " Mezitím navštěvovala neurologa, několik týdnů užívala léky a podstupovala terapii.\"",
+      "severity": "minor",
+      "reason": "Opakování spojky \"a... a\" a trochu těžkopádné \"po několik týdnů\"; výčet čárkou zní plynuleji."
+    }
+  ]
+}

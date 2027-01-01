@@ -1,0 +1,276 @@
+{
+  "file": "omake_01.txt",
+  "total_lines": 248,
+  "fixes": [
+    {
+      "id": 7,
+      "speaker": "Satoko",
+      "en": " That incredibly dark ending made me angry, you know?\"",
+      "old_cz": " Po tak strašlivě temném konci se na vás vskutku zlobím, to víte?\"",
+      "new_cz": " Po tak strašlivě temném konci se vskutku zlobím, jen abyste věděli!\"",
+      "severity": "major",
+      "reason": "Původní 'na vás' nesprávně míří hněv Satoko na hráče (v JP/EN není), navíc ', to víte?' je kostrbatý kalk z anglického ', you know?'."
+    },
+    {
+      "id": 9,
+      "speaker": "Rika",
+      "en": "\"...Made us angry.\"",
+      "old_cz": "\"...Zlobíme se totiž.\"",
+      "new_cz": "\"...Zlobíme se, však víš.\"",
+      "severity": "minor",
+      "reason": "Samostatné 'Zlobíme se totiž.' zní nepřirozeně, vysvětlovací 'totiž' sem nesedí; dovětek 'však víš' lépe vystihuje Rikin styl podle glosáře."
+    },
+    {
+      "id": 13,
+      "speaker": "Mion",
+      "en": "\"Yeah, but doesn't that happen sometimes?",
+      "old_cz": "\"No jo, ale občas se to tak stává, ne?",
+      "new_cz": "\"No jo, ale občas to tak bývá, ne?",
+      "severity": "minor",
+      "reason": "'občas se to tak stává' je lehce kostrbaté/nadbytečné, 'občas to tak bývá' zní přirozeněji."
+    },
+    {
+      "id": 28,
+      "speaker": "Ooishi",
+      "en": "\"Sorry for being late, my bad, my bad.\"",
+      "old_cz": "\"Ale ale ale, omlouvám se za zpoždění, vážně se omlouvám.\"",
+      "new_cz": "\"Jejda, jejda, omlouvám se za zpoždění, vážně mě to mrzí.\"",
+      "severity": "major",
+      "reason": "'Ale ale ale' v češtině vyjadřuje údiv či kárání, což neladí s omluvným příchodem (JP いやいやいやいや); navíc se v původní větě dvakrát opakuje 'omlouvám se'."
+    },
+    {
+      "id": 31,
+      "speaker": "Tomitake",
+      "en": " Good work today!\"",
+      "old_cz": " Dobrá práce!\"",
+      "new_cz": " Díky za dnešní práci!\"",
+      "severity": "major",
+      "reason": "Narušená návaznost na repliku Mion v ID 33 ('Tobě taky~!!') — na 'Dobrá práce!' nelze česky odpovědět 'Tobě taky!'; formulace 'Díky za dnešní práci!' odpovídá JP お疲れ様！ a plynule navazuje."
+    },
+    {
+      "id": 45,
+      "speaker": "Satoko",
+      "en": "\"Trouble? That was the mother of all Bad Ends!\"",
+      "old_cz": "\"Jakýpak nářez! Vždyť to byl ten nejhorší špatný konec ze všech!\"",
+      "new_cz": "\"Jakýpak nářez! Vždyť to byl naprosto kolosální špatný konec!\"",
+      "severity": "minor",
+      "reason": "'nejhorší špatný konec' zní pleonasticky; 'naprosto kolosální špatný konec' lépe vystihuje Satoko i JP 大々バッドエンド."
+    },
+    {
+      "id": 47,
+      "speaker": "Rena",
+      "en": "\"I wonder... What was the identity of the thing that attacked Keiichi-kun?\"",
+      "old_cz": "\"Zajímalo by mě... Co to vlastně bylo zač, co zaútočilo na Keiichi-kuna?\"",
+      "new_cz": "\"Zajímalo by mě... Kdo nebo co vlastně na Keiichi-kuna zaútočilo?\"",
+      "severity": "minor",
+      "reason": "Kostrbaté zdvojení 'Co to vlastně bylo zač, co zaútočilo...'."
+    },
+    {
+      "id": 51,
+      "speaker": "Rika",
+      "en": "\"...But Keiichi made that mysterious phone call at his demise.\"",
+      "old_cz": "\"...Ale Keiichi přece na samém konci uskutečnil ten záhadný telefonát, však víš.\"",
+      "new_cz": "\"...Ale Keiichi přece na samém konci ještě záhadně telefonoval, však víš.\"",
+      "severity": "major",
+      "reason": "'uskutečnil ten záhadný telefonát' je příliš úřednické a strnulé, vůbec nesedí k Rice."
+    },
+    {
+      "id": 63,
+      "speaker": "Ooishi",
+      "en": "\"Since we're all here, why don't we all share our theories?",
+      "old_cz": "\"Když už jsme se tu tak pěkně sešli, co kdybychom se každý podělili o svou teorii?",
+      "new_cz": "\"Když už jsme se tu tak pěkně sešli, co kdyby se každý podělil o svou teorii?",
+      "severity": "minor",
+      "reason": "Vazba 'kdybychom se každý podělili' zní kostrbatě; 3. os. j. č. 'kdyby se každý podělil' je plynulejší."
+    },
+    {
+      "id": 68,
+      "speaker": "Mion",
+      "en": "I think it was a man-made incident that was just imitating the strange folklore floating around Hinamizawa!\"",
+      "old_cz": "Podle mě to byla lidmi zinscenovaná událost, která jen napodobovala ty divné staré pověsti z Hinamizawy!\"",
+      "new_cz": "Podle mě to celé někdo zinscenoval, jen aby napodobil ty divné staré pověsti z Hinamizawy!\"",
+      "severity": "minor",
+      "reason": "'lidmi zinscenovaná událost' zní knižně/novinářsky a příliš škrobeně pro Mion."
+    },
+    {
+      "id": 71,
+      "speaker": "Rena",
+      "en": " Every year, on the day of the festival, for another link in the chain of mysterious deaths to happen certainly is suspicious.\"",
+      "old_cz": " Aby se každý rok přesně v den slavnosti stala další ze série záhadných smrtí, to je vážně podezřelé.\"",
+      "new_cz": " Aby každý rok přesně v den slavnosti došlo k další ze série záhadných smrtí, to je vážně podezřelé.\"",
+      "severity": "major",
+      "reason": "Nepřirozená kolokace 'stala se ... smrt' — v češtině 'došlo k ... smrti'."
+    },
+    {
+      "id": 73,
+      "speaker": "Mion",
+      "en": "\"That so-called chain of mysterious deaths, it has to be somebody trying to reenact the folklore! Definitely!\"",
+      "old_cz": "\"I ta takzvaná série záhadných smrtí musí být jen něčí snaha zopakovat staré pověsti! Určitě!\"",
+      "new_cz": "\"I ta takzvaná série záhadných smrtí musí být jen něčí snaha oživit staré pověsti! Určitě!\"",
+      "severity": "major",
+      "reason": "'zopakovat staré pověsti' zní jako převyprávění, nikoli jejich znovusehrání/oživení v realitě (JP 再現 / EN reenact)."
+    },
+    {
+      "id": 96,
+      "speaker": "Mion",
+      "en": "\"Like old man Tomitake here said, that scene was the result of Kei-chan having a stress-induced delusion from being mentally cornered.",
+      "old_cz": "\"Jak říkal strejda Tomitake, ta scéna byla jen důsledkem toho, že zahnaný Kei-chan propadl stihomamu.",
+      "new_cz": "\"Jak říkal strejda Tomitake, ta scéna byla jen důsledkem toho, že Kei-chan zahnaný do kouta propadl stihomamu.",
+      "severity": "major",
+      "reason": "Samostatné 'zahnaný Kei-chan' bez doplnění 'do kouta' zní v češtině neúplně a nepřirozeně."
+    },
+    {
+      "id": 120,
+      "speaker": "Rena",
+      "en": " Let us hear what Detective Ooishi-san's theory is!\"",
+      "old_cz": " Povězte nám, jaká je vaše dedukce, Ooishi-san!\"",
+      "new_cz": " Povězte nám svou teorii, detektive Ooishi-san!\"",
+      "severity": "minor",
+      "reason": "'jaká je vaše dedukce' je pro Renu příliš strojené a vypadlo oslovení 'detektive' (JP 大石刑事さん / EN Detective Ooishi-san)."
+    },
+    {
+      "id": 125,
+      "speaker": "Mion",
+      "en": "\"So what you mean is, if this was the work of people, there would have to be something gained from causing the chain of mysterious deaths?\"",
+      "old_cz": "\"Takže tím chcete říct, že pokud za tím stojí lidé, musel by z vyvolání té série záhadných smrtí někdo těžit?\"",
+      "new_cz": "\"Takže tím chcete říct, že pokud za tím stojí lidé, musel by z té série záhadných smrtí někdo těžit?\"",
+      "severity": "major",
+      "reason": "'vyvolání té série záhadných smrtí' je nepřirozená překladatelština (kalk z 'causing the chain of mysterious deaths')."
+    },
+    {
+      "id": 140,
+      "speaker": "Rena",
+      "en": "Like Mii-chan just said, there might have been some sort of reason for them to reenact the folklore...\"",
+      "old_cz": "Jak před chvílí říkala Mii-chan, co když mělo nějaký smysl už samotné zopakování těch starých pověstí...\"",
+      "new_cz": "Jak před chvílí říkala Mii-chan, co když mělo nějaký smysl už samotné oživení těch starých pověstí...\"",
+      "severity": "major",
+      "reason": "Stejně jako v ID 73 — 'zopakování pověstí' budí dojem převyprávění místo jejich uskutečnění/oživení (JP 再現)."
+    },
+    {
+      "id": 144,
+      "speaker": "Mion",
+      "en": " It makes me think that this was most likely... some sort of ritualistic murder to reenact the blood-stained history of the village!\"",
+      "old_cz": " Spíš mi to přijde jako... nějaká rituální vražda, která měla zopakovat krví potřísněnou historii vesnice!\"",
+      "new_cz": " Spíš mi to přijde jako... nějaká rituální vražda, která měla oživit krví potřísněnou historii vesnice!\"",
+      "severity": "minor",
+      "reason": "Sjednocení s ID 73/140 a přirozenější převod JP 再現 ('oživit' místo 'zopakovat')."
+    },
+    {
+      "id": 146,
+      "speaker": "Rika",
+      "en": "\"...So I'll ask the question of the hour, who gains from this reenactment...?\"",
+      "old_cz": "\"...Tak se tedy zeptám — kdo má z takového opakování prospěch...?\"",
+      "new_cz": "\"...Tak se tedy zeptám — kdo má z takového oživování prospěch...?\"",
+      "severity": "minor",
+      "reason": "Navázání na opravu v ID 144 ('oživování' místo 'opakování')."
+    },
+    {
+      "id": 180,
+      "speaker": "Tomitake",
+      "en": "\"Taking the human culprit theory to its logical conclusion, that's how it would seem...",
+      "old_cz": "\"Když dotáhneme teorii o lidském pachateli až do konce, tak to tak nejspíš vychází...",
+      "new_cz": "\"Když dotáhneme teorii o lidském pachateli až do konce, nejspíš to tak vychází...",
+      "severity": "minor",
+      "reason": "Kostrbaté opakování 'tak to tak'."
+    },
+    {
+      "id": 207,
+      "speaker": "Tomitake",
+      "en": " That's why their method of thinking is also understandable to humans.",
+      "old_cz": " Proto je i jejich způsob uvažování stvořený tak, aby ho lidé dokázali pochopit.",
+      "new_cz": " Proto je i jeho způsob uvažování stvořený tak, aby ho lidé dokázali pochopit.",
+      "severity": "major",
+      "reason": "Chybná shoda v čísle: odkazuje na jednotné číslo 'Polidštěné božstvo' z ID 206, takže místo množného 'jejich' (kalk z EN 'their') musí být 'jeho'."
+    },
+    {
+      "id": 237,
+      "speaker": "Satoko",
+      "en": "\"Mion-san seems rather particular about this.\"",
+      "old_cz": "\"Mion-san si na tom dává vskutku záležet.\"",
+      "new_cz": "\"Mion-san na tom vskutku lpí.\"",
+      "severity": "minor",
+      "reason": "Posun významu: 'dává si na tom záležet' znamená pečlivost, zatímco JP こだわる / EN particular about zde znamená, že Mion na objasnění urputně trvá/lpí."
+    },
+    {
+      "id": 273,
+      "speaker": "Ooishi",
+      "en": "\"Well now...",
+      "old_cz": "\"Ale ale...",
+      "new_cz": "\"Ale no tak...",
+      "severity": "minor",
+      "reason": "JP まぁまぁ zde uklidňuje napětí mezi Satoko a Mion; 'Ale ale...' zní spíš káravě nebo udiveně než konejšivě."
+    },
+    {
+      "id": 290,
+      "speaker": "Mion",
+      "en": " If Rika-chan doesn't believe that it was Oyashiro-sama...",
+      "old_cz": " Když si Rika-chan nemyslí, že to byl Oyashiro-sama...",
+      "new_cz": " Rika-chan, když teda nevěříš, že za tím byl Oyashiro-sama...",
+      "severity": "major",
+      "reason": "Rušivý přechod ze 3. osoby ('Rika-chan nemyslí') do 2. osoby ('myslíš' v ID 291) uprostřed souvětí a opakování slovesa 'myslet'."
+    },
+    {
+      "id": 304,
+      "speaker": "Rena",
+      "en": " There were a lot more players who believed in the 'people' explanation!\"",
+      "old_cz": " O moc víc hráčů se přiklánělo k teorii o lidském pachateli!\"",
+      "new_cz": " Mnohem víc hráčů se přiklánělo k teorii o lidském pachateli!\"",
+      "severity": "minor",
+      "reason": "'O moc víc' zní v samostatné kladné větě bez explicitního srovnání trochu kostrbatě; 'Mnohem víc' je přirozenější."
+    },
+    {
+      "id": 309,
+      "speaker": "Rika",
+      "en": "\"...But the beta version only finished partway through the story.\"",
+      "old_cz": "\"...Ale betaverze končila jen v půlce příběhu.\"",
+      "new_cz": "\"...Ale betaverze sahala jen do půlky příběhu.\"",
+      "severity": "minor",
+      "reason": "'končila jen v půlce příběhu' zní neobratně; 'sahala jen do půlky příběhu' je přirozenější a přesněji vystihuje JP 途中までしかできてませんでした."
+    },
+    {
+      "id": 334,
+      "speaker": "Keiichi",
+      "en": " Just when I thought I'd get a break because the chapter's over, it's already time for the next one!\"",
+      "old_cz": " Sotva jsem si myslel, že si po skončení kapitoly na chvíli oddychnu, už je tu hned další!\"",
+      "new_cz": " Zrovna když jsem si myslel, že si po skončení kapitoly na chvíli oddychnu, už je tu hned další!\"",
+      "severity": "major",
+      "reason": "Nevhodná vidová vazba 'Sotva jsem si myslel' (spojka 'sotva' se nepojí s nedokonavým 'myslel')."
+    },
+    {
+      "id": 343,
+      "speaker": "Keiichi",
+      "en": " It must be nice having a wrap-up party!",
+      "old_cz": " Vám je teda hej, když máte oslavu po dotočné!",
+      "new_cz": " Vám je teda hej, když máte dotočnou!",
+      "severity": "major",
+      "reason": "Významová chyba/pleonasmus: 'dotočná' je v češtině už sama o sobě oslava po skončení natáčení/práce, takže 'oslava po dotočné' nedává smysl."
+    },
+    {
+      "id": 354,
+      "speaker": "Mion",
+      "en": "\"Basically, we're deadlocked on whether it was people or Oyashiro-sama's curse that killed you.\"",
+      "old_cz": "\"Zkrátka jsme se tu zasekli na tom, jestli tě zabili lidi, nebo prokletí Oyashiro-samy.\"",
+      "new_cz": "\"Zkrátka jsme se tu zasekli na tom, jestli tě zabili lidi, nebo tě dostalo prokletí Oyashiro-samy.\"",
+      "severity": "minor",
+      "reason": "Chybná shoda (zeugma): sloveso v mužském životném množném čísle 'zabili' se nepojí se středním rodem 'prokletí'."
+    },
+    {
+      "id": 358,
+      "speaker": "Rena",
+      "en": " Keiichi-kun, which do you think it was?\"",
+      "old_cz": " Keiichi-kun, co z toho si myslíš, že to bylo?\"",
+      "new_cz": " Keiichi-kun, co z toho to podle tebe bylo?\"",
+      "severity": "minor",
+      "reason": "Kostrbatá anglická vazba 'co z toho si myslíš, že to bylo' (kalk z 'which do you think it was?')."
+    },
+    {
+      "id": 377,
+      "speaker": "Rena",
+      "en": "\"Well then, please look forward to the next release, 'Higurashi When They Cry ~Watanagashi~'!\"",
+      "old_cz": "\"Nuže, těšte se prosím na další kapitolu, 'Higurashi When They Cry ~Watanagashi~'!\"",
+      "new_cz": "\"Tak se tedy prosím těšte na další kapitolu, 'Higurashi When They Cry ~Watanagashi~'!\"",
+      "severity": "minor",
+      "reason": "Knižní/afektované 'Nuže' nesedí k Renině přívětivému a přirozenému projevu."
+    }
+  ]
+}

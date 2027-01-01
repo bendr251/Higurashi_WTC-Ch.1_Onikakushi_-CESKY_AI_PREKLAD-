@@ -18,3 +18,24 @@ E:\Higurashi Překlad\Překlad\tools\dll_patcher\obj\Debug\net8.0\refint\dll_pat
 E:\Higurashi Překlad\Překlad\tools\dll_patcher\obj\Debug\net8.0\dll_patcher.pdb
 E:\Higurashi Překlad\Překlad\tools\dll_patcher\obj\Debug\net8.0\dll_patcher.genruntimeconfig.cache
 E:\Higurashi Překlad\Překlad\tools\dll_patcher\obj\Debug\net8.0\ref\dll_patcher.dll
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\bin\Debug\net8.0\dll_patcher.exe
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\bin\Debug\net8.0\dll_patcher.deps.json
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\bin\Debug\net8.0\dll_patcher.runtimeconfig.json
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\bin\Debug\net8.0\dll_patcher.dll
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\bin\Debug\net8.0\dll_patcher.pdb
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\bin\Debug\net8.0\Mono.Cecil.Mdb.dll
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\bin\Debug\net8.0\Mono.Cecil.Pdb.dll
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\bin\Debug\net8.0\Mono.Cecil.Rocks.dll
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\bin\Debug\net8.0\Mono.Cecil.dll
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\obj\Debug\net8.0\dll_patcher.csproj.AssemblyReference.cache
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\obj\Debug\net8.0\dll_patcher.GeneratedMSBuildEditorConfig.editorconfig
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\obj\Debug\net8.0\dll_patcher.AssemblyInfoInputs.cache
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\obj\Debug\net8.0\dll_patcher.AssemblyInfo.cs
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\obj\Debug\net8.0\dll_patcher.csproj.CoreCompileInputs.cache
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\obj\Debug\net8.0\dll_patcher.sourcelink.json
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\obj\Debug\net8.0\dll_patc.80BA2AC3.Up2Date
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\obj\Debug\net8.0\dll_patcher.dll
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\obj\Debug\net8.0\refint\dll_patcher.dll
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\obj\Debug\net8.0\dll_patcher.pdb
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\obj\Debug\net8.0\dll_patcher.genruntimeconfig.cache
+E:\Higurashi Překlad\Překlad\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\tools\dll_patcher\obj\Debug\net8.0\ref\dll_patcher.dll

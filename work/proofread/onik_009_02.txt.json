@@ -1,0 +1,375 @@
+{
+  "file": "onik_009_02.txt",
+  "total_lines": 411,
+  "fixes": [
+    {
+      "id": 22,
+      "speaker": "Keiichi",
+      "en": "\"Well... umm... It was fun.\"",
+      "old_cz": "\"No... ehm... Byla to zábava.\"",
+      "new_cz": "\"No... ehm... Bylo to moc fajn.\"",
+      "severity": "minor",
+      "reason": "Doslovný anglicismus \"Byla to zábava\" (It was fun) jako odpověď na otázku \"Užil sis slavnost?\" zní nepřirozeně; \"Bylo to moc fajn\" působí mnohem přirozeněji."
+    },
+    {
+      "id": 48,
+      "speaker": "Vypravěč",
+      "en": "Even though it was in the past... As someone living in Hinamizawa, it wasn't wrong to want to know about both the good and bad that had happened here.",
+      "old_cz": "I když už to všechno patří minulosti... Jako někdo, kdo teď žije v Hinamizawě, jsem určitě nedělal chybu, když jsem chtěl znát nejen její světlé, ale i temné stránky.",
+      "new_cz": "I když už to všechno patří minulosti... Jako někdo, kdo teď žije v Hinamizawě, jsem přece nedělal nic špatného, když jsem chtěl znát nejen její světlé, ale i temné stránky.",
+      "severity": "minor",
+      "reason": "Vazba \"nedělal chybu, když jsem chtěl znát\" zní mírně kostrbatě; \"nedělal nic špatného\" je přirozenější a blíže významu originálu."
+    },
+    {
+      "id": 51,
+      "speaker": "Vypravěč",
+      "en": "Tomitake-san's smile made me more relieved than I'd ever been.",
+      "old_cz": "Tomitake-san se usmál tak povzbudivě a spolehlivě jako ještě nikdy předtím.",
+      "new_cz": "Úsměv Tomitake-sana mě uklidnil a povzbudil jako ještě nikdy předtím.",
+      "severity": "major",
+      "reason": "Spojení \"usmál se spolehlivě\" je v češtině nepřirozené; úprava lépe vystihuje JP i EN význam."
+    },
+    {
+      "id": 56,
+      "speaker": "Keiichi",
+      "en": " There was a big incident where Hinamizawa was going to be submerged, right...?\"",
+      "old_cz": " Byla to přece velká věc, měla zaplavit celou Hinamizawu, že...?\"",
+      "new_cz": " Byla to přece velká událost, prý měla skončit pod vodou celá Hinamizawa, že...?\"",
+      "severity": "minor",
+      "reason": "V původní větě \"velká věc, měla zaplavit\" vzniká dvojznačnost podmětu; přeformulování je jasnější a plynulejší."
+    },
+    {
+      "id": 65,
+      "speaker": "Vypravěč",
+      "en": "There were three major issues in Japan at that time.",
+      "old_cz": "Japonsko tehdy řešilo tři hlavní priority.",
+      "new_cz": "Japonsko tehdy mělo tři hlavní priority.",
+      "severity": "minor",
+      "reason": "Vazba \"řešit priority\" je stylisticky nešikovná; přirozenější je \"mít priority\" (navíc ladí s opraveným 1. pádem v ID 67)."
+    },
+    {
+      "id": 67,
+      "speaker": "Vypravěč",
+      "en": " and flood control.",
+      "old_cz": " a protipovodňovou ochranu.",
+      "new_cz": " a protipovodňová ochrana.",
+      "severity": "major",
+      "reason": "Chybný pád (4. pád po tečce za ID 65); samostatná výčtová věta započatá v ID 66 vyžaduje 1. pád shodný s \"Rozvoj..., pokrytí...\"."
+    },
+    {
+      "id": 68,
+      "speaker": "Vypravěč",
+      "en": "There was a boom of dam building due to the massive economic stimulus they provided on top of generating electricity and flood control.",
+      "old_cz": "Právě stavba přehrad tehdy zažívala obrovský rozmach, protože kromě výroby elektřiny a ochrany před záplavami přinášela i masivní ekonomický přínos.",
+      "new_cz": "Právě stavba přehrad tehdy zažívala obrovský rozmach, protože kromě výroby elektřiny a ochrany před záplavami přinášela i masivní ekonomický impuls.",
+      "severity": "minor",
+      "reason": "Odstranění tautologie/pleonasmu \"přinášela ekonomický přínos\"."
+    },
+    {
+      "id": 79,
+      "speaker": "Vypravěč",
+      "en": "Rika-chan had said that they had 'fought.' From that choice of words I had to guess things had turned violent.",
+      "old_cz": "Rika-chan tomu dřív řekla, že \"bojovali\". Už jen z toho slova bylo jasné, že šlo o pěkně drsný střet.",
+      "new_cz": "Rika-chan dřív řekla, že \"bojovali\". Už jen z toho slova bylo jasné, že šlo o pěkně drsný střet.",
+      "severity": "minor",
+      "reason": "Nepřirozená vazba \"tomu dřív řekla, že...\"."
+    },
+    {
+      "id": 85,
+      "speaker": "Vypravěč",
+      "en": "...The feeling of solidarity found here, which could not be expressed properly with mere words, was likely brought about by that battle.",
+      "old_cz": "...Tahle soudržnost, kterou v Hinamizawě cítíte a která se nedá jednoduše shrnout slovem \"domácká\", je nejspíš výsledkem právě toho boje.",
+      "new_cz": "...Tahle soudržnost, která je v Hinamizawě cítit a nedá se jednoduše shrnout slovem \"domácká\", je nejspíš výsledkem právě toho boje.",
+      "severity": "minor",
+      "reason": "Druhá osoba \"cítíte\" v Keiichiho vnitřním monologu působí jako anglicismus/publicistický styl; neosobní vazba \"která je v Hinamizawě cítit\" zní mnohem přirozeněji."
+    },
+    {
+      "id": 100,
+      "speaker": "Vypravěč",
+      "en": "Tomitake-san's answer was nonchalant in contrast to my hesitantly forced-out question.",
+      "old_cz": "Na rozdíl od mé bázlivě vypravené otázky odpověděl Tomitake-san naprosto nenuceně.",
+      "new_cz": "Na otázku, kterou jsem ze sebe nesměle vysoukal, odpověděl Tomitake-san naprosto nenuceně.",
+      "severity": "major",
+      "reason": "Kostrbaté a knižní spojení \"bázlivě vypravené otázky\" (doslovný převod EN \"hesitantly forced-out question\")."
+    },
+    {
+      "id": 113,
+      "speaker": "Vypravěč",
+      "en": "I felt grateful for having friends who worried so much about me, as well as shame for still being so interested in it.",
+      "old_cz": "Cítil jsem vděčnost za tak ohleduplné kamarádky a zároveň trochu výčitek, že jsem se o to i tak vyptával.",
+      "new_cz": "Cítil jsem vděčnost za tak ohleduplné kamarádky a zároveň trochu výčitek, že mě to i tak tolik zajímalo.",
+      "severity": "major",
+      "reason": "Chybná předložková vazba \"vyptávat se o to\" (správně je \"na to\"); zároveň opravený tvar přesněji odpovídá JP i EN originálu (\"being so interested in it\")."
+    },
+    {
+      "id": 124,
+      "speaker": "Woman",
+      "en": " But it seems the elderly in the village never doubted that it was Oyashiro-sama's curse.\"",
+      "old_cz": " Ale starousedlíci ve vesnici prý ani na chvíli nezapochybovali, že šlo o prokletí Oyashiro-samy.\"",
+      "new_cz": " Ale ti starší ve vesnici prý ani na chvíli nezapochybovali, že šlo o prokletí Oyashiro-samy.\"",
+      "severity": "major",
+      "reason": "Významová nepřesnost: \"starousedlíci\" neodpovídá originálnímu \"the elderly / お年寄り\" v přímém kontrastu k \"mladším lidem\" z ID 123."
+    },
+    {
+      "id": 153,
+      "speaker": "Woman",
+      "en": "\"He supported the dam construction even though he lived in Hinamizawa.",
+      "old_cz": "\"Byl to přece obyvatel Hinamizawy, který i přesto souhlasil se stavbou přehrady.",
+      "new_cz": "\"Byl to přece člověk z Hinamizawy, a přesto souhlasil se stavbou přehrady.",
+      "severity": "major",
+      "reason": "Kostrbatá a logicky narušená vazba \"obyvatel Hinamizawy, který i přesto souhlasil\"."
+    },
+    {
+      "id": 157,
+      "speaker": "Keiichi",
+      "en": "\"The shrine's Shinto priest... You mean he was from the shrine here?\"",
+      "old_cz": "\"Kněz ze svatyně... Myslíte kněze z téhle dnešní svatyně?\"",
+      "new_cz": "\"Kněz ze svatyně... Myslíte kněze tady z téhle svatyně?\"",
+      "severity": "major",
+      "reason": "Nepřirozené \"z téhle dnešní svatyně\" (doslovný překlad japonského \"今日のこの神社\")."
+    },
+    {
+      "id": 162,
+      "speaker": "Tomitake",
+      "en": "\"Then the year after that, again on the night of the Watanagashi...",
+      "old_cz": "\"A hned další rok, zase v noci na Watanagashi...",
+      "new_cz": "\"A hned další rok, zase během noci Watanagashi...",
+      "severity": "major",
+      "reason": "Významová chyba: \"v noci na Watanagashi\" v češtině znamená noc předcházející svátku, nikoli noc samotného dne Watanagashi (JP: 綿流しの晩, EN: on the night of the Watanagashi)."
+    },
+    {
+      "id": 169,
+      "speaker": "Vypravěč",
+      "en": "The woman stated slyly.",
+      "old_cz": "Prohlásila to ta žena šibalsky.",
+      "new_cz": "Žena to prohlásila šibalsky.",
+      "severity": "minor",
+      "reason": "Kostrbatý slovosled \"Prohlásila to ta žena šibalsky\" oproti okolnímu vyprávění."
+    },
+    {
+      "id": 173,
+      "speaker": "Woman",
+      "en": " happened to be that of the younger brother of the dam supporter who fell to his death two years before.\"",
+      "old_cz": " patřila mladšímu bratrovi toho zastánce přehrady, co se dva roky předtím zřítil z útesu.\"",
+      "new_cz": " byla rodinou mladšího bratra toho zastánce přehrady, co se dva roky předtím zřítil z útesu.\"",
+      "severity": "major",
+      "reason": "Nepřirozená vazba \"rodina patřila mladšímu bratrovi\" (doslovný převod anglického přivlastnění)."
+    },
+    {
+      "id": 177,
+      "speaker": "Vypravěč",
+      "en": "...For a while, I stood there with my mouth agape.",
+      "old_cz": "...Nějakou chvíli jsem tam jen stál s otevřenou pusou a nedokázal ji zavřít.",
+      "new_cz": "...Nějakou chvíli jsem tam jen stál s pusou dokořán.",
+      "severity": "minor",
+      "reason": "Zbytečně kostrbatý pleonasmus \"stál s otevřenou pusou a nedokázal ji zavřít\"; idiom \"stál s pusou dokořán\" je přirozený a úderný."
+    },
+    {
+      "id": 202,
+      "speaker": "Keiichi",
+      "en": " So someone died the next year, right...?",
+      "old_cz": " Další rok o noci Watanagashi zase někdo zemřel, že jo...?",
+      "new_cz": " Další rok během noci Watanagashi zase někdo zemřel, že...?",
+      "severity": "minor",
+      "reason": "Knižnější \"o noci Watanagashi\" a příliš hovorové \"že jo\" v rozhovoru s dospělým, kterému Keiichi vyká; sjednoceno s předchozí scénou a tónem vykání."
+    },
+    {
+      "id": 215,
+      "speaker": "Vypravěč",
+      "en": "I realized when she tried to calm me down that I had been panicking.",
+      "old_cz": "Když mě ta žena mírně konejšila, došlo mi, že jsem úplně ztratil nervy.",
+      "new_cz": "Když mě ta žena vlídně uklidňovala, došlo mi, že jsem úplně ztratil nervy.",
+      "severity": "minor",
+      "reason": "Spojení \"mírně konejšila\" zní v daném kontextu méně přirozeně než \"vlídně uklidňovala\"."
+    },
+    {
+      "id": 229,
+      "speaker": "Woman",
+      "en": " It turns out she didn't even attend the Watanagashi festival.\"",
+      "old_cz": " Prý se dokonce ani neúčastnila slavnosti Watanagashi.\"",
+      "new_cz": " Dokonce se ani nezúčastnila slavnosti Watanagashi.\"",
+      "severity": "minor",
+      "reason": "Opakování \"prý\" hned po ID 228 a dokonavý vid \"nezúčastnila\" je pro jednorázovou událost přirozenější než \"neúčastnila\"."
+    },
+    {
+      "id": 259,
+      "speaker": "Vypravěč",
+      "en": "If nothing happened during this Watanagashi, everything would have been over with and I'd be none the wiser.",
+      "old_cz": "Kdyby se při letošním Watanagashi nic nestalo, nemuseli by mi nic říkat a já bych se o tom nikdy nemusel dozvědět.",
+      "new_cz": "Kdyby se při letošním Watanagashi nic nestalo, nemuseli by mi nic říkat a já bych se o ničem nikdy nedozvěděl.",
+      "severity": "minor",
+      "reason": "Odstranění zbytečného opakování slovesa \"nemuseli ... nemusel\" v jedné větě."
+    },
+    {
+      "id": 262,
+      "speaker": "Vypravěč",
+      "en": "I should have just pretended like I knew nothing from the beginning.",
+      "old_cz": "Můžu se prostě od začátku tvářit, že o ničem nevím.",
+      "new_cz": "Můžu se prostě tvářit, že o ničem vůbec nevím.",
+      "severity": "minor",
+      "reason": "\"Od začátku tvářit\" v přítomném/budoucím kontextu zní trochu jako doslovný převod anglického \"from the beginning\"; s \"vůbec\" je věta přirozenější."
+    },
+    {
+      "id": 275,
+      "speaker": "Tomitake",
+      "en": "\"Keiichi-kun, surely you don't believe in such things as curses.\"",
+      "old_cz": "\"Keiichi-kun, ty snad přece nevěříš na nějaká prokletí, ne?\"",
+      "new_cz": "\"Keiichi-kun, ty snad nevěříš na nějaká prokletí, ne?\"",
+      "severity": "minor",
+      "reason": "Nahromadění částic \"snad přece\" působí zbytečně přetíženě."
+    },
+    {
+      "id": 279,
+      "speaker": "Tomitake",
+      "en": "\"If the causes of all of the crimes were unknown, with the perpetrators and their methods all mysteries, then I'd concede the possibility of a curse.",
+      "old_cz": "\"Kdyby byly všechny ty případy nevysvětlitelné a pachatelé i jejich metody zůstávaly záhadou, tak bych snad i já připustil nějaké prokletí.",
+      "new_cz": "\"Kdyby byly všechny ty případy nevysvětlitelné a pachatelé i jejich metody zůstávali záhadou, tak bych snad i já připustil nějaké prokletí.",
+      "severity": "major",
+      "reason": "Chyba ve shodě podmětu s přísudkem: u několikanásobného podmětu s mužským životným \"pachatelé\" musí být měkké -i (\"zůstávali\", nikoli \"zůstávaly\")."
+    },
+    {
+      "id": 329,
+      "speaker": "Tomitake",
+      "en": "Anyone would get worked up over having incidents happen two years in a row.",
+      "old_cz": "Když se dva roky po sobě stanou neštěstí, začne být každý přecitlivělý.",
+      "new_cz": "Když se dva roky po sobě stane nějaké neštěstí, začne být každý přecitlivělý.",
+      "severity": "major",
+      "reason": "Nepřirozené užití množného čísla \"stanou neštěstí\"."
+    },
+    {
+      "id": 340,
+      "speaker": "Tomitake",
+      "en": " Everyone was shaken up by the incidents happening for a third year.",
+      "old_cz": " Událost třetí rok po sobě vesničany vyděsila.",
+      "new_cz": " Už třetí taková událost po sobě vesničany vyděsila.",
+      "severity": "minor",
+      "reason": "Mírně kostrbatá vazba \"Událost třetí rok po sobě\"; úprava zní plynuleji."
+    },
+    {
+      "id": 347,
+      "speaker": "Tomitake",
+      "en": " 'My death will quell Oyashiro-sama's anger.'\"",
+      "old_cz": " 'Mou smrtí utiším hněv Oyashiro-samy.'\"",
+      "new_cz": " 'Svou smrtí utiším hněv Oyashiro-samy.'\"",
+      "severity": "major",
+      "reason": "Chybné užití přivlastňovacího zájmena \"Mou\" místo zvratného \"Svou\" u podmětu v 1. osobě (\"utiším\")."
+    },
+    {
+      "id": 367,
+      "speaker": "Tomitake",
+      "en": "\"I can see very clearly now that Keiichi-kun really does love Hinamizawa.",
+      "old_cz": "\"Já moc dobře vím, jak moc máš Hinamizawu rád, Keiichi-kun.",
+      "new_cz": "\"Já dobře vím, jak moc máš Hinamizawu rád, Keiichi-kun.",
+      "severity": "minor",
+      "reason": "Odstranění těsného opakování slova \"moc\" (\"moc dobře ... jak moc\")."
+    },
+    {
+      "id": 376,
+      "speaker": "Woman",
+      "en": "\"...Well, then.",
+      "old_cz": "\"...Nuže.",
+      "new_cz": "\"...No dobrá.",
+      "severity": "minor",
+      "reason": "Archaické \"Nuže\" nesedí k civilnímu tónu postavy (hodilo by se spíše k Satoko)."
+    },
+    {
+      "id": 380,
+      "speaker": "Vypravěč",
+      "en": "There were so few people compared to the crowd from before. I could only make out a few groups of families enjoying the cool evening air.",
+      "old_cz": "Z davu lidí, který tu ještě před chvílí byl, zbylo jen pár rozptýlených rodin, jež si vychutnávaly večerní chládek.",
+      "new_cz": "Z davu lidí, který tu ještě před chvílí byl, zbylo jen pár rozptýlených rodin, které si vychutnávaly večerní chládek.",
+      "severity": "minor",
+      "reason": "Knižní zájmeno \"jež\" nezapadá do jinak živého a hovorového stylu Keiichiho vyprávění."
+    },
+    {
+      "id": 414,
+      "speaker": "Vypravěč",
+      "en": "In the end, after my dramatic victory, Rika-chan was the last challenger. But there weren't many targets left.",
+      "old_cz": "Po mém dramatickém vítězství se totiž dnešní soutěže jako poslední ujala Rika-chan, jenže na poličce už skoro žádné cíle nezbývaly.",
+      "new_cz": "Po mém dramatickém vítězství se totiž do dnešní soutěže jako poslední pustila Rika-chan, jenže na poličce už skoro žádné cíle nezbývaly.",
+      "severity": "major",
+      "reason": "Významová nepřesnost: \"ujmout se soutěže\" znamená převzít její vedení/organizaci, nikoli v ní nastoupit jako soutěžící."
+    },
+    {
+      "id": 426,
+      "speaker": "Vypravěč",
+      "en": "Everyone cheered and applauded. Tomitake-san smiled wryly, slightly bewildered.",
+      "old_cz": "Všichni nadšeně jásali a tleskali. Tomitake-san se trochu zmateně a rozpačitě ušklíbl.",
+      "new_cz": "Všichni nadšeně jásali a tleskali. Tomitake-san se trochu zmateně a rozpačitě pousmál.",
+      "severity": "major",
+      "reason": "Sloveso \"ušklíbl\" má posměšný či pohrdavý nádech, který neodpovídá Tomitakeho rozpačitému úsměvu (JP: 照れて苦笑している, EN: smiled wryly)."
+    },
+    {
+      "id": 444,
+      "speaker": "Vypravěč",
+      "en": "All of us pinned his arms behind his back and Mion approached him with the marker in one hand.",
+      "old_cz": "Společně jsme Tomitake-sanovi znehybnili ruce za zády a Mion k němu přistoupila s fixem v ruce.",
+      "new_cz": "Společně jsme Tomitake-sanovi znehybnili paže za zády a Mion k němu přistoupila s fixem v ruce.",
+      "severity": "minor",
+      "reason": "Odstranění těsného opakování slova \"ruce ... v ruce\"."
+    },
+    {
+      "id": 449,
+      "speaker": "Vypravěč",
+      "en": "Rena took up the marker next. \"Show me your photos next time, okay?☆ -Rena\"",
+      "old_cz": "Jako další si fix vzala Rena a napsala: \"Příště mi taky ukažte své fotky, ano?☆ -Rena\"",
+      "new_cz": "Jako další si fix vzala Rena a napsala: \"Příště mi taky ukažte své fotky, dobře?☆ -Rena\"",
+      "severity": "minor",
+      "reason": "Doslovný a trochu nepřirozený dovětek \", ano?\" (z anglického \", okay?\"); \", dobře?\" zní pro Renu mnohem přirozeněji."
+    },
+    {
+      "id": 472,
+      "speaker": "Vypravěč",
+      "en": "Embarrassment mixed with a wealth of other emotions made him turn a bright red.",
+      "old_cz": "Rozpaky promíchané se spoustou dalších pocitů mu zbarvily obličej jasně do červena.",
+      "new_cz": "Rozpaky promíchané se spoustou dalších pocitů mu zbarvily obličej jasně dočervena.",
+      "severity": "minor",
+      "reason": "Pravopisná chyba: příslovce \"dočervena\" se píše dohromady."
+    },
+    {
+      "id": 474,
+      "speaker": "Tomitake",
+      "en": "\"Understood. I'll wear this the next time I come here.",
+      "old_cz": "\"Rozumím. Až sem příště přijedu, vezmu si ji zase na sebe.",
+      "new_cz": "\"Domluveno. Až sem příště přijedu, vezmu si to zase na sebe.",
+      "severity": "major",
+      "reason": "Strnulé \"Rozumím\" neodpovídá vřelé atmosféře scény a ženské zájmeno \"ji\" nenavazuje na bezprostředně předchozí repliky ve středním rodě (\"v tomhle\", \"si to\")."
+    },
+    {
+      "id": 478,
+      "speaker": "Vypravěč",
+      "en": "I saw the woman who was with Tomitake-san standing near the festival grounds.",
+      "old_cz": "Směrem u areálu svatyně jsem zahlédl stát tu ženu, která byla předtím s Tomitake-sanem.",
+      "new_cz": "U areálu svatyně jsem zahlédl stát tu ženu, která byla předtím s Tomitake-sanem.",
+      "severity": "major",
+      "reason": "Chybná předložková vazba \"Směrem u areálu\"."
+    },
+    {
+      "id": 498,
+      "speaker": "Vypravěč",
+      "en": "Rika-chan had to stay behind with the other committee members, since they were having a meeting. Satoko was tagging along with her.",
+      "old_cz": "Rika-chan musela zůstat kvůli poradě s ostatními členy organizačního výboru a Satoko se přirozeně držela s ní.",
+      "new_cz": "Rika-chan musela zůstat kvůli poradě s ostatními členy organizačního výboru a Satoko se jí přirozeně držela.",
+      "severity": "major",
+      "reason": "Chybná slovesná vazba \"držela s ní\" místo idiomatického \"držela se jí\"."
+    },
+    {
+      "id": 512,
+      "speaker": "Rena",
+      "en": "\"If I do shout... will you come and save me, maybe? ...Maybe?\"",
+      "old_cz": "\"Když zakřičím... přijdeš mě zachránit, třeba? ...Třeba?\"",
+      "new_cz": "\"Když zakřičím... přijdeš mě zachránit, asi? ...Asi?\"",
+      "severity": "minor",
+      "reason": "Dovětek \", třeba? ...Třeba?\" v této zjišťovací otázce zní méně přirozeně než \", asi? ...Asi?\", které lépe vystihuje nejistotu JP \"かな？\" / EN \"maybe?\"."
+    },
+    {
+      "id": 525,
+      "speaker": "Vypravěč",
+      "en": "But if nothing happens tonight, then it all ends up being just crazy talk.",
+      "old_cz": "Ale když se dnes v noci nic nestane, budou to všechno jen plané starosti.",
+      "new_cz": "Ale když se dnes v noci nic nestane, budou to všechno jen zbytečné starosti.",
+      "severity": "minor",
+      "reason": "Neobvyklá kolokace \"plané starosti\" (obvyklé je \"plané obavy\" nebo \"zbytečné starosti\")."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "file": "zonik_tips_02_vm0x_n01.txt",
+  "total_lines": 3,
+  "fixes": [
+    {
+      "id": 2,
+      "speaker": "Keiichi",
+      "en": " A girl like you wouldn't understand just how hot it is wearing jeans in this season!\"",
+      "old_cz": " Holka jako ty nemůže pochopit, jaké je v tomhle ročním období v džínách horko!\"",
+      "new_cz": " Holka jako ty nemůže pochopit, jaké je touhle dobou v džínách horko!\"",
+      "severity": "minor",
+      "reason": "'v tomhle ročním období' zní v běžné řeči zbytečně knižně; 'touhle dobou' je přirozenější."
+    }
+  ]
+}

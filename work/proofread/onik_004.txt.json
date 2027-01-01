@@ -1,0 +1,600 @@
+{
+  "file": "onik_004.txt",
+  "total_lines": 545,
+  "fixes": [
+    {
+      "id": 14,
+      "speaker": "Rika",
+      "en": "\"...Sorry to keep you waiting.\"",
+      "old_cz": "\"...Promiňte, že jste museli čekat, však víte.\"",
+      "new_cz": "\"...Promiňte, že jste museli čekat.\"",
+      "severity": "major",
+      "reason": "Nepřirozeně přilepený tik ', však víte.' za omluvu (v češtině nedává významový smysl)."
+    },
+    {
+      "id": 21,
+      "speaker": "Rena",
+      "en": "\"Now then, Class Representative, what shall we do for PE today?",
+      "old_cz": "\"Tak co, předsedkyně, co dneska v tělocviku budeme dělat, asi?",
+      "new_cz": "\"Tak, předsedkyně, co dneska v tělocviku asi budeme dělat?",
+      "severity": "major",
+      "reason": "Opakování 'co' ('Tak co... co dneska...') a kostrbaté ', asi?' na konci tázací věty; v nové podobě plynule navazuje na ID 22 ' Co asi?\"'."
+    },
+    {
+      "id": 33,
+      "speaker": "Mion",
+      "en": " The tried and true king of all outdoor melee events...",
+      "old_cz": " Osvědčený král všech venkovních bitek, ve kterém se spojuje úplně všechno...",
+      "new_cz": " Osvědčený král všech venkovních bitev, ve kterém se spojuje úplně všechno...",
+      "severity": "minor",
+      "reason": "'venkovních bitek' zní spíš jako pouliční rvačka než velkolepé uvedení hry (srov. ID 35); 'bitev' lépe odpovídá Mioninu patosu."
+    },
+    {
+      "id": 38,
+      "speaker": "Satoko",
+      "en": " That dunderhead Keiichi-san shall be the first one to be it!\"",
+      "old_cz": " Neohrabaný Keiichi-san bude babou jako úplně první!\"",
+      "new_cz": " Neohrabaný Keiichi-san bude mít babu jako úplně první!\"",
+      "severity": "major",
+      "reason": "V češtině se při hře na babu neříká 'být babou' (to evokuje stařenu), ale 'mít babu'."
+    },
+    {
+      "id": 40,
+      "speaker": "Rika",
+      "en": "\"...I won't be beaten.\"",
+      "old_cz": "\"...Já taky neprohraju, však víte.\"",
+      "new_cz": "\"...Já taky neprohraju.\"",
+      "severity": "major",
+      "reason": "Nepřirozeně přilepený tik ', však víte.' narušuje plynulost jednoduché věty."
+    },
+    {
+      "id": 53,
+      "speaker": "Vypravěč",
+      "en": "Regardless, Mion and Satoko looked like they were aiming for victory and Rena was looking at me as if pitying my disadvantage.",
+      "old_cz": "A přesto se Mion a Satoko tvářily, že mají vítězství v kapse, a Rena se na mě dívala, jako by litovala mé nevýhody.",
+      "new_cz": "A přesto se Mion a Satoko tvářily, že mají vítězství v kapse, a Rena se na mě dívala, jako by jí bylo líto, že jsem v nevýhodě.",
+      "severity": "minor",
+      "reason": "'litovala mé nevýhody' je doslovný překlad anglického 'pitying my disadvantage' a zní knižně."
+    },
+    {
+      "id": 59,
+      "speaker": "Vypravěč",
+      "en": "Anyone who was able to evade being tagged before the bell was a winner.",
+      "old_cz": "Vyhrává každý, kdo vydrží nechycený až do zvonění na konec hodiny.",
+      "new_cz": "Vyhrává každý, kdo se nenechá chytit až do zvonění na konec hodiny.",
+      "severity": "minor",
+      "reason": "Spojení 'vydrží nechycený' zní kostrbatě; 'se nenechá chytit' je mnohem přirozenější."
+    },
+    {
+      "id": 69,
+      "speaker": "Rena",
+      "en": "\"...Why do you make it sound so scary, I wonder?",
+      "old_cz": "\"...Proč říkáš tak děsivé věci, asi?",
+      "new_cz": "\"...Proč říkáš tak děsivé věci... proč asi?",
+      "severity": "major",
+      "reason": "Dovětek ', asi?' za otázkou s 'Proč' je v češtině velmi nepřirozený; '...proč asi?' zní přirozeně a drží Renin rytmus."
+    },
+    {
+      "id": 70,
+      "speaker": "Rena",
+      "en": " ...I wonder?\"",
+      "old_cz": " ...Asi?\"",
+      "new_cz": " ...Proč asi?\"",
+      "severity": "major",
+      "reason": "Návaznost na úpravu ID 69 pro zachování Renina charakteristického zdvojení."
+    },
+    {
+      "id": 77,
+      "speaker": "Rika",
+      "en": "\"...Don't worry. ...Before Keiichi gobbles you down, I'll eat you up gently.\"",
+      "old_cz": "\"...Neboj se. ...Než tě sežere Keiichi, tak tě jemně sním já, však víš.\"",
+      "new_cz": "\"...Neboj se. ...Než tě sežere Keiichi, tak tě jemně sním já.\"",
+      "severity": "major",
+      "reason": "Nepřirozený tik ', však víš.' oslabuje komickou pointu (Rena o tom přece neví)."
+    },
+    {
+      "id": 80,
+      "speaker": "Vypravěč",
+      "en": "Both Mion and I nodded deeply.",
+      "old_cz": "Mion i já jsme zhluboka přikývli.",
+      "new_cz": "Mion i já jsme vážně přikývli.",
+      "severity": "major",
+      "reason": "Překladatelština ('nodded deeply') — v češtině se 'zhluboka' dýchá, ne přikyvuje."
+    },
+    {
+      "id": 109,
+      "speaker": "Satoko",
+      "en": "\"Of course I know what that is~!!",
+      "old_cz": "\"To přece samozřejmě vím~!!",
+      "new_cz": "\"To samozřejmě vím~!!",
+      "severity": "minor",
+      "reason": "Nadbytečná kombinace 'přece samozřejmě' působí těžkopádně."
+    },
+    {
+      "id": 112,
+      "speaker": "Vypravěč",
+      "en": "Satoko cut herself off before finishing the answer.",
+      "old_cz": "Satoko už chtěla odpovědět, ale na poslední chvíli polkla slova.",
+      "new_cz": "Satoko už chtěla odpovědět, ale na poslední chvíli slova spolkla.",
+      "severity": "minor",
+      "reason": "Doslovné 'polkla slova' zní kostrbatě; přirozenější česká vazba je 'slova spolkla'."
+    },
+    {
+      "id": 116,
+      "speaker": "Mion",
+      "en": " Of course you know what it is, right??\"",
+      "old_cz": " To přece musíš vědět, ne??\"",
+      "new_cz": " Takže to určitě víš, viď??\"",
+      "severity": "minor",
+      "reason": "Mechanicky opakuje stejnou vazbu 'přece..., ne?' z předchozího řádku ID 115."
+    },
+    {
+      "id": 126,
+      "speaker": "Rena",
+      "en": " How kyute...\"",
+      "old_cz": " ...To je tak roztomiloučké...\"",
+      "new_cz": " Tak roztomiloučké...\"",
+      "severity": "minor",
+      "reason": "ID 125 končí na '...' (Line_Continue), takže předchozí verze tvořila zdvojenou výpustku '... ...To je tak roztomiloučké...'."
+    },
+    {
+      "id": 160,
+      "speaker": "Rena",
+      "en": "\"Whoa, Keiichi-kun... give her a simple one, okay...?\"",
+      "old_cz": "\"Páni, Keiichi-kun, dej jí nějaký lehký, ano...?\"",
+      "new_cz": "\"Jé, Keiichi-kun, dej jí nějaký lehký, jo...?\"",
+      "severity": "major",
+      "reason": "Nevhodné obdivné 'Páni' (JP 'わ、' je spíš polekané/překvapené 'Jé') a klasická překladatelština ', ano...?' na konci žádosti."
+    },
+    {
+      "id": 187,
+      "speaker": "Vypravěč",
+      "en": " ...She got tripped up on such a dumb question.",
+      "old_cz": " ...Nechala se nachytat takovým hloupým chytákem.",
+      "new_cz": " ...Naletěla na tak hloupý chyták.",
+      "severity": "minor",
+      "reason": "Zbytečné opakování kořene slova ('nachytat' – 'chytákem')."
+    },
+    {
+      "id": 189,
+      "speaker": "Vypravěč",
+      "en": "I had clear sightlines in two directions and would probably have a good response time if any zombies started closing in.",
+      "old_cz": "Měl jsem dlouhý výhled do dvou směrů, takže kdyby se přiblížila zombie, mohl bych zareagovat opravdu rychle.",
+      "new_cz": "Měl jsem daleký výhled do dvou směrů, takže kdyby se přiblížila zombie, mohl bych zareagovat opravdu rychle.",
+      "severity": "minor",
+      "reason": "'dlouhý výhled' je doslovný překlad ('long sightlines' / 長い視界); v češtině je přirozenější 'daleký výhled'."
+    },
+    {
+      "id": 190,
+      "speaker": "Vypravěč",
+      "en": "For the time being, I caught my breath and focused on what I was trained to think during club activities yesterday.",
+      "old_cz": "Nejdřív jsem popadl dech a přepnul na taktické myšlení, které mi včera vštípili na klubu.",
+      "new_cz": "Nejdřív jsem popadl dech a přepnul na taktické myšlení, které mi včera vštípili v klubu.",
+      "severity": "major",
+      "reason": "Chybná předložka 'na klubu' — správně česky je 'v klubu'."
+    },
+    {
+      "id": 191,
+      "speaker": "Vypravěč",
+      "en": "...Now think calmly, Keiichi Maebara...",
+      "old_cz": "...Mysli chladně, Keiichi Maebaro...",
+      "new_cz": "...Přemýšlej s chladnou hlavou, Keiichi Maebaro...",
+      "severity": "minor",
+      "reason": "'Mysli chladně' zní kostrbatě; idiomatická čeština používá 's chladnou hlavou'."
+    },
+    {
+      "id": 200,
+      "speaker": "Vypravěč",
+      "en": "What would be the best method to track me down?",
+      "old_cz": "Ale jak mě chce přednostně vystopovat?",
+      "new_cz": "Ale jak mě chce vystopovat jako prvního?",
+      "severity": "minor",
+      "reason": "Slovo 'přednostně' působí v Keiichiho vnitřním monologu zbytečně úřednicky."
+    },
+    {
+      "id": 201,
+      "speaker": "Vypravěč",
+      "en": "Footprints or smell... or maybe some type of trail.",
+      "old_cz": "Podle stop, pachu... nebo nějaké jiné stopy.",
+      "new_cz": "Podle šlépějí, pachu... nebo nějaké jiné stopy.",
+      "severity": "minor",
+      "reason": "Opakování slova 'stop' / 'stopy' v jedné krátké větě (v originále jsou odlišeny 'footprints' a 'trail')."
+    },
+    {
+      "id": 217,
+      "speaker": "Keiichi",
+      "en": " Tell Satoko Houjou that her parents are at the gate,",
+      "old_cz": " Vyřiďte Satoko Houjou, že na ni u školní brány čekají rodiče,",
+      "new_cz": " Řekněte Satoko Houjou, že na ni u školní brány čekají rodiče,",
+      "severity": "minor",
+      "reason": "Opakování slovesa 'vyřídit' / 'Vyřiďte' hned za sebou (srov. ID 216)."
+    },
+    {
+      "id": 232,
+      "speaker": "Vypravěč",
+      "en": " As long as it bought me more time...!!",
+      "old_cz": " Hlavně že mi to získá čas...!!",
+      "new_cz": " Hlavně že tím získám čas...!!",
+      "severity": "minor",
+      "reason": "'mi to získá čas' je doslovný překlad z angličtiny ('bought me more time'); v češtině je přirozenější 'tím získám čas'."
+    },
+    {
+      "id": 238,
+      "speaker": "Vypravěč",
+      "en": "Once it became apparent I'd started spreading false information through messengers, I could end up being the recipient of one of those 'messages.'",
+      "old_cz": "Jakmile praskne, že jsem rozjel informační válku pomocí vzkazů, zaručeně se zhoubné spáry 'vzkazů' brzy obrátí i proti mně.",
+      "new_cz": "Jakmile praskne, že jsem rozjel informační válku pomocí vzkazů, zaručeně se zhoubné spáry 'vzkazů' brzy natáhnou i po mně.",
+      "severity": "minor",
+      "reason": "Smíšená metafora ('spáry se obrátí proti mně'); 'natáhnou se po mně' zní přirozeněji a odpovídá JP (魔手が迫る)."
+    },
+    {
+      "id": 244,
+      "speaker": "Vypravěč",
+      "en": " This tactic might backfire horribly.",
+      "old_cz": " ...jsem si na sebe možná upletl pořádný bič...",
+      "new_cz": " možná jsem si tím sám utáhl smyčku kolem krku...",
+      "severity": "major",
+      "reason": "Rozbitá větná návaznost na ID 243 ('...Ten můj plán... ...jsem si na sebe možná upletl pořádný bič...') a zdvojená výpustka; nová formulace plynule navazuje a propojuje motiv s ID 402 (JP 首を締めた)."
+    },
+    {
+      "id": 273,
+      "speaker": "Girl",
+      "en": "\"The police have come to question him!\"",
+      "old_cz": "\"Říkali, že si pro něj přišla policie k výslechu!\"",
+      "new_cz": "\"Říkali, že ho přišla vyslechnout policie!\"",
+      "severity": "minor",
+      "reason": "Vazba 'si pro něj přišla policie k výslechu' zní kostrbatě."
+    },
+    {
+      "id": 292,
+      "speaker": "Vypravěč",
+      "en": "Ah!",
+      "old_cz": "Jejda!",
+      "new_cz": "Počkat!",
+      "severity": "minor",
+      "reason": "'Jejda!' nezní ke Keiichimu přirozeně (JP 'っと！')."
+    },
+    {
+      "id": 293,
+      "speaker": "Vypravěč",
+      "en": " ...Oh.",
+      "old_cz": " ...Ó.",
+      "new_cz": " ...Hele.",
+      "severity": "minor",
+      "reason": "Doslovné '...Ó.' z anglického '...Oh.' zní v češtině nepřirozeně."
+    },
+    {
+      "id": 300,
+      "speaker": "Rika",
+      "en": "\"...I'm getting by somehow.\"",
+      "old_cz": "\"...Nějak se zatím držím, však víš.\"",
+      "new_cz": "\"...Nějak se zatím držím.\"",
+      "severity": "major",
+      "reason": "Nepřirozeně přilepený tik ', však víš.' — Rena se jí na to právě ptala, takže to nemůže vědět."
+    },
+    {
+      "id": 305,
+      "speaker": "Vypravěč",
+      "en": " It couldn't be... She'd become 'it' because of my little strategy!?",
+      "old_cz": " Že by... se stala babou kvůli té mojí léčce?!",
+      "new_cz": " Že by... dostala babu kvůli té mojí léčce?!",
+      "severity": "major",
+      "reason": "'stala se babou' v češtině evokuje proměnu ve stařenu; při hře na babu se říká 'dostat babu'."
+    },
+    {
+      "id": 311,
+      "speaker": "Rika",
+      "en": "\"...Satoko is searching around the pipes... so we should be safe here for a while.\"",
+      "old_cz": "\"...Satoko prohledává okolí betonových trubek... takže tady budeme chvíli v bezpečí, však víš.\"",
+      "new_cz": "\"...Satoko prohledává okolí betonových trubek... takže tady budeme chvíli v bezpečí.\"",
+      "severity": "major",
+      "reason": "Nepřirozený tik ', však víš.' u sdělení nové informace, kterou Rena nevěděla."
+    },
+    {
+      "id": 320,
+      "speaker": "Rena",
+      "en": " ...What is it? What is it!?",
+      "old_cz": " ...Co se děje, asi? Asi?!",
+      "new_cz": " ...Co se asi děje? Co asi?!",
+      "severity": "major",
+      "reason": "Dovětek ', asi? Asi?!' na konci tázací věty s 'Co' je velmi nepřirozený; 'Co se asi děje? Co asi?!' zní plynule a zachovává Renino zdvojení."
+    },
+    {
+      "id": 326,
+      "speaker": "Rena",
+      "en": "\"Wh-Why are you coming closer? Why!?",
+      "old_cz": "\"P-proč jdeš blíž, asi? Proč asi?!",
+      "new_cz": "\"P-proč jdeš blíž... proč asi? Proč asi?!",
+      "severity": "major",
+      "reason": "Kostrbaté ', asi?' za otázkou s 'Proč'; '...proč asi? Proč asi?!' je přirozenější a drží Renin rytmus."
+    },
+    {
+      "id": 330,
+      "speaker": "Rika",
+      "en": " I'll be sure to...",
+      "old_cz": " ...Já tě úplně jemně...",
+      "new_cz": " já tě úplně jemně...",
+      "severity": "major",
+      "reason": "Navazuje přímo na výpustku v ID 329 (Line_Continue), takže předchozí znění tvořilo zdvojené '... ...'."
+    },
+    {
+      "id": 331,
+      "speaker": "Rika",
+      "en": " eat you, gently.\"",
+      "old_cz": " ...sním, jemně.\"",
+      "new_cz": " sním.\"",
+      "severity": "major",
+      "reason": "Slovo 'jemně' bylo duplicitně přeloženo v ID 330 (z JP) i v ID 331 (z EN) a navíc vznikala zdvojená výpustka '... ...'."
+    },
+    {
+      "id": 338,
+      "speaker": "Vypravěč",
+      "en": "Like one of those zombie breakout videos you'd see.",
+      "old_cz": "Strčilo by to do kapsy kdejaký béčkový horor o zombících.",
+      "new_cz": "Strčilo by to do kapsy kdejaký béčkový film o zombících.",
+      "severity": "minor",
+      "reason": "Opakování slova 'horor' hned po ID 337 (v JP ゾンビビデオ)."
+    },
+    {
+      "id": 342,
+      "speaker": "Vypravěč",
+      "en": "Zombie Rika-chan turned 180 degrees, Exorcist-style, and glared at me!",
+      "old_cz": "Zombie Rika-chan se otočila o sto osmdesát stupňů jak z Vymítače ďábla a probodla mě pohledem!",
+      "new_cz": "Zombie Rika-chan se otočila o sto osmdesát stupňů jako ve Vymítači ďábla a probodla mě pohledem!",
+      "severity": "minor",
+      "reason": "'jak z Vymítače ďábla' zní kostrbatě; přirozenější je 'jako ve Vymítači ďábla'."
+    },
+    {
+      "id": 346,
+      "speaker": "Vypravěč",
+      "en": "My position was only advantageous when there was one zombie. Being surrounded was not as good!!!",
+      "old_cz": "Tahle pozice je výhodná jen proti jedné zombii. Jakmile mě obklíčí, je konec!!!",
+      "new_cz": "Tahle pozice je výhodná jen proti jedné zombie. Jakmile mě obklíčí, je konec!!!",
+      "severity": "major",
+      "reason": "Slovo 'zombie' je v češtině nesklonné (tvar 'zombii' je chybný)."
+    },
+    {
+      "id": 363,
+      "speaker": "Rika",
+      "en": "\"...Keiichi... I want you to become one of us.\"",
+      "old_cz": "\"...Keiichi... chceme, aby ses stal jedním z nás, však víš.\"",
+      "new_cz": "\"...Keiichi... chci, aby ses stal jedním z nás.\"",
+      "severity": "major",
+      "reason": "Nepřirozený tik ', však víš.' kazí děsivou atmosféru a v JP/EN mluví Rika v 1. osobě jednotného čísla ('chci')."
+    },
+    {
+      "id": 373,
+      "speaker": "Vypravěč",
+      "en": "Satoko and Rika jumped on top of me and, after straddling me... they tickled me, all over my body.",
+      "old_cz": "Satoko a Rika se na mě vrhly, obkročmo si na mě sedly a pak mě důkladně... polechtaly po celém těle.",
+      "new_cz": "Satoko a Rika se na mě vrhly, obkročmo si na mě sedly a pak mě důkladně... lechtaly po celém těle.",
+      "severity": "minor",
+      "reason": "'důkladně polechtaly' si vidově odporuje ('polechtat' je chvilkové); lépe sedí nedokonavé 'lechtaly'."
+    },
+    {
+      "id": 380,
+      "speaker": "Mion",
+      "en": " There isn't much time until the bell.\"",
+      "old_cz": " Do zvonění už moc minut nezbývá.\"",
+      "new_cz": " Do zvonění už nemáme moc času.\"",
+      "severity": "minor",
+      "reason": "Opakování slovesa 'zbývá' / 'nezbývá' hned za sebou (srov. ID 379)."
+    },
+    {
+      "id": 388,
+      "speaker": "Rika",
+      "en": " ...But Keiichi is one of us now.\"",
+      "old_cz": " ...Ale teď už jsi, Keiichi, jedním z nás, však víš.\"",
+      "new_cz": " ...Ale teď už jsi jedním z nás, Keiichi.\"",
+      "severity": "major",
+      "reason": "Nepřirozený opakující se tik ', však víš.' a rozkouskovaný slovosled s vsuvkou ', Keiichi,'."
+    },
+    {
+      "id": 427,
+      "speaker": "Satoko",
+      "en": " This looks quite promising!!\"",
+      "old_cz": " To zní velice slibně!!\"",
+      "new_cz": " To vypadá velice slibně!!\"",
+      "severity": "minor",
+      "reason": "'To zní velice slibně' neodpovídá situaci (nikdo nic nenavrhoval, Keiichi právě vyslal děti); 'vypadá' sedí lépe i k EN ('looks')."
+    },
+    {
+      "id": 432,
+      "speaker": "Rika",
+      "en": "\"...I was thinking that Keiichi would have been a better nominee for the initial zombie.\"",
+      "old_cz": "\"...Říkala jsem si, že ses měl, Keiichi, radši hned sám přihlásit za první zombii, však víš.\"",
+      "new_cz": "\"...Říkala jsem si, že ses měl radši hned sám přihlásit za první zombie, Keiichi.\"",
+      "severity": "major",
+      "reason": "Chybně skloňované nesklonné slovo 'zombie' ('zombii'), nepřirozeně přilepený tik ', však víš.' a kostrbatá vsuvka ', Keiichi,'."
+    },
+    {
+      "id": 433,
+      "speaker": "Vypravěč",
+      "en": "Rika-chan's words stung a bit, but I'd let it slide for now...",
+      "old_cz": "Ta slova od Riky-chan trochu zabolela, ale pro teď jsem nad tím mávl rukou...",
+      "new_cz": "Slova Rika-chan trochu zabolela, ale prozatím jsem nad tím mávl rukou...",
+      "severity": "minor",
+      "reason": "Nekonzistentní skloňování honorifické vazby ('od Riky-chan') a anglicismus 'pro teď' ('for now') místo 'prozatím'."
+    },
+    {
+      "id": 450,
+      "speaker": "Rika",
+      "en": "\"...Let's all... be together.\"",
+      "old_cz": "\"...Budeme všichni... spolu jako kamarádi, však víš.\"",
+      "new_cz": "\"...Budeme všichni... spolu jako kamarádi.\"",
+      "severity": "major",
+      "reason": "Nepřirozeně přilepený tik ', však víš.' kazí zlověstnou atmosféru repliky."
+    },
+    {
+      "id": 490,
+      "speaker": "Rika",
+      "en": "\"...Punishment is required.\"",
+      "old_cz": "\"...Čeká tě trest, však víš.\"",
+      "new_cz": "\"...Čeká tě trest.\"",
+      "severity": "major",
+      "reason": "Nepřirozeně přilepený tik ', však víš.' oslabuje pointu."
+    },
+    {
+      "id": 522,
+      "speaker": "Keiichi",
+      "en": "\"A bit of excavating.",
+      "old_cz": "\"Jdu trochu vykopávat.",
+      "new_cz": "\"Jdu na menší vykopávky.",
+      "severity": "minor",
+      "reason": "'Jdu trochu vykopávat' bez předmětu zní kostrbatě a doslovně; 'na menší vykopávky' zní přirozeně a vtipně (JP 発掘)."
+    },
+    {
+      "id": 539,
+      "speaker": "Tomitake",
+      "en": " Was that girl an acquaintance of yours...?\"",
+      "old_cz": " Ta dívka je tvoje známá, že ano...?\"",
+      "new_cz": " Ta holka je tvoje známá, viď...?\"",
+      "severity": "minor",
+      "reason": "'Ta dívka... že ano...?' působí k neformálnímu Tomitakemu (srov. ID 533 'že jo?') příliš knižně."
+    },
+    {
+      "id": 555,
+      "speaker": "Vypravěč",
+      "en": " I'll just toss out a bunch of baloney.",
+      "old_cz": " Zkusím ho prostě nějak zamluvit.",
+      "new_cz": " Zkusím mu prostě trochu zamotat hlavu.",
+      "severity": "major",
+      "reason": "Chybná česká vazba 'zamluvit ho' (v češtině lze zamluvit 'to', nikoli osobu, pokud si ji nerezervujeme); navíc JP 'ケムに巻く' znamená zmást/oblbnout."
+    },
+    {
+      "id": 557,
+      "speaker": "Keiichi",
+      "en": "\"If you were to be killed out here, she'd probably be the one to do it.",
+      "old_cz": "\"Kdyby vás tady někdo zabil, Tomitake-sane, nejspíš to bude mít na svědomí ona.",
+      "new_cz": "\"Kdyby vás tady někdo zabil, Tomitake-san, nejspíš to bude mít na svědomí ona.",
+      "severity": "major",
+      "reason": "Oslovení s honorifikem '-san' se v 5. pádě neskloňuje na '-sane' (viz glosář: Ooishi-san, Takano-san)."
+    },
+    {
+      "id": 582,
+      "speaker": "Keiichi",
+      "en": " If we bust through this last beam, we should be able to pull him out.",
+      "old_cz": " Jakmile rozbijeme ten poslední trám, mělo by jít vytáhnout ho ven.",
+      "new_cz": " Jakmile rozbijeme ten poslední trám, měli bychom ho dokázat vytáhnout ven.",
+      "severity": "minor",
+      "reason": "Těžkopádné nahromadění infinitivů 'mělo by jít vytáhnout ho ven'."
+    },
+    {
+      "id": 602,
+      "speaker": "Vypravěč",
+      "en": "Rena had already spread out a tarp and laid down some tea and sweets.",
+      "old_cz": "Rena rozprostřela plachtu a vyskládala na ni čaj z termosky a lákavě vypadající sladkosti.",
+      "new_cz": "Rena rozprostřela plachtu a položila na ni termosku s čajem a lákavě vypadající sladkosti.",
+      "severity": "major",
+      "reason": "'vyskládala na ni čaj z termosky' vyznívá, jako by na plachtu nalila samotný čaj místo položení termosky s čajem."
+    },
+    {
+      "id": 611,
+      "speaker": "Rena",
+      "en": " It wasn't as rural as it is out here, but it was still out in the countryside.\"",
+      "old_cz": " Nebyl to sice až takový zapadákov jako tady, ale taky to byl docela venkov, asi.\"",
+      "new_cz": " Nebyl to sice až takový zapadákov jako tady, ale taky to byl vlastně docela venkov.\"",
+      "severity": "major",
+      "reason": "Nepřirozeně přilepené ', asi.' na konci oznamovací věty (v JP jen běžné かな, nikoli zdvojený tik)."
+    },
+    {
+      "id": 617,
+      "speaker": "Rena",
+      "en": "\"Why did you move here?",
+      "old_cz": "\"A proč jsi se sem přestěhoval ty, Keiichi-kun?",
+      "new_cz": "\"A proč ses sem přestěhoval ty, Keiichi-kun?",
+      "severity": "minor",
+      "reason": "V mluvené řeči mezi kamarády zní 'ses' mnohem přirozeněji než knižní 'jsi se'."
+    },
+    {
+      "id": 618,
+      "speaker": "Rena",
+      "en": " Does it have to do with your dad's work?\"",
+      "old_cz": " Souvisí to s prací tvého tatínka, asi?\"",
+      "new_cz": " Souvisí to s prací tvého tatínka?\"",
+      "severity": "major",
+      "reason": "Nepřirozeně přilepené ', asi?' na konci zjišťovací otázky (v JP jen běžné かな)."
+    },
+    {
+      "id": 627,
+      "speaker": "Vypravěč",
+      "en": "When he started, his works were displayed in an industry plaza in Tokyo, but now they're exhibited in the Makuhari Messe.",
+      "old_cz": "Ze začátku prý vystavoval v nějakém průmyslovém centru v jedné tokijské čtvrti, ale teď už prý vystavuje v Makuhari Messe.",
+      "new_cz": "Ze začátku prý vystavoval v nějakém průmyslovém centru v jedné tokijské čtvrti, ale teď už má výstavy v Makuhari Messe.",
+      "severity": "minor",
+      "reason": "Zbytečné dvojí opakování 'prý' a 'vystavoval / vystavuje' v jednom souvětí."
+    },
+    {
+      "id": 628,
+      "speaker": "Vypravěč",
+      "en": "He's determined to have them displayed in the Waterfront International Exhibition Hall.",
+      "old_cz": "A s nadšením tvrdil, že jednou by chtěl vystavovat v Mezinárodním výstavišti na nábřeží.",
+      "new_cz": "A s nadšením tvrdil, že jednou by chtěl vystavovat na Mezinárodním výstavišti na nábřeží.",
+      "severity": "minor",
+      "reason": "Se slovem 'výstaviště' se v češtině správně pojí předložka 'na' ('na výstavišti', nikoli 'v výstavišti')."
+    },
+    {
+      "id": 633,
+      "speaker": "Vypravěč",
+      "en": "Well, eventually I would. I picked myself up while giving some vague answers.",
+      "old_cz": "No, někdy příště. S touto vyhýbavou odpovědí jsem se zvedl.",
+      "new_cz": "No, někdy příště. S touhle vyhýbavou odpovědí jsem se zvedl.",
+      "severity": "minor",
+      "reason": "Knižní 'touto' zní v Keiichiho běžném vyprávění zbytečně strnule."
+    },
+    {
+      "id": 650,
+      "speaker": "Vypravěč",
+      "en": "\"The assailants butchered the victim's body with hatchets and pickaxes.\"",
+      "old_cz": "\"Pachatelé oběť brutálně rozsekali a ubili k smrti sekáčkem a krumpáčem,\"",
+      "new_cz": "\"Pachatelé oběť brutálně ubili a rozsekali sekáčkem a krumpáčem,\"",
+      "severity": "minor",
+      "reason": "Nelogické pořadí dějů ('rozsekali a ubili k smrti' — po rozsekání nelze někoho dodatečně ubíjet k smrti)."
+    },
+    {
+      "id": 653,
+      "speaker": "Vypravěč",
+      "en": "Axes and pickaxes are not meant to be swung at people, ever.",
+      "old_cz": "Sekery a krumpáče v žádném případě nejsou nástroje, kterými by se mělo máchat na lidi.",
+      "new_cz": "Sekery a krumpáče v žádném případě nejsou nástroje, kterými by se mělo útočit na lidi.",
+      "severity": "minor",
+      "reason": "Vazba 'máchat (něčím) na lidi' zní kostrbatě a neidiomaticky."
+    },
+    {
+      "id": 656,
+      "speaker": "Vypravěč",
+      "en": "It clattered down noisily, stopping at my feet.",
+      "old_cz": "S tupým zakutálením se zastavila přímo u mých nohou.",
+      "new_cz": "S tupou ránou se dokutálela přímo k mým nohám.",
+      "severity": "major",
+      "reason": "Nepřirozené spojení 's tupým zakutálením' (tupá může být rána nebo dopad, nikoli zakutálení)."
+    },
+    {
+      "id": 669,
+      "speaker": "Rena",
+      "en": "\"We just need to tape it back on and put a coat over him.",
+      "old_cz": "\"Přilepíme ji zpátky lepicí páskou a oblékneme na něj kabát.",
+      "new_cz": "\"Přilepíme ji zpátky lepicí páskou a oblékneme mu kabát.",
+      "severity": "minor",
+      "reason": "V češtině je přirozenější vazba 'obléknout někomu kabát' než 'obléknout na něj kabát'."
+    },
+    {
+      "id": 702,
+      "speaker": "Rena",
+      "en": "\"Wh... Whoa... I wonder what kind of 'repayment'?",
+      "old_cz": "\"J-jé... jaká odplata asi?",
+      "new_cz": "\"J-jé... jaká to asi bude oplátka?",
+      "severity": "major",
+      "reason": "Záměna slov 'odplata' (pomsta) a 'oplátka' (odměna za laskavost, JP 恩返し), a plynulejší slovosled navazující na ID 703."
+    },
+    {
+      "id": 708,
+      "speaker": "Vypravěč",
+      "en": "If he saw us here and took a picture... we'll need to get rid of him. (lol)",
+      "old_cz": "Kdyby nás v téhle situaci přistihl a vyfotil... nezbylo by než se ho zbavit. (haha)",
+      "new_cz": "Kdyby nás v téhle situaci přistihl a vyfotil... museli bychom se ho zbavit. (haha)",
+      "severity": "minor",
+      "reason": "Opakování 'nezbývalo než' z ID 707 a kostrbatá zvuková shoda 'nezbylo by než se ho zbavit'."
+    }
+  ]
+}

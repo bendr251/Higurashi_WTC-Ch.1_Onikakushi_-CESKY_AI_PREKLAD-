@@ -1,0 +1,24 @@
+{
+  "file": "zonik_tips_20_vm00_n01.txt",
+  "total_lines": 12,
+  "fixes": [
+    {
+      "id": 3,
+      "speaker": "Keiichi's mom",
+      "en": " There's no reason to get all the different kinds, is there!?\"",
+      "old_cz": " Přece nemusíš brát samé různé druhy, ne?!\"",
+      "new_cz": " Přece nemusíš brát každý jiný druh, ne?!\"",
+      "severity": "minor",
+      "reason": "Spojení 'samé různé druhy' zní kostrbatě; přesněji k originálu i přirozeněji zní 'každý jiný druh'."
+    },
+    {
+      "id": 11,
+      "speaker": "Vypravěč",
+      "en": "You don't have to rush me...!",
+      "old_cz": "Nemusíš na mě tak spěchat...!",
+      "new_cz": "Nemusíš mě tak popohánět...!",
+      "severity": "major",
+      "reason": "Chybná vazba 'spěchat na mě' (překladatelština z 'rush me'); v češtině se říká 'popohánět mě' / 'tlačit na mě'."
+    }
+  ]
+}

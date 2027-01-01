@@ -1,0 +1,69 @@
+{
+  "file": "onik_tips_07.txt",
+  "total_lines": 88,
+  "fixes": [
+    {
+      "id": 4,
+      "speaker": "Keiichi",
+      "en": "\"Huh?",
+      "old_cz": "\"Cože?",
+      "new_cz": "\"Hm?",
+      "severity": "minor",
+      "reason": "„Cože?“ zní příliš ostře pro klidné podivení („あれ？ / Huh?“), že tu Rena zrovna není; „Hm?“ sedí lépe."
+    },
+    {
+      "id": 20,
+      "speaker": "Vypravěč",
+      "en": "...Upon hearing it repeated, a thought came to mind.",
+      "old_cz": "...Jak to její jméno pořád dokola znělo, najednou mi vrtala hlavou jedna věc.",
+      "new_cz": "...Jak to její jméno pořád dokola znělo, najednou mi začala vrtat hlavou jedna věc.",
+      "severity": "minor",
+      "reason": "Slovo „najednou“ neladí s nedokonavým „vrtala hlavou“; „začala vrtat hlavou“ je přirozenější."
+    },
+    {
+      "id": 39,
+      "speaker": "Keiichi",
+      "en": " Let's ask her when she comes back!\"",
+      "old_cz": " Asi se jí zeptám, až se vrátí!\"",
+      "new_cz": " Zkusím se jí zeptat, až se vrátí!\"",
+      "severity": "minor",
+      "reason": "Zbytečné opakování slova „asi“ hned po předchozím fragmentu („Jak se asi jmenuje doopravdy...“)."
+    },
+    {
+      "id": 66,
+      "speaker": "Keiichi",
+      "en": "\"So I was thinking, if I had a nickname, would you call me by that?\"",
+      "old_cz": "\"Hele, tak mě napadá — kdybych si sám nahlásil přezdívku, říkali byste mi tak ode dneška?\"",
+      "new_cz": "\"Hele, tak mě napadá — kdybych si sám nahlásil přezdívku, říkaly byste mi tak ode dneška?\"",
+      "severity": "minor",
+      "reason": "Keiichi mluví ke skupině samých dívek (Mion, Satoko, Rika), takže má být ženský rod „říkaly byste“."
+    },
+    {
+      "id": 69,
+      "speaker": "Mion",
+      "en": " So what do you want to be called?\"",
+      "old_cz": " A jak chceš, abychom ti říkali?\"",
+      "new_cz": " A jak chceš, abychom ti říkaly?\"",
+      "severity": "minor",
+      "reason": "Mion mluví za sebe a ostatní dívky, takže má být ženský rod „abychom ti říkaly“."
+    },
+    {
+      "id": 97,
+      "speaker": "Satoko",
+      "en": "\"Aye aye, sir!!!\"",
+      "old_cz": "\"Rozkaz, pane, věru!!!\"",
+      "new_cz": "\"Rozkaz, jak poroučíte!!!\"",
+      "severity": "major",
+      "reason": "Nepřirozeně přilepený dovětek „, věru!!!“ na konci zvolání (navíc se „věru“ opakovalo už v ID 90); nová formulace drží Satokin afektovaný styl přirozeněji."
+    },
+    {
+      "id": 101,
+      "speaker": "Vypravěč",
+      "en": "Rena's fierce punches exploded just as soon as she had shown her seal.",
+      "old_cz": "Ve chvíli, kdy tasila svou pečeť, dopadly na nás Reniny drtivé rány.",
+      "new_cz": "Ve chvíli, kdy vytasila svou pečeť, dopadly na nás Reniny drtivé rány.",
+      "severity": "minor",
+      "reason": "Sloveso „tasit“ se pojí hlavně se zbraněmi; pro efektivní vytažení pečeti/trumfu je přirozenější „vytasila“."
+    }
+  ]
+}

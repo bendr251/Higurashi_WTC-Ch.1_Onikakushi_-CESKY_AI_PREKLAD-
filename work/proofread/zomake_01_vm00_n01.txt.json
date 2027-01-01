@@ -1,0 +1,15 @@
+{
+  "file": "zomake_01_vm00_n01.txt",
+  "total_lines": 19,
+  "fixes": [
+    {
+      "id": 15,
+      "speaker": "Rena",
+      "en": "\"In this chapter, they introduced the string of mysterious deaths that were happening in Hinamizawa recently, right?",
+      "old_cz": "\"V téhle kapitole představili sérii záhadných úmrtí, která se v posledních letech odehrála v Hinamizawě, viď?",
+      "new_cz": "\"V téhle kapitole představili sérii záhadných úmrtí, ke kterým v posledních letech došlo v Hinamizawě, viď?",
+      "severity": "minor",
+      "reason": "Nepřirozená kolokace \"úmrtí, která se odehrála\"; přirozenější je \"úmrtí, ke kterým došlo\" (a ladí s variantou vm0x)."
+    }
+  ]
+}

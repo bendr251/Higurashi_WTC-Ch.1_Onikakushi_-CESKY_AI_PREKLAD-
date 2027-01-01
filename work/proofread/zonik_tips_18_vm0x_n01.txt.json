@@ -1,0 +1,15 @@
+{
+  "file": "zonik_tips_18_vm0x_n01.txt",
+  "total_lines": 3,
+  "fixes": [
+    {
+      "id": 4,
+      "speaker": "Rena",
+      "en": "\"M-M-Mii-chan, that's a logic leap...!\"",
+      "old_cz": "\"M-M-Mii-chan, to už je moc velký skok...!\"",
+      "new_cz": "\"M-M-Mii-chan, to už je trochu moc přitažené za vlasy...!\"",
+      "severity": "major",
+      "reason": "Doslovný kalk z anglického 'logic leap' ('moc velký skok' bez kontextu v češtině nefunguje)."
+    }
+  ]
+}

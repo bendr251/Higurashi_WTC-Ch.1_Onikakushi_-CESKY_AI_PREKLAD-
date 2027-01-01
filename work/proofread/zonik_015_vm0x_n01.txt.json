@@ -1,0 +1,15 @@
+{
+  "file": "zonik_015_vm0x_n01.txt",
+  "total_lines": 9,
+  "fixes": [
+    {
+      "id": 6,
+      "speaker": "Vypravěč",
+      "en": "...Then as both of her hands met above her head... the hatchet that she held came into focus.",
+      "old_cz": "...A když se obě její ruce spojily nad hlavou... zřetelně se v nich vyrýsoval sekáček, který svírala.",
+      "new_cz": "...A když se jí obě ruce spojily nad hlavou... jasně se přede mnou vyrýsoval sekáček, který svírala.",
+      "severity": "minor",
+      "reason": "Odstranění nadbytečné vazby 'v nich ... který svírala' a plynulejší český slovosled."
+    }
+  ]
+}

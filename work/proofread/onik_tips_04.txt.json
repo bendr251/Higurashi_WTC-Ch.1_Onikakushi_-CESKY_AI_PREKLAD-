@@ -1,0 +1,15 @@
+{
+  "file": "onik_tips_04.txt",
+  "total_lines": 14,
+  "fixes": [
+    {
+      "id": 2,
+      "speaker": "Vypravěč",
+      "en": "Suspects XXXX, XXX, XXXX, XXXXX, XXXX were arrested on suspicion of murder and improper disposal of a corpse. The main offender, XXXX, has been added to wanted lists nationwide.",
+      "old_cz": "Podezřelí XXXX, XXX, XXXX, XXXXX a XXXX byli zatčeni pro podezření z vraždy a nezákonného ukrytí těla. Po hlavním pachateli XXXX bylo vyhlášeno celostátní pátrání.",
+      "new_cz": "Podezřelí XXXX, XXX, XXXX, XXXXX a XXXX byli zatčeni pro podezření z vraždy a ukrytí těla. Po hlavním pachateli XXXX bylo vyhlášeno celostátní pátrání.",
+      "severity": "minor",
+      "reason": "\"Nezákonného ukrytí těla\" je pleonasmus/kalk z EN \"improper disposal of a corpse\" – v češtině zní novinově mnohem přirozeněji prosté \"ukrytí těla\"."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "file": "zonik_002_vm0x_n01.txt",
+  "total_lines": 15,
+  "fixes": [
+    {
+      "id": 5,
+      "speaker": "Rena",
+      "en": " Ah ...um, you see!",
+      "old_cz": " Ach... no, víš!",
+      "new_cz": " Á... no, víš!",
+      "severity": "minor",
+      "reason": "Citoslovce \"Ach...\" zní v kontextu nadšeného zaváhání knižně/pateticky (JP \"あ、…あのね！\", ve vm00 přirozenější \"Á...\")."
+    },
+    {
+      "id": 10,
+      "speaker": "Keiichi",
+      "en": " ...Oh, that thing. Those statues they always have out in front of that fried chicken place...",
+      "old_cz": " ...Aha, tamto. Ty sochy, co mají vždycky před tím podnikem se smaženým kuřetem...",
+      "new_cz": " ...Aha, to myslíš ty sochy, co mají vždycky před tím podnikem se smaženým kuřetem...",
+      "severity": "minor",
+      "reason": "Doslovná překladatelština \"...Aha, tamto.\" (\"Oh, that thing.\"); plynulejší česká vazba."
+    },
+    {
+      "id": 13,
+      "speaker": "Rena",
+      "en": "\"...Yes! Colonel Randy.☆",
+      "old_cz": "\"...Ano! Plukovník Randy.☆",
+      "new_cz": "\"...Jo! Plukovník Randy.☆",
+      "severity": "minor",
+      "reason": "Formální \"Ano!\" zní u nadšené Reny v rozhovoru s Keiichim příliš strnule."
+    }
+  ]
+}

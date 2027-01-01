@@ -1,0 +1,87 @@
+{
+  "file": "onik_tips_06.txt",
+  "total_lines": 58,
+  "fixes": [
+    {
+      "id": 6,
+      "speaker": "Vypravěč",
+      "en": " but as the victim resisted by swinging around a shovel, the rest of the perpetrators armed themselves in return, and it quickly escalated to homicide.\"",
+      "old_cz": " ale když se oběť začala bránit a oháněla se lopatou, ostatní pachatelé se rovněž chopili zbraní a vše rychle přerostlo v boj na život a na smrt.\"",
+      "new_cz": " ale když se oběť začala bránit a oháněla se lopatou, pachatelé se hromadně chopili zbraní a vše rychle přerostlo v boj na život a na smrt.\"",
+      "severity": "major",
+      "reason": "Spojení „ostatní pachatelé“ hned po „oběť“ vyvolává mylný dojem, že oběť byla jedním z pachatelů (chyba přenesená z EN; v JP je prostě „pachatelé se hromadně chopili zbraní“)."
+    },
+    {
+      "id": 15,
+      "speaker": "Vypravěč",
+      "en": "The construction site had numerous places to hide the body with six people...",
+      "old_cz": "Bylo jich šest a na staveništi existovalo bezpočet způsobů, jak tělo ukrýt...",
+      "new_cz": "Bylo jich šest a na staveništi se nabízelo bezpočet způsobů, jak tělo ukrýt...",
+      "severity": "minor",
+      "reason": "Spojení „existovalo bezpočet způsobů“ zní knižně a kostrbatě; „nabízelo se bezpočet způsobů“ je přirozenější."
+    },
+    {
+      "id": 18,
+      "speaker": "Vypravěč",
+      "en": " and came up with a horrifying method to keep them from turning him in to the police...",
+      "old_cz": " a půjdou se udat, a tak vymyslel děsivý způsob, jak jim zavřít ústa...",
+      "new_cz": " a půjde se udat, a tak vymyslel děsivý způsob, jak jim zavřít ústa...",
+      "severity": "major",
+      "reason": "Neshoda mluvnického čísla s předchozím řádkem („pět mužů neunese“ je v jednotném čísle, proto musí následovat „a půjde se udat“, nikoli „a půjdou se udat“)."
+    },
+    {
+      "id": 19,
+      "speaker": "Vypravěč",
+      "en": "He devised the heinous method of splitting up the body among them and making each of them responsible for hiding a piece.",
+      "old_cz": "XX přišel s ďábelským plánem: rozčtvrtit tělo na tolik částí, kolik jich bylo, a přimět každého z nich, aby na vlastní zodpovědnost jednu ukryl.",
+      "new_cz": "XX přišel s ďábelským plánem: rozřezat tělo na tolik částí, kolik jich bylo, a přimět každého z nich, aby na vlastní zodpovědnost jednu ukryl.",
+      "severity": "minor",
+      "reason": "Sloveso „rozčtvrtit“ (na čtvrtiny) v přímém spojení s „na tolik částí, kolik jich bylo“ (šest) působí nepatřičně; „rozřezat“ odpovídá originálu i logice věty lépe."
+    },
+    {
+      "id": 24,
+      "speaker": "Vypravěč",
+      "en": "\"XX had ordered each and every one of them to dissect a piece for themselves.",
+      "old_cz": "\"XX nařídil každému z nich, aby si vlastníma rukama odřízl svou část těla.",
+      "new_cz": "\"XX nařídil každému z nich, aby vlastníma rukama odřízl jednu část mrtvoly.",
+      "severity": "major",
+      "reason": "Formulace „aby si vlastníma rukama odřízl svou část těla“ má nežádoucí význam, že si měl každý uříznout vlastní končetinu."
+    },
+    {
+      "id": 28,
+      "speaker": "Vypravěč",
+      "en": "\"The perpetrators wept and vomited as they performed the gruesome task. ",
+      "old_cz": "\"Pachatelé s pláčem a zvracením rozřezávali mrtvolu. ",
+      "new_cz": "\"Pachatelé při rozřezávání mrtvoly plakali a zvraceli. ",
+      "severity": "major",
+      "reason": "Vazba „s pláčem a zvracením“ je v češtině velmi nepřirozená."
+    },
+    {
+      "id": 32,
+      "speaker": "Vypravěč",
+      "en": "The criminals were arrested one after the other, but the de facto leader XX's whereabouts are still unknown.",
+      "old_cz": "Pachatelé byli pozatýkáni jeden po druhém, avšak po neformálním vůdci XX se jako by slehla zem.",
+      "new_cz": "Pachatelé byli pozatýkáni jeden po druhém, avšak po neformálním vůdci XX jako by se slehla zem.",
+      "severity": "major",
+      "reason": "Chybný slovosled příklonky „se“ před „jako by“; idiomatická čeština vyžaduje „jako by se slehla zem“."
+    },
+    {
+      "id": 39,
+      "speaker": "Vypravěč",
+      "en": "One cannot deny the possibility that he had expected his companions to confess to the police and used his car as a decoy.",
+      "old_cz": "Nelze vyloučit, že počítal s tím, že se jeho komplicové policii přiznají, auto použil jako léčku a uprchl docela jinam.",
+      "new_cz": "Nelze vyloučit, že počítal s tím, že se jeho komplicové policii přiznají, auto použil jen jako falešnou stopu a uprchl docela jinam.",
+      "severity": "major",
+      "reason": "Záměna slov – „léčka“ znamená past k dopadení, nikoli klamnou stopu/zástěrku (decoy) ke svedení pronásledovatelů."
+    },
+    {
+      "id": 41,
+      "speaker": "Vypravěč",
+      "en": " Since he has no car, one would expect him to have a limited area to which he could have escaped to. ",
+      "old_cz": " Jelikož je ale bez auta, existuje určitá hranice, jak daleko mohl utéct... ",
+      "new_cz": " Jelikož je ale bez auta, nemohl se dostat příliš daleko... ",
+      "severity": "minor",
+      "reason": "Vazba „existuje určitá hranice, jak daleko mohl utéct“ je zbytečně krkolomná překladatelština."
+    }
+  ]
+}

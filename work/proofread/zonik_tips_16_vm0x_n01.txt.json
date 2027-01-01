@@ -1,0 +1,42 @@
+{
+  "file": "zonik_tips_16_vm0x_n01.txt",
+  "total_lines": 38,
+  "fixes": [
+    {
+      "id": 9,
+      "speaker": "Forensic Investigator",
+      "en": " That has an opposite effect, filling the person with confidence and making them feel as though they're walking on air.",
+      "old_cz": " Ten má naopak opačný účinek — člověk je přehnaně sebevědomý, činorodý a má pocit, že mu jde všechno hladce jako po másle.",
+      "new_cz": " Ten má přesně opačný účinek — člověk je přehnaně sebevědomý, činorodý a má pocit, že mu jde všechno hladce jako po másle.",
+      "severity": "major",
+      "reason": "Tautologické a kostrbaté spojení 'naopak opačný účinek'."
+    },
+    {
+      "id": 37,
+      "speaker": "Forensic Investigator",
+      "en": "...Overdoses of drugs with a hypnotic effect are also reported to cause erratic behavior, but it's not common.\"",
+      "old_cz": "...Kromě toho byly hlášeny případy abnormálního chování při předávkování léky s hypnotickým účinkem, ale to nebývá příliš běžné.\"",
+      "new_cz": "...Kromě toho byly hlášeny případy abnormálního chování při předávkování léky s uspávacím účinkem, ale to nebývá příliš běžné.\"",
+      "severity": "minor",
+      "reason": "'léky s hypnotickým účinkem' působí na běžného čtenáře jako falešný přítel (hypnóza), v originále jde o uspávací účinek (催眠作用)."
+    },
+    {
+      "id": 45,
+      "speaker": "Forensic Investigator",
+      "en": " But they all have many characteristic symptoms of their own.",
+      "old_cz": " Ty však zpravidla provází celá řada dalších charakteristických projevů.",
+      "new_cz": " Ta však zpravidla provází celá řada dalších charakteristických projevů.",
+      "severity": "major",
+      "reason": "Chybná rodová shoda zájmena ('Ty' místo středního rodu 'Ta' odkazujícího na 'onemocnění' z předchozí věty)."
+    },
+    {
+      "id": 51,
+      "speaker": "Forensic Investigator",
+      "en": "\"Let's see... as another possibility...",
+      "old_cz": "\"Tak jinak... jako další možnost...",
+      "new_cz": "\"No, podívejme se... jako další možnost...",
+      "severity": "minor",
+      "reason": "'Tak jinak...' posouvá význam k přeformulování namísto přidání další možnosti (JP: 他には、……そうじゃな)."
+    }
+  ]
+}

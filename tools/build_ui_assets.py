@@ -14,11 +14,12 @@ import sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-WORK_ROOT = r"E:\Higurashi Překlad\Překlad"
+WORK_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UI_ORIG = os.path.join(WORK_ROOT, "work", "ui_orig")
 UI_CZ = os.path.join(WORK_ROOT, "work", "ui_cz")
 BACKUP_ASSETS = os.path.join(WORK_ROOT, "backup_original", "sharedassets0.assets")
-GAME_ASSETS = r"E:\Higurashi Překlad\Higurashi When They Cry\HigurashiEp01_Data\sharedassets0.assets"
+GAME_DIR = os.environ.get("HIGURASHI_GAME_DIR", r"E:\Higurashi Překlad\Higurashi When They Cry")
+GAME_ASSETS = os.path.join(GAME_DIR, "HigurashiEp01_Data", "sharedassets0.assets")
 
 os.makedirs(UI_CZ, exist_ok=True)
 
@@ -473,7 +474,7 @@ def build_config_bg_red():
     f_foot = ImageFont.truetype(F_ARIAL_BD, 15)
     draw.text((1012, 682), "* Některé herní prvky jsou ve vyšších rozlišeních škálovány.", font=f_foot,
               fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0, 230), anchor="rm")
-    draw.text((22, 682), "Přeložil bendr251 pomocí Gemini Neon  •  v1.3", font=f_foot,
+    draw.text((22, 682), "Přeložil bendr251 pomocí Gemini Neon  •  v1.5", font=f_foot,
               fill=(255, 235, 238, 255), stroke_width=2, stroke_fill=(0, 0, 0, 235), anchor="lm")
     im.save(os.path.join(UI_CZ, "47_configbg.png"))
 

@@ -1,0 +1,330 @@
+{
+  "file": "onik_015_03.txt",
+  "total_lines": 285,
+  "fixes": [
+    {
+      "id": 16,
+      "speaker": "Ooishi",
+      "en": " You'd hate if, at end game, someone was sitting on a tenpai on the last turn, wouldn't you?\"",
+      "old_cz": " Na konci hry by se vám přece nelíbilo naběhnout někomu, kdo potichu čeká na tenpai, že?\"",
+      "new_cz": " Na konci hry byste přece nerad naběhl někomu, kdo potichu sedí v tenpai, že?\"",
+      "severity": "major",
+      "reason": "Významová nepřesnost v mahjongové terminologii: \"čeká na tenpai\" znamená, že hráč ještě v tenpai není, zatímco v originále už v tenpai potichu čeká na výhru. Zároveň zjednodušena kostrbatá vazba \"nelíbilo naběhnout\"."
+    },
+    {
+      "id": 28,
+      "speaker": "Detective",
+      "en": " You have a call from a civilian.\"",
+      "old_cz": " Máte tu vnější linku od nějakého civilisty.\"",
+      "new_cz": " Máte tu hovor zvenku od nějakého civilisty.\"",
+      "severity": "minor",
+      "reason": "Vazba \"máte tu vnější linku od někoho\" zní kostrbatě a doslovně; \"hovor zvenku\" je v přímé řeči přirozenější."
+    },
+    {
+      "id": 48,
+      "speaker": "Vypravěč",
+      "en": "From the tone Maebara-kun's voice, I already knew he was in a predicament.",
+      "old_cz": "Podle tónu jeho hlasu jsem okamžitě poznal, že Maebara-kun je v úzkých.",
+      "new_cz": "Podle tónu hlasu jsem okamžitě poznal, že je Maebara-kun v úzkých.",
+      "severity": "minor",
+      "reason": "Nadbytečné zájmeno \"jeho\" před jménem a plynulejší český slovosled vedlejší věty."
+    },
+    {
+      "id": 58,
+      "speaker": "Vypravěč",
+      "en": "His voice was erratic over the line, he had completely lost his sense of composure.",
+      "old_cz": "Hlas v telefonu zněl zmateně, úplně ztratil rozvahu.",
+      "new_cz": "V telefonu zněl zmateně, úplně ztratil rozvahu.",
+      "severity": "minor",
+      "reason": "Původní věta působila, jako by rozvahu ztratil samotný hlas (skok v podmětu)."
+    },
+    {
+      "id": 67,
+      "speaker": "Ooishi",
+      "en": " I'll be there soon, too!\"",
+      "old_cz": " A já za vámi taky hned vyrazím!\"",
+      "new_cz": " A já tam hned vyrazím taky!\"",
+      "severity": "minor",
+      "reason": "Odstranění opakování \"hned za vámi\" těsně po předchozím řádku (ID 66)."
+    },
+    {
+      "id": 87,
+      "speaker": "Vypravěč",
+      "en": "...Maebara-kun didn't just get in trouble, get away, and then call me.",
+      "old_cz": "...Maebara-kun neutekl před nebezpečím, aby pak v bezpečí zavolal.",
+      "new_cz": "...Maebara-kun neutekl před nebezpečím, aby mi zavolal až potom.",
+      "severity": "minor",
+      "reason": "Odstranění nezamýšleného opakování kořene \"nebezpečím / v bezpečí\" a věrnější odpovídání originálu."
+    },
+    {
+      "id": 88,
+      "speaker": "Vypravěč",
+      "en": "...He was in the midst of something dangerous right now...!",
+      "old_cz": "...V ohrožení byl právě teď, v tuhle jedinou chvíli...!",
+      "new_cz": "...V ohrožení byl právě teď, v tuhle chvíli...!",
+      "severity": "minor",
+      "reason": "Slovo \"jedinou\" ve spojení \"v tuhle jedinou chvíli\" zní v daném kontextu nepřirozeně a v originále není."
+    },
+    {
+      "id": 90,
+      "speaker": "Vypravěč",
+      "en": "Maebara-kun wasn't just calling to seek help.",
+      "old_cz": "Maebara-kun nevolal jen proto, aby přivolal pomoc.",
+      "new_cz": "Maebara-kun nevolal jen proto, aby požádal o pomoc.",
+      "severity": "minor",
+      "reason": "Odstranění opakování kořene \"nevolal / přivolal\"."
+    },
+    {
+      "id": 105,
+      "speaker": "Vypravěč",
+      "en": "Five minutes was too long!",
+      "old_cz": "A navíc je pět minut moc pozdě!",
+      "new_cz": "A navíc za pět minut už bude moc pozdě!",
+      "severity": "major",
+      "reason": "Doslovný překlad z japonštiny — v češtině se neříká \"pět minut je moc pozdě\", ale \"za pět minut bude moc pozdě\"."
+    },
+    {
+      "id": 124,
+      "speaker": "Vypravěč",
+      "en": "There was something wrong with Maebara-kun...",
+      "old_cz": "S Maebara-kunem není něco v pořádku...",
+      "new_cz": "S Maebara-kunem něco není v pořádku...",
+      "severity": "minor",
+      "reason": "Přirozenější český slovosled (\"něco není v pořádku\" místo \"není něco v pořádku\")."
+    },
+    {
+      "id": 135,
+      "speaker": "Vypravěč",
+      "en": "I could hear on the other end of the line that he was having a coughing fit.",
+      "old_cz": "Na druhém konci linky jsem slyšel, jak se rozkašlal.",
+      "new_cz": "Z druhého konce linky jsem slyšel, jak se rozkašlal.",
+      "severity": "minor",
+      "reason": "Doslovná předložka z angličtiny (\"Na druhém konci linky jsem slyšel\" místo \"Z druhého konce linky\")."
+    },
+    {
+      "id": 139,
+      "speaker": "Ooishi",
+      "en": " Who is the culprit!?",
+      "old_cz": " Kdo je ten pachatel?!",
+      "new_cz": " Kdo je pachatel?!",
+      "severity": "minor",
+      "reason": "Nadbytečné ukazovací zájmeno \"ten\" (přenesený určitý člen z EN \"the culprit\"); bez něj zní otázka úderněji."
+    },
+    {
+      "id": 146,
+      "speaker": "Vypravěč",
+      "en": "I couldn't tell if that was a cough or vomiting.",
+      "old_cz": "Zasténání, u kterého jsem nedokázal poznat, jestli je to kašel, nebo zvracení.",
+      "new_cz": "Zasténání, z něhož nešlo poznat, jestli kašle, nebo zvrací.",
+      "severity": "minor",
+      "reason": "Plynulejší formulace, která se vyhýbá kostrbatému \"zasténání, jestli je to kašel, nebo zvracení\"."
+    },
+    {
+      "id": 170,
+      "speaker": "Keiichi",
+      "en": "\"I had been thinking it was strange for a while now...",
+      "old_cz": "\"Už chvíli mi přišlo, že je něco divného...",
+      "new_cz": "\"Už chvíli mi to přišlo nějaké divné...",
+      "severity": "minor",
+      "reason": "Kostrbatá vazba \"že je něco divného\" (vliv EN \"it was strange\"); \"přišlo mi to nějaké divné\" zní přirozeně hovorově."
+    },
+    {
+      "id": 198,
+      "speaker": "Ooishi",
+      "en": " You just need to turn around a bit!!",
+      "old_cz": " Stačí se jen kousek ohlédnout!!",
+      "new_cz": " Stačí se jen trochu ohlédnout!!",
+      "severity": "minor",
+      "reason": "Spojení \"kousek ohlédnout\" zní nepřirozeně; správná vazba je \"trochu ohlédnout\"."
+    },
+    {
+      "id": 232,
+      "speaker": "Vypravěč",
+      "en": " Did he use up his time...!?",
+      "old_cz": " Došly mu snad mince...?!\"",
+      "new_cz": " Došly mu snad mince...?!",
+      "severity": "major",
+      "reason": "Chybná přebytečná uvozovka na konci věty vypravěče (nejedná se o přímou řeč)."
+    },
+    {
+      "id": 235,
+      "speaker": "Ooishi",
+      "en": "\"...Ah.\"",
+      "old_cz": "\"...Ach.\"",
+      "new_cz": "\"...Á.\"",
+      "severity": "minor",
+      "reason": "\"Ach\" zní v momentě náhlého uvědomění příliš knižně/pateticky; pro Ooishiho je přirozenější krátké \"Á.\" (odpovídá JP \"あ。\")."
+    },
+    {
+      "id": 237,
+      "speaker": "Vypravěč",
+      "en": "The last thing he said came out so clearly in my mind.",
+      "old_cz": "mi jeho poslední slovo zůstalo v mysli úplně zřetelně.",
+      "new_cz": "se mi jeho poslední slovo zřetelně vybavilo v mysli.",
+      "severity": "minor",
+      "reason": "Plynulejší česká vazba (\"vybavilo v mysli\" místo kostrbatého \"zůstalo v mysli úplně zřetelně\") a přesnější k originálu."
+    },
+    {
+      "id": 271,
+      "speaker": "Vypravěč",
+      "en": "It is hard to believe that this had a connection to the struggle with the victims, and thus the reason for this remains unknown.",
+      "old_cz": "Je těžké uvěřit, že by to souviselo se zápasem s oběťmi, a důvod tak zůstává neznámý.",
+      "new_cz": "Lze jen těžko předpokládat, že by to souviselo se zápasem s oběťmi, a důvod tak zůstává neznámý.",
+      "severity": "minor",
+      "reason": "\"Je těžké uvěřit\" zní v úřední policejní zprávě příliš doslovně z angličtiny; věcnější formulace lépe drží styl dokumentu."
+    },
+    {
+      "id": 279,
+      "speaker": "Vypravěč",
+      "en": "Though the garage door was functional, it had been left open ever since the suspect moved in. The garage door was found closed.",
+      "old_cz": "Přestože garáž nebyla poničená, její vrata, která byla od nastěhování stále otevřená, byla nalezena zavřená.",
+      "new_cz": "Přestože garáž nebyla poničená, její vrata, od nastěhování stále otevřená, byla nalezena zavřená.",
+      "severity": "minor",
+      "reason": "Odstranění nadbytečného \"která byla\" v těsné kumulaci tvarů slovesa \"být\"."
+    },
+    {
+      "id": 293,
+      "speaker": "Vypravěč",
+      "en": "Separated from his group of friends. Isolation. Inexplicable behavior.",
+      "old_cz": "Odcizení od okruhu blízkých přátel. Izolace. Nevyzpytatelné chování.",
+      "new_cz": "Odcizení od okruhu blízkých přátel. Izolace. Nevysvětlitelné chování.",
+      "severity": "minor",
+      "reason": "Přesnější překlad originálu (意味不明の言動 / Inexplicable behavior) — \"nevysvětlitelné\" namísto \"nevyzpytatelné\"."
+    },
+    {
+      "id": 295,
+      "speaker": "Vypravěč",
+      "en": "The suspect was observed displaying aggressive behavior, as well as talking to himself at school. His classmates have actually heard portions of what he was saying.",
+      "old_cz": "Agresivní projevy a samomluva byly u podezřelého pozorovány i ve škole, přičemž spolužáci část z toho skutečně zaslechli.",
+      "new_cz": "Agresivní projevy a samomluva byly u podezřelého pozorovány i ve škole, přičemž část jeho slov spolužáci skutečně zaslechli.",
+      "severity": "minor",
+      "reason": "\"část z toho\" je stylově vágní a hovorové; \"část jeho slov\" lépe odpovídá kontextu i stylu zprávy."
+    },
+    {
+      "id": 297,
+      "speaker": "Vypravěč",
+      "en": "Due to these circumstances, the police have begun an investigation on the possibility that this crime was not committed on impulse, but was instead planned several days in advance.",
+      "old_cz": "Na základě těchto okolností policie zahájila vyšetřování s možností, že nešlo o impulzivní čin, nýbrž o vraždu plánovanou několik dní předem.",
+      "new_cz": "Na základě těchto okolností policie začala vyšetřovat možnost, že nešlo o impulzivní čin, nýbrž o vraždu plánovanou několik dní předem.",
+      "severity": "major",
+      "reason": "Kostrbatý anglicismus \"zahájila vyšetřování s možností, že...\"; v češtině je přirozené \"začala vyšetřovat možnost, že...\"."
+    },
+    {
+      "id": 299,
+      "speaker": "Vypravěč",
+      "en": " A note was found in the suspect's room that he had written himself.",
+      "old_cz": " Byl v pokoji podezřelého nalezen jeho vlastnoručně psaný vzkaz.",
+      "new_cz": " byl v pokoji podezřelého nalezen jeho vlastnoručně psaný vzkaz.",
+      "severity": "major",
+      "reason": "Chybné velké počáteční písmeno uprostřed věty navazující na předchozí řádek (\"Následně... byl v pokoji...\")."
+    },
+    {
+      "id": 305,
+      "speaker": "Vypravěč",
+      "en": "The police changed their line of investigation based on the possibility that the suspect was involved in some sort of incident himself.",
+      "old_cz": "Vyšetřování opět změnilo směr na základě možnosti, že sám podezřelý byl zapleten do nějakého jiného incidentu.",
+      "new_cz": "Vyšetřování opět změnilo směr s ohledem na možnost, že sám podezřelý byl zapleten do nějakého jiného incidentu.",
+      "severity": "minor",
+      "reason": "\"na základě možnosti\" zní jako doslovná překladatelština z EN (\"based on the possibility\"); \"s ohledem na možnost\" je přirozenější."
+    },
+    {
+      "id": 308,
+      "speaker": "Vypravěč",
+      "en": " With the situation unclear and no further developments, the case has been labeled as 'Unresolved.'",
+      "old_cz": " Bez jasných důkazů a jakéhokoli pokroku byl případ doslova odložen jako 'Nevyřešený'.",
+      "new_cz": " Bez jasných důkazů a jakéhokoli pokroku byl případ odložen jako 'Nevyřešený'.",
+      "severity": "minor",
+      "reason": "Slovo \"doslova\" se k úřednímu označení \"'Nevyřešený'\" nehodí (v originále patřilo k metafoře labyrintu/slepé uličky)."
+    },
+    {
+      "id": 309,
+      "speaker": "Vypravěč",
+      "en": "However... the following year,",
+      "old_cz": "Avšak... o rok později,",
+      "new_cz": "Avšak... o rok později",
+      "severity": "minor",
+      "reason": "Odstranění chybné anglické čárky za příslovečným určením času před přísudkem v následujícím řádku."
+    },
+    {
+      "id": 311,
+      "speaker": "Vypravěč",
+      "en": "The note was not written on two halves of B5 paper from two separate sheets...",
+      "old_cz": "Oněmi dvěma listy nebyly dvě poloviny ze dvou různých stránek formátu B5...",
+      "new_cz": "Ty dva listy nebyly polovinami dvou různých stránek formátu B5...",
+      "severity": "minor",
+      "reason": "Odstranění šroubovaného 7. pádu na začátku věty a trojitého opakování číslovky \"dva\"."
+    },
+    {
+      "id": 312,
+      "speaker": "Vypravěč",
+      "en": "but was originally a single sheet of B5 paper.",
+      "old_cz": "Původně šlo o jediný list papíru formátu B5, ze kterého někdo...",
+      "new_cz": "Původně šlo o jediný list papíru formátu B5.",
+      "severity": "major",
+      "reason": "Rozbitá větná stavba v rozdělených řádcích 312-314 (\"ze kterého někdo... aby..., tuto část vytrhl\"); rozdělení do dvou čistých vět podle EN."
+    },
+    {
+      "id": 313,
+      "speaker": "Vypravěč",
+      "en": "In order to erase several lines from the middle, someone had...",
+      "old_cz": "aby \"odstranil několik prostředních řádků\",",
+      "new_cz": "Aby někdo \"odstranil několik prostředních řádků\",",
+      "severity": "major",
+      "reason": "Úprava návaznosti na ID 312 a 314 pro gramaticky čistou a plynulou větu."
+    },
+    {
+      "id": 314,
+      "speaker": "Vypravěč",
+      "en": " torn them out.",
+      "old_cz": " tuto část vytrhl.",
+      "new_cz": " vytrhl je.",
+      "severity": "major",
+      "reason": "Plynulé zakončení věty navazující na ID 313 (\"odstranil několik prostředních řádků\", vytrhl je)."
+    },
+    {
+      "id": 316,
+      "speaker": "Vypravěč",
+      "en": "It is highly probable that the person who eliminated the lines in question is not the suspect.",
+      "old_cz": "Je vysoce pravděpodobné, že osoba, která dotyčné řádky odstranila, nebyla samotným podezřelým.",
+      "new_cz": "Je vysoce pravděpodobné, že dotyčné řádky odstranil někdo jiný než podezřelý.",
+      "severity": "minor",
+      "reason": "Plynulejší a přirozenější formulace namísto krkolomného \"osoba ... nebyla samotným podezřelým\"."
+    },
+    {
+      "id": 319,
+      "speaker": "Vypravěč",
+      "en": "The person who first discovered the crime was a detective rumored to have a connection with the incident: Kuraudo Ooishi.",
+      "old_cz": "Prvním, kdo jej objevil, byl detektiv dlouhodobě opředený pověstmi o napojení na tento případ: Kuraudo Ooishi.",
+      "new_cz": "Prvním, kdo vzkaz objevil, byl detektiv dlouhodobě opředený pověstmi o napojení na tento případ: Kuraudo Ooishi.",
+      "severity": "minor",
+      "reason": "Zájmeno \"jej\" mělo nejasný odkaz po předchozí větě (\"něco dalšího\"); upřesnění \"vzkaz\" odstraňuje nejednoznačnost."
+    },
+    {
+      "id": 320,
+      "speaker": "Vypravěč",
+      "en": "He underwent voluntary questioning, but denies involvement in any damages to the note.",
+      "old_cz": "Byl dobrovolně vyslechnut, ale jakýkoli podíl na poškození vzkazu popírá...",
+      "new_cz": "Podrobil se dobrovolnému výslechu, ale jakýkoli podíl na poškození vzkazu popírá...",
+      "severity": "minor",
+      "reason": "\"Byl dobrovolně vyslechnut\" je dvojznačné; \"Podrobil se dobrovolnému výslechu\" přesně vystihuje význam."
+    },
+    {
+      "id": 323,
+      "speaker": "Vypravěč",
+      "en": "I do not know why they are after my life.",
+      "old_cz": "Nevím proč ani kdo mi usiluje o život.",
+      "new_cz": "Nevím, proč ani kdo mi usiluje o život.",
+      "severity": "minor",
+      "reason": "Chybějící čárka před vedlejší větou (\"Nevím, proč...\")."
+    },
+    {
+      "id": 326,
+      "speaker": "Vypravěč",
+      "en": " There are four or five adults, maybe more.",
+      "old_cz": " A s nimi nejméně čtyři až pět dalších dospělých.",
+      "new_cz": " Kromě nich ještě nejméně čtyři až pět dospělých.",
+      "severity": "major",
+      "reason": "Významová nepřesnost: formulace \"dalších dospělých\" chybně naznačovala, že Rena a Mion jsou také dospělé."
+    }
+  ]
+}

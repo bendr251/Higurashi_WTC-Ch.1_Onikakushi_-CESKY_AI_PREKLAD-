@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\Higurashi Překlad\\Překlad\\tools\\dll_patcher\\dll_patcher.csproj": {}
+    "E:\\Higurashi Překlad\\Překlad\\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\\tools\\dll_patcher\\dll_patcher.csproj": {}
   },
   "projects": {
-    "E:\\Higurashi Překlad\\Překlad\\tools\\dll_patcher\\dll_patcher.csproj": {
+    "E:\\Higurashi Překlad\\Překlad\\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\\tools\\dll_patcher\\dll_patcher.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\Higurashi Překlad\\Překlad\\tools\\dll_patcher\\dll_patcher.csproj",
+        "projectUniqueName": "E:\\Higurashi Překlad\\Překlad\\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\\tools\\dll_patcher\\dll_patcher.csproj",
         "projectName": "dll_patcher",
-        "projectPath": "E:\\Higurashi Překlad\\Překlad\\tools\\dll_patcher\\dll_patcher.csproj",
+        "projectPath": "E:\\Higurashi Překlad\\Překlad\\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\\tools\\dll_patcher\\dll_patcher.csproj",
         "packagesPath": "C:\\Users\\bendr\\.nuget\\packages\\",
-        "outputPath": "E:\\Higurashi Překlad\\Překlad\\tools\\dll_patcher\\obj\\",
+        "outputPath": "E:\\Higurashi Překlad\\Překlad\\Higurashi When They Cry Hou - Ch.1 Onikakushi [ČESKÝ AI PŘEKLAD]\\tools\\dll_patcher\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\bendr\\AppData\\Roaming\\NuGet\\NuGet.Config",

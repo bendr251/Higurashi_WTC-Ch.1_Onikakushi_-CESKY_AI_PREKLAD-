@@ -1,0 +1,33 @@
+{
+  "file": "onik_tips_16.txt",
+  "total_lines": 30,
+  "fixes": [
+    {
+      "id": 15,
+      "speaker": "Vypravěč",
+      "en": " whereas bipolar disorder is characterized by a passive depressed state accompanied by a very active manic state.",
+      "old_cz": " zatímco u bipolární poruchy se tento negativní depresivní stav střídá s vysoce aktivním manickým stavem.",
+      "new_cz": " zatímco u bipolární poruchy se tento depresivní stav střídá s vysoce aktivním manickým stavem.",
+      "severity": "minor",
+      "reason": "Odkaz \"tento negativní depresivní stav\" se vrací ke slovu \"negativní\", které v ID 14 nezaznělo, a vedle slova \"depresivní\" působí nadbytečně."
+    },
+    {
+      "id": 17,
+      "speaker": "Ooishi",
+      "en": "\"Basically, even without a drug, one can succumb to an irregular mental state.\"",
+      "old_cz": "\"Takže člověk může upadnout do abnormálního psychického stavu i bez pomoci drog.\"",
+      "new_cz": "\"Takže člověk může upadnout do abnormálního psychického stavu i bez drog.\"",
+      "severity": "minor",
+      "reason": "Vazba \"bez pomoci drog\" zní v tomto kontextu lehce překladatelsky a nepřirozeně; \"i bez drog\" je stručnější a přirozenější."
+    },
+    {
+      "id": 21,
+      "speaker": "Forensic Investigator",
+      "en": "All that stress could have messed with his brain chemistry, he could have hit his head, and those factors combined might have caused him to mutilate himself. It's a possibility.\"",
+      "old_cz": "Extrémní vypětí mu mohlo rozházet chemii v mozku, k tomu nešťastná rána do hlavy, poškození mozku — a to všechno dohromady ho mohlo přivést až k sebepoškozování... Taková možnost tu je.\"",
+      "new_cz": "Extrémní vypětí mu mohlo rozhodit hormonální rovnováhu, k tomu nešťastná rána do hlavy a poškození mozku — a to všechno dohromady ho mohlo přivést až k sebepoškozování... Taková možnost tu je.\"",
+      "severity": "minor",
+      "reason": "Odstranění blízkého opakování slova \"mozku\" (\"chemii v mozku ... poškození mozku\"); \"hormonální rovnováha\" navíc přesně vystihuje JP originál (分泌異常)."
+    }
+  ]
+}

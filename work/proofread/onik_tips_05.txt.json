@@ -1,0 +1,60 @@
+{
+  "file": "onik_tips_05.txt",
+  "total_lines": 28,
+  "fixes": [
+    {
+      "id": 4,
+      "speaker": "Vypravěč",
+      "en": "The submerged area would include 291 houses.",
+      "old_cz": "Zatopená oblast měla zahrnovat 291 domácností.",
+      "new_cz": "Pod hladinou se mělo ocitnout 291 domácností.",
+      "severity": "minor",
+      "reason": "Odstranění opakování slov z předchozí věty (\"oblast / zatopena / zahrnovala\") a nepřesného minulého příčestí \"Zatopená oblast\" (oblast nikdy zatopena nebyla)."
+    },
+    {
+      "id": 16,
+      "speaker": "Vypravěč",
+      "en": "All the residents having homes that were to be submerged banded together, and created the Onigafuchi Guardians.",
+      "old_cz": "Všichni obyvatelé ze zatopených oblastí i okolních osad se odhodlaně semkli na obranu svého domova a založili Svaz obránců Onigafuchi.",
+      "new_cz": "Všichni obyvatelé ze zátopových oblastí i okolních osad se odhodlaně semkli na obranu svého domova a založili Svaz obránců Onigafuchi.",
+      "severity": "major",
+      "reason": "Významová nepřesnost: \"ze zatopených oblastí\" vyznívá, jako by oblasti již byly pod vodou, přestože přehrada nebyla postavena (EN \"homes that were to be submerged\", JP 水没地域 = zátopové oblasti)."
+    },
+    {
+      "id": 18,
+      "speaker": "Vypravěč",
+      "en": "The citizens sought peaceful negotiations, but the government and its puppet company XXXXX openly refused.",
+      "old_cz": "Ačkoli se občané domáhali mírového a demokratického jednání, vláda a její loutkový ředitel elektrárenské společnosti XXXXX to otevřeně odmítli.",
+      "new_cz": "Ačkoli se občané domáhali pokojného a demokratického jednání, vláda a ředitel její loutkové elektrárenské společnosti XXXXX to otevřeně odmítli.",
+      "severity": "minor",
+      "reason": "\"Mírové jednání\" v češtině evokuje válečný konflikt (pro nenásilný spor se hodí \"pokojného\"), a \"loutkový ředitel elektrárenské společnosti\" zní krkolomněji než \"ředitel její loutkové elektrárenské společnosti\"."
+    },
+    {
+      "id": 19,
+      "speaker": "Vypravěč",
+      "en": "Performing unspeakable, heinous acts, they quashed the democratic actions of the villagers.",
+      "old_cz": "Nevýslovnými, ohavnými činy pošlapali demokratické hnutí vesničanů i samotnou domovinu Hinamizawy.",
+      "new_cz": "Nevýslovnými, ohavnými činy pošlapali demokratické hnutí vesničanů i samotnou rodnou Hinamizawu.",
+      "severity": "minor",
+      "reason": "\"Domovinu Hinamizawy\" působí nepatřičně jako přivlastňovací genitiv; \"samotnou rodnou Hinamizawu\" zní přirozeně a přesně vystihuje JP 雛見沢の郷土."
+    },
+    {
+      "id": 20,
+      "speaker": "Vypravěč",
+      "en": "But the villagers did not falter. Instead, they banded together even more closely and steeled their resolve to protect their homes to the death.",
+      "old_cz": "Vesničané však nezakolísali. Naopak se semkli ještě pevněji a ještě více utužili své odhodlání bránit svůj domov až do posledního dechu.",
+      "new_cz": "Vesničané však nezakolísali. Naopak se semkli ještě pevněji a dále posílili odhodlání bránit svůj domov až do posledního dechu.",
+      "severity": "minor",
+      "reason": "Odstranění stylového opakování \"ještě... ještě\" a \"své... svůj\" v jedné větě."
+    },
+    {
+      "id": 25,
+      "speaker": "Vypravěč",
+      "en": "As long as that passion resides in the hearts of the residents, they'll be able to confront whomever next decides to sink their homes into a lake basin.",
+      "old_cz": "Dokud bude tento plamen planout v srdcích vesničanů, pohroma, která by jejich domovinu znovu potopila na dno jezera, se už nikdy nemůže opakovat.",
+      "new_cz": "Dokud bude tento plamen planout v srdcích vesničanů, hrozba, že by jejich domovina skončila na dně jezera, se už nikdy nemůže vrátit.",
+      "severity": "major",
+      "reason": "Významová chyba: původní formulace \"pohroma, která by jejich domovinu znovu potopila na dno jezera, se už nikdy nemůže opakovat\" mylně tvrdí, že vesnice už jednou zatopena byla."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "file": "zonik_005_vm0x_n01.txt",
+  "total_lines": 16,
+  "fixes": [
+    {
+      "id": 1,
+      "speaker": "Vypravěč",
+      "en": " He's even using followers on the KO'd opponent!!!",
+      "old_cz": " A dokonce má i dorážející útok na sraženého soupeře!!!",
+      "new_cz": " A dokonce má i dorážecí útok na sraženého soupeře!!!",
+      "severity": "minor",
+      "reason": "\"dorážející útok\" je nevhodný tvar příčestí; správné účelové přídavné jméno je \"dorážecí útok\"."
+    },
+    {
+      "id": 4,
+      "speaker": "Vypravěč",
+      "en": "They were all the same as Colonel Randy: stuff you'd see while walking around in town.",
+      "old_cz": "Všechny byly stejné jako plukovník Randy: věci, na které člověk narazí, když se prochází po městě.",
+      "new_cz": "Všechno to bylo stejné jako plukovník Randy: věci, na které člověk narazí, když se prochází po městě.",
+      "severity": "minor",
+      "reason": "\"Všechny byly...\" bez předchozího ženského podmětu visí ve vzduchu; neutrální \"Všechno to bylo...\" odpovídá JP それはみんな i variantě v vm00."
+    }
+  ]
+}

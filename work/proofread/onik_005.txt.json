@@ -1,0 +1,519 @@
+{
+  "file": "onik_005.txt",
+  "total_lines": 662,
+  "fixes": [
+    {
+      "id": 14,
+      "speaker": "Vypravěč",
+      "en": " rows upon rows of oddities!",
+      "old_cz": " byly naskládané řady prapodivných objektů!!",
+      "new_cz": " stály řady prapodivných objektů!!",
+      "severity": "minor",
+      "reason": "Spojení 'naskládané řady' je kostrbaté (naskládané bývají předměty, ne řady); 'stály řady' zní přirozeněji."
+    },
+    {
+      "id": 15,
+      "speaker": "Vypravěč",
+      "en": "The cake shop's mascot, Lil' Licky.",
+      "old_cz": "Figurína maskota z cukrárny, malý Mlsálek.",
+      "new_cz": "Figurína maskota z cukrárny, malého Mlsálka.",
+      "severity": "major",
+      "reason": "Pádová neshoda v přístavku: 'maskota' je v 2. pádě, takže i 'malého Mlsálka' musí být v 2. pádě."
+    },
+    {
+      "id": 65,
+      "speaker": "Vypravěč",
+      "en": "Oh, come to think of it, she did say there'd be a festival at the shrine during the next break.",
+      "old_cz": "Jo vlastně, teď si vzpomínám, že říkala, že o příštím volnu bude u svatyně slavnost.",
+      "new_cz": "Jo vlastně, teď si vzpomínám — říkala přece, že o příštím volnu bude u svatyně slavnost.",
+      "severity": "minor",
+      "reason": "Zbytečné zdvojení spojky 'že' ('vzpomínám, že říkala, že...')."
+    },
+    {
+      "id": 70,
+      "speaker": "Mion",
+      "en": "\"I guess the last part where you set things adrift in a river is similar.\"",
+      "old_cz": "\"Asi jen v tom, že se na konci něco pouští po potoce.\"",
+      "new_cz": "\"Podobné je to asi jen v tom, že se na konci něco pouští po potoce.\"",
+      "severity": "minor",
+      "reason": "Odpověď 'Asi jen v tom...' bez vyjádřeného 'podobné' působí neúplně vzhledem k předchozí otázce."
+    },
+    {
+      "id": 87,
+      "speaker": "Vypravěč",
+      "en": "Rena demonstrated for me.",
+      "old_cz": "Rena mi ochotně předvedla, jak přesně jsem se prý tvářil.",
+      "new_cz": "Rena mi ochotně předvedla, jak jsem se prý tvářil.",
+      "severity": "minor",
+      "reason": "Opakování slova 'přesně' hned po předchozí větě (ID 86) a nešikovná kombinace 'jak přesně' s částicí 'prý'."
+    },
+    {
+      "id": 108,
+      "speaker": "Keiichi",
+      "en": "\"Th-That sounds awful!",
+      "old_cz": "\"T-To nemá žádný vkus!!",
+      "new_cz": "\"T-To je naprostý nevkus!!",
+      "severity": "major",
+      "reason": "Doslovný kalk ('to nemá žádný vkus'); vkus má člověk, ne název — přirozenější je 'To je naprostý nevkus!!'."
+    },
+    {
+      "id": 112,
+      "speaker": "Vypravěč",
+      "en": "I tried to object sharply, but, since Rena looked happy about it, I decided it was pointless to fight it.",
+      "old_cz": "Chtěl jsem to okamžitě rázně smést ze stolu, ale Rena vypadala tak spokojeně, že jsem si řekl, že nemá cenu jí to vymlouvat.",
+      "new_cz": "Chtěl jsem to hned rázně smést ze stolu, ale Rena vypadala tak spokojeně, že jsem se jí to radši ani nesnažil vymlouvat.",
+      "severity": "minor",
+      "reason": "Kostrbaté zdvojení 'že jsem si řekl, že' a nakupení příslovcí 'okamžitě rázně'."
+    },
+    {
+      "id": 123,
+      "speaker": "Mion",
+      "en": " We show the full extent of the abilities that the best of the best have obtained through our daily trials and tribulations...!!\"",
+      "old_cz": " Předvedeme naplno schopnosti, které jsme my, elita z nejlepších, získali v každodenních krutých zkouškách...!!\"",
+      "new_cz": " Předvedeme naplno schopnosti, které jsme my, nejlepší z nejlepších, získali v každodenních krutých zkouškách...!!\"",
+      "severity": "minor",
+      "reason": "Spojení 'elita z nejlepších' zní nepřirozeně; ustálené české spojení je 'nejlepší z nejlepších' (odpovídá i EN 'the best of the best')."
+    },
+    {
+      "id": 138,
+      "speaker": "Mion",
+      "en": "\"Well, putting that aside for now...",
+      "old_cz": "\"No, ale nechme toho pro teď.",
+      "new_cz": "\"No, ale to teď nechme stranou.",
+      "severity": "minor",
+      "reason": "Vazba 'pro teď' je anglicismus ('for now'); přirozenější je 'to teď nechme stranou'."
+    },
+    {
+      "id": 177,
+      "speaker": "Mion",
+      "en": " You can only make a reversal with four-of-a-kind, not three.\"",
+      "old_cz": " A revoluce jde jen se čtveřicí, ani trojky nestačí tři.\"",
+      "new_cz": " A revoluce jde jen se čtveřicí, ani tři trojky nestačí.\"",
+      "severity": "major",
+      "reason": "Kostrbatá a nejasná formulace 'ani trojky nestačí tři'; přirozenější a srozumitelnější je 'ani tři trojky nestačí'."
+    },
+    {
+      "id": 191,
+      "speaker": "Mion",
+      "en": "\"About that... Why don't we all write something down on slips of paper and have the loser draw one?\"",
+      "old_cz": "\"No, o to právě jde. Co kdyby každý napsal pár nápadů na papírky a poražený si pak jeden vylosuje?\"",
+      "new_cz": "\"No, o to právě jde. Co kdyby každý napsal pár nápadů na papírky a poražený si pak jeden vylosoval?\"",
+      "severity": "minor",
+      "reason": "Neshoda slovesného způsobu v souvětí ('kdyby napsal... a vylosoval' místo oznamovacího 'vylosuje')."
+    },
+    {
+      "id": 196,
+      "speaker": "Satoko",
+      "en": " I'll write a naaasty one and have Keiichi-san draw it!\"",
+      "old_cz": " Tak to napíšu něco pořádně peprného a nechám to vytáhnout Keiichi-san!\"",
+      "new_cz": " Tak to napíšu něco pořádně peprného a nechám to vytáhnout vás, Keiichi-san!\"",
+      "severity": "major",
+      "reason": "Neskloněné 'Keiichi-san' ve 4. pádě ('nechám to vytáhnout Keiichi-san') zní negramaticky; oslovení s vykáním 'vás, Keiichi-san!' je čisté a konzistentní se stylem Satoko."
+    },
+    {
+      "id": 209,
+      "speaker": "Vypravěč",
+      "en": "...Something too intense would be like digging your own grave.",
+      "old_cz": "...Kdybych napsal něco moc extrémního, podřezal bych si pod sebou větev.",
+      "new_cz": "...Kdybych napsal něco moc extrémního, podřízl bych si pod sebou větev.",
+      "severity": "major",
+      "reason": "Chybný tvar slovesa v ustáleném frazému — správně je 'podřízl bych si pod sebou větev', nikoli 'podřezal'."
+    },
+    {
+      "id": 213,
+      "speaker": "Vypravěč",
+      "en": "Rika-chan's casual suggestion caused Mion's hand to lurch to a sudden halt.",
+      "old_cz": "Když Rika-chan pronesla tenhle nenápadný návrh, Mion se škubnutím zastavila ruku.",
+      "new_cz": "Když Rika-chan pronesla tenhle nenápadný návrh, Mion sebou trhla a ruka se jí v půli pohybu zarazila.",
+      "severity": "major",
+      "reason": "Doslovná překladatelština ('se škubnutím zastavila ruku'); přirozenější je 'sebou trhla a ruka se jí v půli pohybu zarazila'."
+    },
+    {
+      "id": 224,
+      "speaker": "Rena",
+      "en": "\"Everyone... D-Don't write penalties that are too mean, okay...?\"",
+      "old_cz": "\"Všichni... n-nepište prosím nic moc zlomyslného, jo...?\"",
+      "new_cz": "\"Prosím vás... n-nepište nic moc zlomyslného, jo...?\"",
+      "severity": "minor",
+      "reason": "Oslovení 'Všichni...' na začátku věty je nepřirozený kalk z EN/JP ('Everyone...' / 'みんな…'); 'Prosím vás...' zní v češtině přirozeně a sedí k Reninu tónu."
+    },
+    {
+      "id": 250,
+      "speaker": "Vypravěč",
+      "en": "Not needing Mion to tell them, both Rika-chan and Satoko played their cards without hesitation.",
+      "old_cz": "O Mion ani nemluvě, ale i Satoko a Rika-chan vynášely karty s ostrým instinktem a bez zaváhání.",
+      "new_cz": "O Mion ani nemluvě — i Satoko a Rika-chan vynášely karty bleskově a bez zaváhání.",
+      "severity": "minor",
+      "reason": "Spojení 'nemluvě, ale i' a 's ostrým instinktem' zní poněkud kostrbatě; pomlčka a 'bleskově' zlepšují plynulost."
+    },
+    {
+      "id": 254,
+      "speaker": "Vypravěč",
+      "en": "I was like a shark stalking its prey, just waiting for the right time to strike.",
+      "old_cz": "Jako žralok číhající na kořist jsem jen tiše čekal na správnou chvíli, kdy zatnout zuby.",
+      "new_cz": "Jako žralok číhající na kořist jsem jen tiše čekal na správnou chvíli k útoku.",
+      "severity": "major",
+      "reason": "Frazém 'zatnout zuby' znamená v češtině přemoci bolest či námahu, nikoli zaútočit nebo se zakousnout do kořisti (významová chyba)."
+    },
+    {
+      "id": 273,
+      "speaker": "Vypravěč",
+      "en": "The loser of the first round... was, of all people, Mion!",
+      "old_cz": "První kolo nečekaně prohrála... ze všech lidí zrovna Mion!",
+      "new_cz": "První kolo nečekaně prohrála... ze všech zrovna Mion!",
+      "severity": "minor",
+      "reason": "Vazba 'ze všech lidí' je doslovná překladatelština z anglického 'of all people'; přirozenější je 'ze všech zrovna Mion!'."
+    },
+    {
+      "id": 282,
+      "speaker": "Mion",
+      "en": " Who did this!?",
+      "old_cz": " Kdo tohle udělal?!",
+      "new_cz": " Kdo tohle vymyslel?!",
+      "severity": "minor",
+      "reason": "U napsaného vzkazu zní 'Kdo tohle udělal?!' jako doslovný překlad EN 'Who did this!?'; 'Kdo tohle vymyslel?!' lépe sedí i k následující větě."
+    },
+    {
+      "id": 290,
+      "speaker": "Vypravěč",
+      "en": "Rena was also surprised when she peeked at it.",
+      "old_cz": "Rena, která do papírku nakoukla, také zalapala po dechu.",
+      "new_cz": "Rena na papírek nakoukla a taky zalapala po dechu.",
+      "severity": "major",
+      "reason": "Chybná předložka 'nakouknout do papírku' (správně 'na papírek') a zbytečně knižní vztažná věta."
+    },
+    {
+      "id": 302,
+      "speaker": "Satoko",
+      "en": "\"He boasts about traveling around the world perfecting his skills when he was younger.\"",
+      "old_cz": "\"Chlubí se tím, že za mlada procestoval svět a dopiloval tajné techniky bojových umění k naprosté dokonalosti.\"",
+      "new_cz": "\"Chlubí se tím, že za mlada procestoval svět a vypiloval tajné techniky bojových umění k naprosté dokonalosti.\"",
+      "severity": "minor",
+      "reason": "V češtině se techniky 'vypilují k dokonalosti', nikoli 'dopilují'."
+    },
+    {
+      "id": 316,
+      "speaker": "Rena",
+      "en": " They say he used to hunt sea slugs just by sensing their presence.\"",
+      "old_cz": " Říkal totiž, že dokáže vycítit i mořského slimáka jen podle jeho přítomnosti.\"",
+      "new_cz": " Říkal totiž, že dokáže najít i mořského slimáka jen tím, že vycítí jeho přítomnost.\"",
+      "severity": "minor",
+      "reason": "Formulace 'vycítit ... podle jeho přítomnosti' je tautologická a mírně posouvá význam oproti JP/EN (najít ho tím, že vycítí jeho přítomnost)."
+    },
+    {
+      "id": 330,
+      "speaker": "Mion",
+      "en": "\"...Petted.",
+      "old_cz": "\"...Pohlazen.",
+      "new_cz": "\"...Pohlazeno.",
+      "severity": "minor",
+      "reason": "Tvar 'Pohlazen.' zní v češtině strojeně a nezvykle; neosobní 'Pohlazeno.' zní jako úsečné hlášení splněného úkolu mnohem přirozeněji."
+    },
+    {
+      "id": 342,
+      "speaker": "Rena",
+      "en": "\"But now!",
+      "old_cz": "\"Ale, ale!",
+      "new_cz": "\"Ale stejně!",
+      "severity": "major",
+      "reason": "Významový posun — české 'Ale, ale!' vyjadřuje udivení či ironii ('Podívejme!'), kdežto Rena se snaží zvednout náladu ('Ale stejně!' / JP 'でもでも！')."
+    },
+    {
+      "id": 375,
+      "speaker": "Satoko",
+      "en": "\"...So basically... It means that you have to use the same expressions as a maid...?\"",
+      "old_cz": "\"...To tedy znamená... že máte mluvit stejným tónem jako pokojská, nemám pravdu...?\"",
+      "new_cz": "\"...To tedy znamená... že máte mluvit stejně jako pokojská, nemám pravdu...?\"",
+      "severity": "minor",
+      "reason": "Nejde o 'tón' hlasu, ale o způsob vyjadřování (JP 口調)."
+    },
+    {
+      "id": 380,
+      "speaker": "Rena",
+      "en": "Master...\"",
+      "old_cz": "Můj pane...\"",
+      "new_cz": "můj pane...\"",
+      "severity": "minor",
+      "reason": "Fragment plynule navazuje na '...ano ...', velké 'M' je jen přenesené z EN 'Master' (v ID 386 a 392 je správně malé 'm')."
+    },
+    {
+      "id": 393,
+      "speaker": "Vypravěč",
+      "en": "The eagerness to which I was goading Rena into addressing me as Master was downright impressive, if I do say so myself.",
+      "old_cz": "Bylo mi ze mě samotného až roztomilo, jak bezostyšně jsem na Renu pořád mluvil jen proto, aby mi tak říkala.",
+      "new_cz": "Až jsem sám sobě připadal roztomilý, jak bezostyšně jsem na Renu pořád mluvil jen proto, aby mi tak říkala.",
+      "severity": "major",
+      "reason": "Tvar 'bylo mi ... roztomilo' v češtině neexistuje; gramaticky správné a vtipné je 'Až jsem sám sobě připadal roztomilý...'."
+    },
+    {
+      "id": 407,
+      "speaker": "Vypravěč",
+      "en": "I was delighted by the mysterious sense of anticipation.",
+      "old_cz": "Srdce mi radostně poskočilo zvláštním očekáváním.",
+      "new_cz": "Srdce se mi rozbušilo zvláštním očekáváním.",
+      "severity": "minor",
+      "reason": "Vazba 'radostně poskočilo zvláštním očekáváním' zní kostrbatě; 'rozbušilo zvláštním očekáváním' je plynulejší a zachovává pád pro navazující ID 408."
+    },
+    {
+      "id": 415,
+      "speaker": "Vypravěč",
+      "en": " If I didn't yell something out, I wouldn't be able to hide my shaking!",
+      "old_cz": " Kdybych na něco nezařval, nedokázal bych skrýt, jak jsem z toho vykolejený!!",
+      "new_cz": " Kdybych něco nezařval, nedokázal bych skrýt, jak jsem z toho vykolejený!!",
+      "severity": "major",
+      "reason": "Chybná předložka 'na' ('na něco nezařval' mění význam oproti 'něco nezařval' / EN 'yell something out')."
+    },
+    {
+      "id": 416,
+      "speaker": "Vypravěč",
+      "en": "Ahh, who DID write that!?",
+      "old_cz": "Ach jo, kdo TOHLE jenom napsal?!",
+      "new_cz": "Ách, kdo TOHLE jenom napsal!!",
+      "severity": "minor",
+      "reason": "'Ach jo' vyjadřuje zklamání či povzdech, zatímco Keiichi je v kontrastu k následující větě (ID 417) nadšený."
+    },
+    {
+      "id": 441,
+      "speaker": "Keiichi",
+      "en": " O-Oh...Ahahaha... ha.\"",
+      "old_cz": " C-Cože... Ahahaha... ha.\"",
+      "new_cz": " A-Aha... Ahahaha... ha.\"",
+      "severity": "major",
+      "reason": "Významový posun — JP 'な、なんだ……' (EN 'O-Oh...') vyjadřuje rozpačité ulevení či splasknutí očekávání, nikoli šokované 'Cože'."
+    },
+    {
+      "id": 456,
+      "speaker": "Vypravěč",
+      "en": "You can't fall for her trap after knowing it's a trap!",
+      "old_cz": "Nepřítel nastražil past, tak jim do ní přece neskočíš, Keiichi Maebaro!!",
+      "new_cz": "Nepřítel nastražil past, tak mu do ní přece neskočíš, Keiichi Maebaro!!",
+      "severity": "minor",
+      "reason": "Neshoda v čísle ('Nepřítel' v jednotném čísle, ale vzápětí 'jim' v množném)."
+    },
+    {
+      "id": 478,
+      "speaker": "Vypravěč",
+      "en": " The pleasure of making this brat disgrace herself!",
+      "old_cz": " Ten slastný pocit, když srazíte na kolena tuhle drzou holku!!",
+      "new_cz": " Ten slastný pocit, když tuhle drzou holku srazíš na kolena!!",
+      "severity": "minor",
+      "reason": "Vykavé 'srazíte' v Keiichiho nevázaném vnitřním monologu zní strnule; tykavé 'srazíš' je mnohem přirozenější."
+    },
+    {
+      "id": 523,
+      "speaker": "Vypravěč",
+      "en": "Mion was fanning me while wearing a school swimsuit.",
+      "old_cz": "A Mion mě ovívala vějířem ve školních plavkách.",
+      "new_cz": "A Mion ve školních plavkách mě ovívala vějířem.",
+      "severity": "minor",
+      "reason": "Nevhodný slovosled vyvolává nechtěnou dvojznačnost ('vějířem ve školních plavkách')."
+    },
+    {
+      "id": 526,
+      "speaker": "Rena",
+      "en": " ...Eeek!",
+      "old_cz": " ...Jééé!",
+      "new_cz": " ...Íík!",
+      "severity": "major",
+      "reason": "České 'Jééé!' vyjadřuje radost či nadšení, kdežto Rena v rozpacích vyjekne (JP 'きゃふ！', EN 'Eeek!')."
+    },
+    {
+      "id": 527,
+      "speaker": "Rena",
+      "en": " Please refrain from moving your head around so much...\"",
+      "old_cz": " Prosím, nevrťte se mi tou hlavou tolik...\"",
+      "new_cz": " Prosím, nehýbejte tou hlavou tolik...\"",
+      "severity": "major",
+      "reason": "Negramatická zvratná vazba 'nevrťte se mi tou hlavou'; 'nehýbejte tou hlavou tolik' je gramaticky správné a přirozené."
+    },
+    {
+      "id": 534,
+      "speaker": "Keiichi",
+      "en": "\"I'm saddened by the thought of a man having no end to his desires.\"",
+      "old_cz": "\"Zrovna jsem smutnil nad tím, proč lidské touhy neznají mezí.\"",
+      "new_cz": "\"Zrovna jsem zarmouceně přemítal, proč lidské touhy neznají mezí.\"",
+      "severity": "minor",
+      "reason": "Vazba 'smutnit nad tím, proč...' je kostrbatá; 'zarmouceně přemítal, proč...' zní přirozeněji a podtrhuje Keiichiho hraně filozofický tón."
+    },
+    {
+      "id": 545,
+      "speaker": "Rena",
+      "en": "\"Eeeek!",
+      "old_cz": "\"Jééé!",
+      "new_cz": "\"Ííík!",
+      "severity": "major",
+      "reason": "Stejně jako v ID 526: 'Jééé!' vyjadřuje radost místo rozpačitého vyjeknutí (JP 'きゃふ！', EN 'Eeeek!')."
+    },
+    {
+      "id": 546,
+      "speaker": "Rena",
+      "en": " Master... please refrain from moving your head around",
+      "old_cz": " Můj pane... prosím, nevrťte se tou hlavou tolik",
+      "new_cz": " Můj pane... prosím, nehýbejte tou hlavou tolik",
+      "severity": "major",
+      "reason": "Negramatická zvratná vazba 'nevrťte se tou hlavou' (stejně jako v ID 527)."
+    },
+    {
+      "id": 548,
+      "speaker": "Rena",
+      "en": " Eeek!",
+      "old_cz": " Jééé...!\"",
+      "new_cz": " Íík...!\"",
+      "severity": "major",
+      "reason": "Stejně jako v ID 526 a 545: 'Jééé!' vyjadřuje radost místo rozpačitého vyjeknutí."
+    },
+    {
+      "id": 605,
+      "speaker": "Vypravěč",
+      "en": "As Rika-chan mimicked a cat, teary-eyed, rings of smoke",
+      "old_cz": "Když Rika-chan se slzami v očích zamňoukala, z obou uší Reny",
+      "new_cz": "Když Rika-chan se slzami v očích zamňoukala, z obou Reniných uší",
+      "severity": "minor",
+      "reason": "Přivlastňovací tvar 'z obou Reniných uší' zní v češtině přirozeněji než 'z obou uší Reny'."
+    },
+    {
+      "id": 617,
+      "speaker": "Vypravěč",
+      "en": "They thought that Rena in 'Kyute Mode' would be able to defeat me!",
+      "old_cz": "Takže si myslí, že mě porazí Rena v jejím 'roztomiloučkém režimu'!",
+      "new_cz": "Takže si myslí, že mě porazí Rena v tom svém 'roztomiloučkém režimu'!",
+      "severity": "major",
+      "reason": "Chyba ve zvratném přivlastňovacím zájmenu ('v jejím' místo 'v tom svém', protože jde o samotnou Renu)."
+    },
+    {
+      "id": 626,
+      "speaker": "Vypravěč",
+      "en": "The 52 cards danced and flowed freely between Rena's hands like the machinations of a master magician.",
+      "old_cz": "Padesát dva karet se vlnilo a tančilo mezi rukama Reny, jako by s nimi kouzlil ten největší mistr iluzionista!!!",
+      "new_cz": "Padesát dva karet se vlnilo a tančilo mezi Reninýma rukama, jako by s nimi kouzlil ten největší mistr iluzionista!!!",
+      "severity": "minor",
+      "reason": "Přivlastňovací tvar 'mezi Reninýma rukama' zní v češtině přirozeněji než 'mezi rukama Reny'."
+    },
+    {
+      "id": 627,
+      "speaker": "Vypravěč",
+      "en": "In the middle of those flowing cards was Rena's ecstatic expression, her head bobbing around...!!",
+      "old_cz": "Uprostřed toho víru karet se Rena v naprostém vytržení kývala hlavou ze strany na stranu...!!",
+      "new_cz": "Uprostřed toho víru karet Rena v naprostém vytržení kývala hlavou ze strany na stranu...!!",
+      "severity": "major",
+      "reason": "Negramatické přebytečné zvratné 'se' u vazby 'kývala hlavou'."
+    },
+    {
+      "id": 639,
+      "speaker": "Keiichi",
+      "en": "\"Phew... I've got no regrets... God... thank you for letting me dream a little.\"",
+      "old_cz": "\"Chjo... nelituju ničeho... Bože... díky aspoň za ten krátký sen.\"",
+      "new_cz": "\"Heh... ničeho nelituju... Bože... díky aspoň za ten krátký sen.\"",
+      "severity": "minor",
+      "reason": "'Chjo...' zní ufnukaně místo Keiichiho frajerského povzdechu (JP 'ふっ……'); slovosled 'ničeho nelituju' zní přirozeněji."
+    },
+    {
+      "id": 689,
+      "speaker": "Vypravěč",
+      "en": "...Actually, me trying to escape reality as fast as humanly possible was pretty adorable, if I did say so myself.",
+      "old_cz": "......Vlastně mi ze mě samotného bylo až roztomilo, jak zoufale jsem se snažil utéct před realitou...",
+      "new_cz": "......Vlastně jsem až sám sobě připadal roztomilý, jak zoufale jsem se snažil utéct před realitou...",
+      "severity": "major",
+      "reason": "Tvar 'bylo mi ... roztomilo' v češtině neexistuje (stejná chyba jako v ID 393); správně a přirozeně je 'jsem až sám sobě připadal roztomilý'."
+    },
+    {
+      "id": 698,
+      "speaker": "Mion",
+      "en": " I'm not that in shape, so I think even Kei-chan can fit into it!!\"",
+      "old_cz": " Já nemám zrovna postavu samou křivku, takže se do nich podle mě vleze i Kei-chan!!\"",
+      "new_cz": " Já nemám zrovna bůhvíjakou postavu, takže se do nich podle mě vleze i Kei-chan!!\"",
+      "severity": "minor",
+      "reason": "Formulace 'postavu samou křivku' zní nepřirozeně; 'nemám zrovna bůhvíjakou postavu' zní přirozeněji a odpovídá JP originálu."
+    },
+    {
+      "id": 699,
+      "speaker": "Vypravěč",
+      "en": "The executioners surrounded me, wagging their fingers.",
+      "old_cz": "Popravčí mě obstoupily a hladově kolem mě mihotaly prsty.",
+      "new_cz": "Popravčí mě obstoupily a hladově kolem mě kmitaly prsty.",
+      "severity": "major",
+      "reason": "Sloveso 'mihotat' (třpytit se, poblikávat) je zde významově chybné; přirozený výraz je 'kmitaly prsty'."
+    },
+    {
+      "id": 736,
+      "speaker": "Vypravěč",
+      "en": "We'll call it \"Uncanny Valley Camouflage,\" if you will.",
+      "old_cz": "Jinými slovy, přesně v tom spočívá samotná podstata mimiker a kamufláže.",
+      "new_cz": "Jinými slovy, přesně v tom spočívá samotná podstata mimikry a kamufláže.",
+      "severity": "minor",
+      "reason": "Slovo 'mimikry' je v češtině standardně nesklonné ('podstata mimikry', nikoli 'mimiker')."
+    },
+    {
+      "id": 773,
+      "speaker": "Tomitake",
+      "en": " So...\"",
+      "old_cz": " ...A tak,\"",
+      "new_cz": " ...A jinak...\"",
+      "severity": "major",
+      "reason": "'...A tak,' v češtině nefunguje jako přechod k novému tématu (JP '……で、', EN 'So...'); '...A jinak...' plynule navazuje na následné zašeptání."
+    },
+    {
+      "id": 814,
+      "speaker": "Tomitake",
+      "en": "\"Now then. I'll see you both at the festival.\"",
+      "old_cz": "\"Tak se mějte oba. Uvidíme se na slavnosti.\"",
+      "new_cz": "\"Tak se oba mějte. Uvidíme se na slavnosti.\"",
+      "severity": "minor",
+      "reason": "Přirozenější český slovosled ('Tak se oba mějte.' místo 'Tak se mějte oba.')."
+    },
+    {
+      "id": 830,
+      "speaker": "Mion",
+      "en": "He says he's taking pictures of the seasonal scenery and wild birds. But well, those photos really are nothing to phone home about!\"",
+      "old_cz": "Prý fotí zdejší krajinu v různých ročních obdobích a divoké ptáky. Ale no, asi to stejně nejsou žádné zázraky!\"",
+      "new_cz": "Prý fotí zdejší krajinu v různých ročních obdobích a divoké ptáky. No, asi to stejně nejsou žádné zázraky!\"",
+      "severity": "minor",
+      "reason": "Začátek 'Ale no,' je doslovný kalk anglického 'But well,'; v češtině zní mnohem přirozeněji prosté 'No,'."
+    },
+    {
+      "id": 842,
+      "speaker": "Mion",
+      "en": "\"Oh? You too?",
+      "old_cz": "\"Heh? Tak ty si to myslíš taky?",
+      "new_cz": "\"Fakt? Tak ty si to myslíš taky?",
+      "severity": "minor",
+      "reason": "Citoslovce 'Heh?' v češtině nefunguje jako překvapená otázka (JP 'へぇ？', EN 'Oh?'); pro Mion je mnohem přirozenější 'Fakt?'."
+    },
+    {
+      "id": 851,
+      "speaker": "Vypravěč",
+      "en": "It felt like all apprehensions I had about Tomitake-san disappeared, lifting a burden off my shoulders.",
+      "old_cz": "Jakmile ty moje zbytečné obavy kolem Tomitake-sana opadly, z ramen mi rázem spadl těžký kámen.",
+      "new_cz": "Jakmile ty moje zbytečné obavy kolem Tomitake-sana opadly, z ramen mi rázem spadlo těžké břemeno.",
+      "severity": "major",
+      "reason": "Smíšení dvou českých frazémů ('kámen ze srdce' + 'břemeno z ramen'); idiomaticky správně je 'z ramen mi rázem spadlo těžké břemeno'."
+    },
+    {
+      "id": 860,
+      "speaker": "Keiichi",
+      "en": "\"It's just that...",
+      "old_cz": "\"Jen že zpěv higurashi...",
+      "new_cz": "\"Prostě ten zpěv higurashi...",
+      "severity": "minor",
+      "reason": "Začátek 'Jen že' vypadá na první pohled jako překlep za 'Jenže' a zadrhává přechod k následujícímu řádku."
+    },
+    {
+      "id": 867,
+      "speaker": "Keiichi",
+      "en": " I bet she's getting her fill of Rika-chan by now.\"",
+      "old_cz": " Už se asi s Rika-chan pomazlila do sytosti.\"",
+      "new_cz": " Už se s Rika-chan nejspíš pomazlila dosyta.\"",
+      "severity": "minor",
+      "reason": "Opakování slova 'asi' hned po předchozím řádku (ID 866) a mírně knižní 'do sytosti' místo přirozenějšího 'dosyta'."
+    },
+    {
+      "id": 871,
+      "speaker": "Keiichi",
+      "en": "\"It'd be great if she's able to take her home.\"",
+      "old_cz": "\"Snad se jí ji podaří odnést domů.\"",
+      "new_cz": "\"Snad se jí podaří odnést si ji domů.\"",
+      "severity": "minor",
+      "reason": "Sled zájmen 'jí ji' vedle sebe se čte kostrbatě; 'podaří odnést si ji domů' zní plynuleji a přirozeněji."
+    }
+  ]
+}

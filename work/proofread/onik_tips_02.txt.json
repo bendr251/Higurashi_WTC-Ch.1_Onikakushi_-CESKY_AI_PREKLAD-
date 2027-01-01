@@ -1,0 +1,69 @@
+{
+  "file": "onik_tips_02.txt",
+  "total_lines": 53,
+  "fixes": [
+    {
+      "id": 2,
+      "speaker": "Vypravěč",
+      "en": "I could hear the higurashi outside chirping \"miii miii,\" and at night, there are mosquitos.",
+      "old_cz": "Venku už hlasitě cvrkají cikády a v noci vylézají dokonce i komáři.",
+      "new_cz": "Venku už hlasitě cvrkají cikády a v noci se objevují dokonce i komáři.",
+      "severity": "minor",
+      "reason": "Sloveso \"vylézají\" se pro létající komáry nehodí, \"objevují\" zní přirozeněji a odpovídá JP (出る)."
+    },
+    {
+      "id": 7,
+      "speaker": "Vypravěč",
+      "en": "Satoko was flapping her skirt languidly.",
+      "old_cz": "Satoko se malátně ovívala sukní.",
+      "new_cz": "Satoko se malátně ovívá sukní.",
+      "severity": "minor",
+      "reason": "Nesoulad slovesného času – okolní vyprávění (ID 0–4, 8–9, 13) i JP (させている) jsou v přítomném čase."
+    },
+    {
+      "id": 11,
+      "speaker": "Satoko",
+      "en": "\"Keiichi does seem quite cool with just a single button-up shirt...",
+      "old_cz": "\"Keiichi v jediné košili vypadá, že mu vůbec není horko...",
+      "new_cz": "\"Keiichi jen v samotné košili vypadá, že je mu krásně chladno...",
+      "severity": "major",
+      "reason": "\"V jediné košili\" je doslovný překlad EN \"single shirt\" a česky zní, jako by Keiichi vlastnil jen jednu košili; \"jen v samotné košili\" vystihuje JP ワイシャツ１枚."
+    },
+    {
+      "id": 12,
+      "speaker": "Satoko",
+      "en": " I'm so jealous.\"",
+      "old_cz": " Tolik mu závidím.\"",
+      "new_cz": " Tolik mu to závidím.\"",
+      "severity": "minor",
+      "reason": "Bez zájmena \"to\" zní \"Tolik mu závidím\" po předchozí větě lehce neúplně a překladatelsky."
+    },
+    {
+      "id": 24,
+      "speaker": "Rena",
+      "en": "\"But Satoko-chan, your summer clothes are so cute, being a one piece and all!",
+      "old_cz": "\"Ale Satoko-chan, ty tvoje letní šaty jsou vcelku a jsou děsně roztomilé!",
+      "new_cz": "\"Ale Satoko-chan, ty máš na léto šaty a jsou děsně roztomilé!",
+      "severity": "major",
+      "reason": "\"Šaty jsou vcelku\" je nepřirozený kalk z EN \"one piece\" (šaty v češtině už samy o sobě označují jednodílný oděv a \"vcelku\" evokuje, že nejsou roztrhané)."
+    },
+    {
+      "id": 27,
+      "speaker": "Satoko",
+      "en": "\"This is actually quite stuffy, you know.",
+      "old_cz": "\"V těchto šatech je ale pěkné dusno, víte?",
+      "new_cz": "\"Tyto šaty jsou ale dost neprodyšné, víte?",
+      "severity": "minor",
+      "reason": "O oblečení se česky neříká, že je v něm \"dusno\" (to se používá pro vzduch/místnost); \"neprodyšné\" dobře vystihuje JP 蒸す i Satoko mluvu a kontrastuje se \"vzdušnější\" v dalším řádku."
+    },
+    {
+      "id": 28,
+      "speaker": "Satoko",
+      "en": " I do believe what you're wearing would feel much cooler.\"",
+      "old_cz": " To vaše musí být rozhodně mnohem vzdušnější, Rena-san.\"",
+      "new_cz": " To vaše oblečení musí být rozhodně mnohem vzdušnější, Rena-san.\"",
+      "severity": "major",
+      "reason": "Po zmínce o \"šatech\" (pomnožné) v ID 27 nemá samotné \"To vaše\" (střední rod) jasnou gramatickou návaznost."
+    }
+  ]
+}

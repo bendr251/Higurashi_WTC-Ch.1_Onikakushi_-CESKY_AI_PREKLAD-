@@ -1,0 +1,636 @@
+{
+  "file": "onik_010.txt",
+  "total_lines": 656,
+  "fixes": [
+    {
+      "id": 2,
+      "speaker": "Mion",
+      "en": " Nice job yesterday, Kei-chan!\"",
+      "old_cz": " Včera skvělá práce, Kei-chan!\"",
+      "new_cz": " Skvělá práce včera, Kei-chan!\"",
+      "severity": "minor",
+      "reason": "Přirozenější český slovosled u neslovesné pochvaly (místo kostrbatého \"Včera skvělá práce\")."
+    },
+    {
+      "id": 7,
+      "speaker": "Rena",
+      "en": "\"Oh, that's right. Keiichi-kun, thank you very much!",
+      "old_cz": "\"Aha, vlastně, Keiichi-kun, moc ti děkuju!",
+      "new_cz": "\"Jo vlastně, Keiichi-kun, moc ti děkuju!",
+      "severity": "major",
+      "reason": "Chybné \"Aha, vlastně\" (překladatelština z EN \"Oh, that's right\") — \"aha\" vyjadřuje pochopení, ne vzpomenutí si."
+    },
+    {
+      "id": 16,
+      "speaker": "Vypravěč",
+      "en": "And unfortunately, my foot stepped right into it.",
+      "old_cz": "A moje noha do něj zrovna nemilosrdně šlápla.",
+      "new_cz": "A moje noha do něj bohužel rovnou šlápla.",
+      "severity": "major",
+      "reason": "\"Moje noha do něj zrovna nemilosrdně šlápla\" zní významově podivně, jako by noha jednala bezcitně."
+    },
+    {
+      "id": 45,
+      "speaker": "Vypravěč",
+      "en": "...Actually, I had a feeling that the only thing we did was run around the festival and cause a ruckus...",
+      "old_cz": "...Popravdě řečeno mám spíš pocit, že jediné, co jsme na slavnosti dělali, bylo lítat kolem a dělat povyk...",
+      "new_cz": "...Popravdě řečeno mám spíš pocit, že jsme na slavnosti akorát pobíhali kolem a dělali povyk...",
+      "severity": "minor",
+      "reason": "Odstranění opakování \"dělali / dělat\" a kostrbaté vazby \"jediné, co jsme dělali, bylo lítat kolem\"."
+    },
+    {
+      "id": 47,
+      "speaker": "Chie",
+      "en": "\"Okay then. This time of year, you might see some people here from out of town doing interviews about the festival for magazines.\"",
+      "old_cz": "\"Nuže, v tomto ročním období sem občas přijíždějí lidé z daleka, aby dělali rozhovory o slavnosti pro různé časopisy.\"",
+      "new_cz": "\"Tak tedy, v tomto ročním období sem občas přijíždějí lidé z daleka, aby dělali rozhovory o slavnosti pro různé časopisy.\"",
+      "severity": "minor",
+      "reason": "Knižní a archaické \"Nuže\" nesedí k hlasu Chie-sensei (působí spíše jako Satoko)."
+    },
+    {
+      "id": 58,
+      "speaker": "Vypravěč",
+      "en": "And now, I was one of ones who needed to keep their mouths shut.",
+      "old_cz": "A tentokrát už patřím mezi ty, co mají držet jazyk za zuby, i já.",
+      "new_cz": "A tentokrát už i já patřím mezi ty, co mají držet jazyk za zuby.",
+      "severity": "minor",
+      "reason": "Plynulejší český slovosled bez zbytečně odtrženého \", i já\" na samém konci věty."
+    },
+    {
+      "id": 66,
+      "speaker": "Keiichi",
+      "en": "\"Oh! A game from overseas!",
+      "old_cz": "\"Ó! Nějaká zahraniční hra!",
+      "new_cz": "\"Oho! Nějaká zahraniční hra!",
+      "severity": "minor",
+      "reason": "Přirozenější klukovské citoslovce než divadelní \"Ó!\"."
+    },
+    {
+      "id": 69,
+      "speaker": "Satoko",
+      "en": "\"The instructions are in English.",
+      "old_cz": "\"Návod je sice v angličtině,",
+      "new_cz": "\"Návod je sice v angličtině.",
+      "severity": "minor",
+      "reason": "Odstranění podivné interpunkce \", ...\" na přechodu rozdělené repliky (návaznost na ID 70)."
+    },
+    {
+      "id": 70,
+      "speaker": "Satoko",
+      "en": " ...But the rules don't seem that hard!\"",
+      "old_cz": " ...pravidla ale nejsou nikterak složitá!\"",
+      "new_cz": " ...Pravidla ale nejsou nikterak složitá!\"",
+      "severity": "minor",
+      "reason": "Velké písmeno po tečce z ID 69 pro čistou návaznost rozdělené věty."
+    },
+    {
+      "id": 82,
+      "speaker": "Keiichi",
+      "en": "\"There are plenty of different weapons, too!",
+      "old_cz": "\"A karet zbraní je tu taky spousta různých druhů!",
+      "new_cz": "\"A karet se zbraněmi je tu taky spousta!",
+      "severity": "minor",
+      "reason": "Plynulejší formulace bez neobratného spojení \"karet zbraní\" a nadbytečného \"spousta různých druhů\"."
+    },
+    {
+      "id": 92,
+      "speaker": "Mion",
+      "en": " We ask each other about the cards and figure out the right ones!\"",
+      "old_cz": " Pak se navzájem vyptáváme na karty v ruce a snažíme se odhalit, které jsou ty vytažené správné!\"",
+      "new_cz": " Pak se navzájem vyptáváme na karty v ruce a snažíme se odhalit, které karty byly vytažené jako správné!\"",
+      "severity": "major",
+      "reason": "Kostrbatá doslovná vazba \"které jsou ty vytažené správné!\" opravena na přirozenou češtinu."
+    },
+    {
+      "id": 100,
+      "speaker": "Mion",
+      "en": " Since the game ends even if no one gets it right, all the cards are gathered up and redistributed!\"",
+      "old_cz": " Ať už to vyjde nebo ne, hra tím končí, takže se karty zase sesbírají a rozdají nanovo!\"",
+      "new_cz": " Ať už to trefíš, nebo ne, hra tím končí, takže se karty zase sesbírají a rozdají nanovo!\"",
+      "severity": "minor",
+      "reason": "Doplněna chybějící čárka v dvojčlenném spojení \"ať už ..., nebo ...\" a výstižnější sloveso \"trefíš\"."
+    },
+    {
+      "id": 105,
+      "speaker": "Rika",
+      "en": "\"You'll get confused if you don't take notes.\"",
+      "old_cz": "\"Bez dělání poznámek se v tom člověk zamotá, však víš.\"",
+      "new_cz": "\"Bez poznámek se v tom člověk hned zamotá, však víš.\"",
+      "severity": "minor",
+      "reason": "Odstranění těžkopádného podstatného jména slovesného \"Bez dělání poznámek\"."
+    },
+    {
+      "id": 113,
+      "speaker": "Mion",
+      "en": " You'll be asked to rush out and buy stuff for everyone!\"",
+      "old_cz": " Ostatní ti zadají pochůzky a ty poběžíš všechno nakoupit!\"",
+      "new_cz": " Ostatní si řeknou, co chtějí, a ty jim to poběžíš nakoupit!\"",
+      "severity": "minor",
+      "reason": "Spojení \"zadají pochůzky\" zní v češtině nepřirozeně; upraveno na svižný hovorový projev Mion."
+    },
+    {
+      "id": 115,
+      "speaker": "Rena",
+      "en": "\"So just being asked to go buy stuff like drinks and candy, I guess.\"",
+      "old_cz": "\"Takže prostě půjde koupit věci jako pití a sladkosti, že?\"",
+      "new_cz": "\"Takže tě prostě pošlou koupit třeba pití a sladkosti, že?\"",
+      "severity": "major",
+      "reason": "V původním textu náhle chyběl podmět ve 3. osobě (\"půjde koupit\") hned po Mionině 2. osobě (\"ty poběžíš\"); zároveň odstraněno doslovné \"věci jako\"."
+    },
+    {
+      "id": 118,
+      "speaker": "Vypravěč",
+      "en": "...I wonder... Is it really?",
+      "old_cz": "...Ale je tomu... opravdu tak...?",
+      "new_cz": "...Ale je to... opravdu tak...?",
+      "severity": "minor",
+      "reason": "Knižní \"je tomu\" nahrazeno přirozenějším \"je to\" v Keiichiho vnitřním monologu."
+    },
+    {
+      "id": 124,
+      "speaker": "Vypravěč",
+      "en": "I'm betting Mion would send out whoever loses to buy stuff like \"hemorrhoid cream\" or \"Happy family planning manual\" or other crazy stuff!!",
+      "old_cz": "Jak znám Mion, poraženého zaručeně pošle koupit něco jako \"mast na hemeroidy\" nebo \"příručku šťastného plánování rodiny\" či jiné šílenosti!!",
+      "new_cz": "Jak znám Mion, poraženého zaručeně pošle koupit něco jako \"mast na hemoroidy\", \"příručku šťastného plánování rodiny\" a podobné šílenosti!!",
+      "severity": "minor",
+      "reason": "Spisovná podoba \"hemoroidy\" a náhrada knižního \"či\" v Keiichiho hovorovém stylu."
+    },
+    {
+      "id": 140,
+      "speaker": "Rika",
+      "en": "\"...I have one.\"",
+      "old_cz": "\"...Já taky jednu mám.\"",
+      "new_cz": "\"...Já taky nějakou mám.\"",
+      "severity": "minor",
+      "reason": "\"Jednu mám\" může zbytečně naznačovat přesný počet karet, což je v rozporu s pointou pravidel v ID 152."
+    },
+    {
+      "id": 151,
+      "speaker": "Vypravěč",
+      "en": " So it means... out of \"Rena,\" \"Axe,\" and \"Lounge,\" one of them is correct and is part of the crime!?",
+      "old_cz": " To znamená... že z karet \"Rena\", \"Sekera\" a \"Salonek\" je jedna správná a patří k zločinu?!",
+      "new_cz": " To znamená... že z karet \"Rena\", \"Sekera\" a \"Salonek\" je jedna správná a patří ke zločinu?!",
+      "severity": "major",
+      "reason": "Chybná nevokalizovaná předložka \"k zločinu\" -> správně \"ke zločinu\"."
+    },
+    {
+      "id": 152,
+      "speaker": "Vypravěč",
+      "en": "No, wait. Even if they say they have one, they don't have to say how many!",
+      "old_cz": "Ne, počkat. I když řeknou, že nějakou mají, neříkají kolik!",
+      "new_cz": "Ne, počkat. I když řeknou, že nějakou mají, neříkají, kolik!",
+      "severity": "minor",
+      "reason": "Doplněna chybějící čárka před vedlejší větou (\"neříkají, kolik\")."
+    },
+    {
+      "id": 176,
+      "speaker": "Satoko",
+      "en": " I couldn't tell whether it was 'Poison' or a 'Pistol'~!!\"",
+      "old_cz": " Nedokázala jsem rozlišit, zda to byl 'Jed', či 'Pistole'~!!\"",
+      "new_cz": " Nedokázala jsem určit, zda to byl 'Jed', či 'Pistole'~!!\"",
+      "severity": "minor",
+      "reason": "Sloveso \"rozlišit\" se sem nehodí (šlo o vydedukování, ne o vizuální rozlišení); \"určit\" je přesnější a sedí k Satoko."
+    },
+    {
+      "id": 203,
+      "speaker": "Satoko",
+      "en": " I shall give you quite the thrashing!\"",
+      "old_cz": " Důkladně vás rozdrtím na padrť!\"",
+      "new_cz": " Nemilosrdně vás rozdrtím na padrť!\"",
+      "severity": "minor",
+      "reason": "Spojení \"Důkladně rozdrtím na padrť\" je stylisticky neobratné; \"Nemilosrdně\" zní mnohem přirozeněji."
+    },
+    {
+      "id": 204,
+      "speaker": "Vypravěč",
+      "en": "After that, I managed to somewhat grasp the trick behind the game, but I was still always a step or two behind.",
+      "old_cz": "Potom jsem sice jakž takž pochopil, jak na tu hru vyzrát, ale ať jsem dělal cokoliv, vždycky jsem byl o pár tahů pozadu.",
+      "new_cz": "Potom jsem sice hře jakž takž přišel na kloub, ale ať jsem dělal cokoliv, vždycky jsem byl o pár tahů pozadu.",
+      "severity": "minor",
+      "reason": "\"Jak na tu hru vyzrát\" zní, jako by hru dokázal přelstít, což k následnému zaostávání nesedí; \"přišel na kloub\" lépe odpovídá originálu."
+    },
+    {
+      "id": 208,
+      "speaker": "Vypravěč",
+      "en": "I tossed out the simple concept of deduction and switched over to the thought process needed to win...",
+      "old_cz": "Zavrhl jsem úzkoprsé uvažování o dedukci a přepnul na klubové myšlení zaměřené čistě na vítězství...",
+      "new_cz": "Zavrhl jsem omezené deduktivní uvažování a přepnul na klubové myšlení zaměřené čistě na vítězství...",
+      "severity": "major",
+      "reason": "Významová nepřesnost a kostrbatost: \"úzkoprsé uvažování o dedukci\" mění význam originálu (nejde o úzkoprsost ani uvažování *o* dedukci, ale o úzce deduktivní myšlení)."
+    },
+    {
+      "id": 213,
+      "speaker": "Keiichi",
+      "en": "\"Ah, sorry, need to go to the bathroom.\"",
+      "old_cz": "\"Jo, promiňte, musím si na chvilku odskočit na záchod.\"",
+      "new_cz": "\"Hele, promiňte, musím si na chvilku odskočit na záchod.\"",
+      "severity": "major",
+      "reason": "Uvození větou \"Jo, promiňte,\" nedává po tichém vnitřním monologu smysl (nikdo na Keiichiho nemluvil); \"Hele, promiňte,\" zní přirozeně."
+    },
+    {
+      "id": 222,
+      "speaker": "Vypravěč",
+      "en": "After spending some time cooling my head, Rena had made her way over towards me.",
+      "old_cz": "Když jsem si chvíli chladil rozpálenou a zmatenou hlavu, z druhého konce ke mně přišla Rena.",
+      "new_cz": "Když jsem si chvíli chladil rozpálenou a zmatenou hlavu, z druhého konce chodby ke mně přišla Rena.",
+      "severity": "minor",
+      "reason": "\"Z druhého konce\" visí ve vzduchu bez určení místa (předchozí věta mluvila o školním dvoře); doplnění \"chodby\" větu zpřehlední."
+    },
+    {
+      "id": 244,
+      "speaker": "Keiichi",
+      "en": " How about we win this!?",
+      "old_cz": " Pojďme to vyhrát?!",
+      "new_cz": " Co kdybychom to vyhráli?!",
+      "severity": "minor",
+      "reason": "Rozkazovací způsob \"Pojďme to vyhrát?!\" s otazníkem zní nepřirozeně; tázací formulace lépe sedí k interpunkci i originálu."
+    },
+    {
+      "id": 248,
+      "speaker": "Vypravěč",
+      "en": "I brought my lips up to Rena's ear.",
+      "old_cz": "Naklonil jsem se rty až k Reninu uchu.",
+      "new_cz": "Přiblížil jsem rty k Reninu uchu.",
+      "severity": "minor",
+      "reason": "Vazba \"Naklonil jsem se rty\" je v češtině kostrbatá; \"Přiblížil jsem rty\" je přirozenější a věrnější originálu."
+    },
+    {
+      "id": 258,
+      "speaker": "Vypravěč",
+      "en": "At the beginning of the game, everyone would be focused on their own hand for a while, taking notes and whatnot.",
+      "old_cz": "Na začátku hry, hned jak se rozdají karty, se všichni na chvíli soustředí jen na vlastní ruku, aby si zapsali poznámky a tak.",
+      "new_cz": "Na začátku hry, hned po rozdání, se všichni na chvíli soustředí jen na vlastní karty, aby si zapsali poznámky a tak.",
+      "severity": "major",
+      "reason": "Anglicismus \"soustředí jen na vlastní ruku\" (z EN \"their own hand\") — v češtině to zní doslovně jako anatomická ruka místo karet v ruce."
+    },
+    {
+      "id": 261,
+      "speaker": "Vypravěč",
+      "en": "We'd begin the game with twice as much information as everyone else!",
+      "old_cz": "Do hry tak vstoupíme s dvojnásobkem informací než ostatní!",
+      "new_cz": "Do hry tak vstoupíme s dvojnásobkem informací oproti ostatním!",
+      "severity": "major",
+      "reason": "Chybná srovnávací vazba \"s dvojnásobkem informací než ostatní\" (podstatné jméno \"dvojnásobek\" se nepojí se spojkou \"než\")."
+    },
+    {
+      "id": 304,
+      "speaker": "Vypravěč",
+      "en": "Right before my big match was pretty bad timing to have a visitor, but the very fact that someone was here to see me was strange enough to pique my interest.",
+      "old_cz": "Mít návštěvu zrovna těsně před velkým zápasem byla sice pěkná smůla, ale ještě víc mě zaujala samotná kuriozita toho, že za mnou vůbec někdo přišel.",
+      "new_cz": "Mít návštěvu zrovna těsně před velkým zápasem byla sice pěkná smůla, ale ještě víc mě zaujala už jen ta kuriozita, že za mnou vůbec někdo přišel.",
+      "severity": "minor",
+      "reason": "Odstranění těžkopádné vazby \"samotná kuriozita toho, že\"."
+    },
+    {
+      "id": 307,
+      "speaker": "Vypravěč",
+      "en": "Waiting there, looking uncomfortably warm, was a middle-aged man, his tie sloppily loosened, and his jacket tucked underneath his arm..",
+      "old_cz": "Čekal tam na mě chlapík středního věku, ze kterého přímo sálalo horko — sako měl přehozené pod paží a kravatu nedbale povolenou.",
+      "new_cz": "Čekal tam na mě chlapík středního věku, kterému bylo zjevně pěkné horko — sako si nesl pod paží a kravatu měl nedbale povolenou.",
+      "severity": "major",
+      "reason": "Významová a stylistická chyba: \"ze kterého přímo sálalo horko\" zní, jako by muž sám hřál, a sako nelze mít \"přehozené pod paží\"."
+    },
+    {
+      "id": 311,
+      "speaker": "Vypravěč",
+      "en": "There was no question that he wasn't a resident of Hinamizawa, and that this was without a doubt the first time he had met me.",
+      "old_cz": "Bylo naprosto jasné, že nepochází z Hinamizawy, a stejně tak bylo nad slunce jasné, že ho vidím poprvé v životě.",
+      "new_cz": "Nebylo pochyb o tom, že nepochází z Hinamizawy, a stejně tak bylo nad slunce jasné, že ho vidím poprvé v životě.",
+      "severity": "minor",
+      "reason": "Odstranění opakování \"bylo naprosto jasné ... bylo nad slunce jasné\"."
+    },
+    {
+      "id": 324,
+      "speaker": "Vypravěč",
+      "en": "He opened the back door of his car and called me over.",
+      "old_cz": "Otevřel zadní dveře auta a pokynul mi, ať jdu dál.",
+      "new_cz": "Otevřel zadní dveře auta a pokynul mi, ať nastoupím.",
+      "severity": "minor",
+      "reason": "\"Ať jdu dál\" se hodí ke vstupu do místnosti či bytu, do auta se nastupuje."
+    },
+    {
+      "id": 329,
+      "speaker": "Vypravěč",
+      "en": "My dad didn't have one in his car, at least.",
+      "old_cz": "Tátovo auto ji přinejmenším nemá.",
+      "new_cz": "Přinejmenším tátovo auto ji nemá.",
+      "severity": "minor",
+      "reason": "Přirozenější český slovosled — původní umístění \"přinejmenším\" před slovesem měnilo vyznění věty."
+    },
+    {
+      "id": 334,
+      "speaker": "Keiichi",
+      "en": "\"So what business do you have with me?\"",
+      "old_cz": "\"Takže, co se mnou vlastně potřebujete?\"",
+      "new_cz": "\"Takže, co ode mě vlastně potřebujete?\"",
+      "severity": "major",
+      "reason": "Neobratná vazba \"co se mnou vlastně potřebujete?\" opravena na přirozené \"co ode mě vlastně potřebujete?\"."
+    },
+    {
+      "id": 335,
+      "speaker": "Vypravěč",
+      "en": "Out of spite, I decided to ignore his remark in the same way he did to me and start my own line of questioning.",
+      "old_cz": "Na oplátku jsem jeho poznámku stejně ignoroval a přešel rovnou k věci.",
+      "new_cz": "Na oplátku jsem jeho poznámku taky ignoroval a přešel rovnou k věci.",
+      "severity": "minor",
+      "reason": "Slovo \"stejně\" před \"ignoroval\" je dvojznačné (může znamenat \"tak jako tak\"); \"taky\" jasně navazuje na \"na oplátku\"."
+    },
+    {
+      "id": 348,
+      "speaker": "Vypravěč",
+      "en": "There was no hint of his usual unreliable and easygoing personality in this photo.",
+      "old_cz": "Z té fotky nezbylo ani zblo z jeho obvyklého, lehce nespolehlivého, ale bezstarostného a pohodového vystupování.",
+      "new_cz": "Na té fotce nebyla ani stopa po jeho obvyklém, lehce nespolehlivém, ale bezstarostném a pohodovém vystupování.",
+      "severity": "major",
+      "reason": "Rozbitá syntaxe \"Z té fotky nezbylo ani zblo z jeho...\" (vyznívá, jako by nezbylo nic z fotky, a zdvojuje předložku \"z\")."
+    },
+    {
+      "id": 360,
+      "speaker": "Keiichi",
+      "en": " ...They seemed pretty close, I guess...\"",
+      "old_cz": " ...Působili, že si docela rozumí...\"",
+      "new_cz": " ...Vypadali, že si docela rozumí...\"",
+      "severity": "minor",
+      "reason": "Vazba \"Působili, že...\" bez slova \"dojmem\" je kostrbatá; \"Vypadali, že...\" zní přirozeně."
+    },
+    {
+      "id": 368,
+      "speaker": "Keiichi",
+      "en": "\"Did something happen to them?\"",
+      "old_cz": "\"Stalo se Tomitake-sanovi a té paní... něco?\"",
+      "new_cz": "\"Tomitake-sanovi a té paní se... něco stalo?\"",
+      "severity": "minor",
+      "reason": "Přirozenější umístění pomlky v otázce (původní pauza těsně před osamoceným \"něco?\" působila nepřirozeně)."
+    },
+    {
+      "id": 375,
+      "speaker": "Vypravěč",
+      "en": "More importantly, why me?",
+      "old_cz": "A co víc, proč zrovna mě?",
+      "new_cz": "A hlavně, proč zrovna já?",
+      "severity": "minor",
+      "reason": "Přesnější převod \"More importantly\" (\"A hlavně\" místo \"A co víc\") a přirozenější nominativ místo visícího akuzativu \"mě\"."
+    },
+    {
+      "id": 410,
+      "speaker": "Vypravěč",
+      "en": "...It wasn't so much that I didn't believe in it as I was on the verge of believing. I wanted to clear away my own doubts. That was the more prominent feeling.",
+      "old_cz": "...Nešlo ani tak o to, že bych nevěřil — spíš jsem tomu byl krůček od uvěření a zoufale jsem chtěl rozptýlit vlastní pochybnosti. Právě tenhle pocit převážil.",
+      "new_cz": "...Nešlo ani tak o to, že bych nevěřil — spíš jsem byl jen krůček od toho, abych tomu uvěřil, a zoufale jsem chtěl rozptýlit vlastní pochybnosti. Právě tenhle pocit převážil.",
+      "severity": "major",
+      "reason": "Gramaticky rozbitá vazba \"jsem tomu byl krůček od uvěření\" (dativ \"tomu\" se nemůže pojit s \"být krůček od uvěření\")."
+    },
+    {
+      "id": 441,
+      "speaker": "Vypravěč",
+      "en": "It was a roundabout way of saying it, but it caused me to doubt whether or not I wanted to hear the rest.",
+      "old_cz": "Řekl to zbytečně obšírně, a přesto jsem na okamžik zaváhal, jestli vůbec chci slyšet pokračování.",
+      "new_cz": "Dělal kolem toho zbytečné tajnosti, ale i tak jsem na okamžik zaváhal, jestli vůbec chci slyšet pokračování.",
+      "severity": "major",
+      "reason": "Významový nesoulad: po dvou krátkých větách se nehodí \"řekl to zbytečně obšírně\" (JP もったいぶった = dělat kolem toho tajnosti / drahoty)."
+    },
+    {
+      "id": 443,
+      "speaker": "Vypravěč",
+      "en": "...Or at least, that's how I figured I would feel if I listened to the rest...",
+      "old_cz": "...A měl jsem neodbytný pocit, že přesně takhle to dopadne, i když si vyslechnu zbytek...",
+      "new_cz": "...A měl jsem neodbytný pocit, že přesně takhle to dopadne i teď, když si vyslechnu zbytek...",
+      "severity": "major",
+      "reason": "Čárka před \"i když\" sváděla k přípustkovému čtení (\"přestože si vyslechnu zbytek\"); opraveno pro jednoznačný význam."
+    },
+    {
+      "id": 461,
+      "speaker": "Keiichi",
+      "en": "\"F-From a knife or something...!?\"",
+      "old_cz": "\"N-Nožem, nebo něčím takovým...?!\"",
+      "new_cz": "\"N-Nožem nebo něčím takovým...?!\"",
+      "severity": "minor",
+      "reason": "Chybná čárka před slučovacím \"nebo\" ve spojení \"nožem nebo něčím takovým\"."
+    },
+    {
+      "id": 467,
+      "speaker": "Vypravěč",
+      "en": " You mean... his neck was clawed through...?!",
+      "old_cz": " Takže... měl krk rozdrásaný nehty...?!",
+      "new_cz": " Takže... měl úplně rozdrásaný krk...?!",
+      "severity": "minor",
+      "reason": "Odstranění třetího opakování slova \"nehty\" těsně po sobě (ID 465-467)."
+    },
+    {
+      "id": 475,
+      "speaker": "Vypravěč",
+      "en": "...Tore through the skin until he started to bleed...",
+      "old_cz": "...Strhl kůži, až z ní začala prosakovat krev...",
+      "new_cz": "...Strhl si kůži, až začala prosakovat krev...",
+      "severity": "minor",
+      "reason": "Plynulejší formulace bez nešikovného odkazu \"z ní\" (z již stržené kůže)."
+    },
+    {
+      "id": 485,
+      "speaker": "Vypravěč",
+      "en": " He collapsed... his body spasmed... and he died in agony.",
+      "old_cz": " Pak se zhroutil... v křečích se svíjel... a v agónii zemřel.",
+      "new_cz": " Zhroutil se... svíjel se v křečích... a v agónii zemřel.",
+      "severity": "minor",
+      "reason": "Slovo \"Pak\" rozbíjelo syntaktickou návaznost na předchozí věty uvozené spojkou \"Zatímco...\" (ID 483-484)."
+    },
+    {
+      "id": 493,
+      "speaker": "Vypravěč",
+      "en": "As if to show both myself and Tomitake-san, who proclaimed there was no such thing as a curse, that we were wrong...!!",
+      "old_cz": "Jako by to mělo ukázat jak mně, tak Tomitake-sanovi, který tak přesvědčeně tvrdil, že žádná kletba neexistuje, jak moc jsme se pletli...!!",
+      "new_cz": "Jako by to mělo ukázat mně i Tomitake-sanovi, který tak přesvědčeně tvrdil, že žádná kletba neexistuje, jak moc jsme se pletli...!!",
+      "severity": "minor",
+      "reason": "Odstranění stylistického opakování \"jak ... tak ... tak ... jak\"."
+    },
+    {
+      "id": 496,
+      "speaker": "Middle-Aged Man",
+      "en": " From his body chemistry, perspiration, epilation, and so on, we concluded that he was in a state of hysteria right before his death.\"",
+      "old_cz": " Podle tělesných sekretů, silného pocení, vytrhaných vlasů a dalších známek jsme došli k závěru, že byl Tomitake-san těsně před smrtí ve stavu extrémního rozrušení.\"",
+      "new_cz": " Podle tělesných sekretů, silného pocení, vypadaných vlasů a dalších známek jsme došli k závěru, že byl Tomitake-san těsně před smrtí ve stavu extrémního rozrušení.\"",
+      "severity": "minor",
+      "reason": "Přesnější převod lékařského pojmu 脱毛 (vypadávání vlasů, nikoli násilně \"vytrhaných\")."
+    },
+    {
+      "id": 511,
+      "speaker": "Vypravěč",
+      "en": "While wandering the night roads in a state of panic, after being cornered, he picked up a piece of lumber and tried fighting back...",
+      "old_cz": "V panice prchal noční silnicí, až ho zahnali do úzkých, tak popadl kus dřeva ze země a pokusil se bránit...",
+      "new_cz": "V panice prchal noční silnicí, až ho zahnali do úzkých, a tak ze země popadl kus dřeva a pokusil se bránit...",
+      "severity": "minor",
+      "reason": "Plynulejší souvětí bez neobratného napojení \", tak popadl\"."
+    },
+    {
+      "id": 525,
+      "speaker": "Middle-Aged Man",
+      "en": " ...There is a very high probability that she was involved in this incident.\"",
+      "old_cz": " ...Je vysoce pravděpodobné, že se do toho případu nějak zapletla.\"",
+      "new_cz": " ...Je vysoce pravděpodobné, že byla do toho případu nějak zatažena.\"",
+      "severity": "minor",
+      "reason": "Přesnější význam: \"se zapletla\" působí, jako by byla spolupachatelkou, zatímco JP 巻きこまれた znamená nedobrovolné zatažení do události."
+    },
+    {
+      "id": 534,
+      "speaker": "Vypravěč",
+      "en": "...I would have been none the wiser if not for Tomitake-san, the outsider, telling me...",
+      "old_cz": "...Vždyť já sám bych o ničem neměl ani ponětí, nebýt toho, že mi to pověděl Tomitake-san — cizinec zvenčí...",
+      "new_cz": "...Vždyť já sám bych o ničem neměl ani ponětí, nebýt toho, že mi to pověděl Tomitake-san — člověk zvenčí...",
+      "severity": "minor",
+      "reason": "Pleonasmus a nevhodné slovo \"cizinec zvenčí\" (Tomitake není cizozemec, jen přespolní)."
+    },
+    {
+      "id": 551,
+      "speaker": "Vypravěč",
+      "en": "The tense mood was cut with the man's hearty laugh.",
+      "old_cz": "Napjaté ticho najednou uvolnil mužův přívětivý úsměv, s nímž zmírnil tón hlasu.",
+      "new_cz": "Napjaté ticho se rozplynulo, když se muž přívětivě usmál a zmírnil tón hlasu.",
+      "severity": "minor",
+      "reason": "Kostrbatá vztažná vazba \"přívětivý úsměv, s nímž zmírnil tón hlasu\" nahrazena plynulou větou."
+    },
+    {
+      "id": 561,
+      "speaker": "Vypravěč",
+      "en": "He didn't live in Hinamizawa, but he came every single year... In a sense, he was more of a resident than I was.",
+      "old_cz": "Sice v Hinamizawě nebydlel, ale vracel se sem rok co rok... V jistém smyslu byl větším místním než já.",
+      "new_cz": "Sice v Hinamizawě nebydlel, ale vracel se sem rok co rok... V jistém smyslu tu byl víc doma než já.",
+      "severity": "major",
+      "reason": "Kostrbatá a nepřirozená vazba \"byl větším místním než já\"."
+    },
+    {
+      "id": 567,
+      "speaker": "Middle-Aged Man",
+      "en": "\"No, no. If you see or hear something that draws your attention, then that is enough.\"",
+      "old_cz": "\"Ale kdepak, úplně postačí, když mi dáte vědět, kdybyste viděl nebo slyšel cokoliv podezřelého.\"",
+      "new_cz": "\"Ale kdepak, úplně postačí, když mi dáte vědět, pokud uvidíte nebo uslyšíte cokoliv podezřelého.\"",
+      "severity": "major",
+      "reason": "Použití skutečného budoucího času (\"uvidíte nebo uslyšíte\"), aby dávala smysl následující Keiichiho poznámka v ID 568, a odstranění neobratného \"když ... kdybyste\"."
+    },
+    {
+      "id": 568,
+      "speaker": "Vypravěč",
+      "en": "If I see or hear? He was talking in the future tense.",
+      "old_cz": "Kdybych viděl nebo slyšel? Mluví o budoucnosti.",
+      "new_cz": "Uvidím nebo uslyším? Mluví v budoucím čase.",
+      "severity": "major",
+      "reason": "Sladění s budoucím časem v ID 567 a přesnější převod originálu (\"未来形だ\" / \"future tense\")."
+    },
+    {
+      "id": 573,
+      "speaker": "Middle-Aged Man",
+      "en": " ...Here, this is my number. If I'm not there, then just leave a message with whoever picks up.\"",
+      "old_cz": " ...Tady máte moje telefonní číslo. Kdybych nebyl zastižen, stačí nechat vzkaz tomu, kdo to zvedne.\"",
+      "new_cz": " ...Tady máte moje telefonní číslo. Kdybych nebyl k zastižení, stačí nechat vzkaz tomu, kdo to zvedne.\"",
+      "severity": "minor",
+      "reason": "Přirozenější česká vazba \"nebyl k zastižení\" místo úřednického \"nebyl zastižen\"."
+    },
+    {
+      "id": 609,
+      "speaker": "Middle-Aged Man",
+      "en": "\"There is a possibility that the string of incidents happening here in Hinamizawa are a result of a village conspiracy.\"",
+      "old_cz": "\"Existuje možnost, že celá ta série případů v Hinamizawě je výsledkem spiknutí celé vesnice.\"",
+      "new_cz": "\"Existuje možnost, že ta série případů v Hinamizawě je výsledkem spiknutí celé vesnice.\"",
+      "severity": "minor",
+      "reason": "Odstranění opakování slova \"celá ... celé\" v jedné větě."
+    },
+    {
+      "id": 644,
+      "speaker": "Keiichi",
+      "en": " He's not affiliated with the dam project at all!!! Was he killed just because he was an outsider!?\"",
+      "old_cz": " Ten neměl s přehradním projektem vůbec nic společného!!! Zabili ho snad jen proto, že to byl cizinec?!\"",
+      "new_cz": " Ten neměl s přehradním projektem vůbec nic společného!!! Zabili ho snad jen proto, že byl zvenčí?!\"",
+      "severity": "major",
+      "reason": "Záměna pojmu: v češtině znamená \"cizinec\" člověka z jiné země, zatímco originál (よそ者 / outsider) označuje přespolního / člověka zvenčí."
+    },
+    {
+      "id": 652,
+      "speaker": "Middle-Aged Man",
+      "en": "\"It means... it's not just enemies of the village anymore. Just being an outsider could be reason enough.\"",
+      "old_cz": "\"Znamená to, že už nejde jen o nepřátele vesnice. K tomu, aby se člověk stal obětí, postupně stačí, že je cizinec.\"",
+      "new_cz": "\"Znamená to, že už nejde jen o nepřátele vesnice. K tomu, aby se člověk stal obětí, postupně stačí, že je zvenčí.\"",
+      "severity": "major",
+      "reason": "Stejná záměna \"cizinec\" místo \"člověk zvenčí / přespolní\" (sladěno s ID 644, 654, 660)."
+    },
+    {
+      "id": 654,
+      "speaker": "Keiichi",
+      "en": "\"Then... You're saying that next year's victim... will be picked out of the 'village outsider' pool!?\"",
+      "old_cz": "\"Takže... chcete říct, že příští rok vyberou oběť... z řad 'vesnických cizinců'?!\"",
+      "new_cz": "\"Takže... chcete říct, že příští rok vyberou oběť... z řad 'lidí zvenčí'?!\"",
+      "severity": "major",
+      "reason": "Spojení \"'vesnických cizinců'\" nedává v češtině smysl (doslovný překlad \"village outsider\"); opraveno na \"'lidí zvenčí'\"."
+    },
+    {
+      "id": 660,
+      "speaker": "Vypravěč",
+      "en": "Here in Hinamizawa... the ones who would be considered the most \"outside\"... would be...",
+      "old_cz": "Jestli v téhle Hinamizawě... jsou momentálně nějací největší \"cizinci\"... pak je to...",
+      "new_cz": "Jestli je v téhle Hinamizawě... momentálně někdo nejvíc \"zvenčí\"... pak je to...",
+      "severity": "major",
+      "reason": "Japonská rodina přistěhovaná z města nejsou \"cizinci\"; zároveň opravena shoda čísla (\"jsou nějací... pak je to\")."
+    },
+    {
+      "id": 663,
+      "speaker": "Vypravěč",
+      "en": "...I still couldn't really remember the names of the people I passed by...",
+      "old_cz": "...Pořád si ani pořádně nepamatuju jména lidí, které potkávám na ulici...",
+      "new_cz": "...Dodnes si ani pořádně nepamatuju jména lidí, které potkávám na ulici...",
+      "severity": "minor",
+      "reason": "Odstranění blízkého opakování slov se stejným základem (\"Pořád ... pořádně\")."
+    },
+    {
+      "id": 664,
+      "speaker": "Vypravěč",
+      "en": "Then... the next victims... my family...",
+      "old_cz": "Takže... další obětí... naše rodina...",
+      "new_cz": "Takže... další oběť... naše rodina...",
+      "severity": "minor",
+      "reason": "V eliptické větě bez slovesa působil 7. pád (\"obětí\") useknutě; 1. pád (\"oběť\") lépe navazuje na \"naše rodina\"."
+    },
+    {
+      "id": 702,
+      "speaker": "Keiichi",
+      "en": " ...Is it now my turn to keep it from them so they didn't have to worry?\"",
+      "old_cz": " ...Takže teď je řada na mně, abych to zatajil před nimi, aby se netrápili?\"",
+      "new_cz": " ...Takže teď je řada na mně, abych to před nimi zatajil a ušetřil je trápení?\"",
+      "severity": "minor",
+      "reason": "Plynulejší souvětí bez zdvojeného \"abych ... aby\"."
+    },
+    {
+      "id": 804,
+      "speaker": "Keiichi",
+      "en": "\"...Urk... I'm sorry about that...\"",
+      "old_cz": "\"...Ugh... tak jo, to byla moje chyba...\"",
+      "new_cz": "\"...Ech... tak jo, to byla moje chyba...\"",
+      "severity": "minor",
+      "reason": "Anglické citoslovce \"Ugh\" nahrazeno přirozenějším českým \"Ech\"."
+    },
+    {
+      "id": 843,
+      "speaker": "Rena",
+      "en": "\"Whoa... There's a lot written here...\"",
+      "old_cz": "\"Páni... je toho tady ale napsáno...\"",
+      "new_cz": "\"Páni... je toho tady ale hodně napsáno...\"",
+      "severity": "minor",
+      "reason": "Doplnění slova \"hodně\", aby na něj v následujícím řádku (ID 844: \"H-Hodně?!\") přirozeně navazovala Keiichiho ozvěna stejně jako v originálu."
+    },
+    {
+      "id": 845,
+      "speaker": "Vypravěč",
+      "en": "Damn it, what is she making us buy!?",
+      "old_cz": "Sakra, co všechno nás chce nechat koupit?!",
+      "new_cz": "Sakra, co všechno nás donutí koupit?!",
+      "severity": "minor",
+      "reason": "Vazba \"nás chce nechat koupit\" působí v češtině příliš dovolovacím dojmem místo donucení; \"nás donutí koupit\" je přirozenější a přesnější."
+    },
+    {
+      "id": 862,
+      "speaker": "Vypravěč",
+      "en": "I promised myself that if I won next time, I'd make her go buy hemorrhoid cream...",
+      "old_cz": "Zapřisáhl jsem se, že až příště vyhraju, pošlu Mion koupit mast na hemeroidy...",
+      "new_cz": "Zapřisáhl jsem se, že až příště vyhraju, pošlu Mion koupit mast na hemoroidy...",
+      "severity": "minor",
+      "reason": "Spisovná podoba \"hemoroidy\" (sjednoceno s opravou v ID 124)."
+    }
+  ]
+}

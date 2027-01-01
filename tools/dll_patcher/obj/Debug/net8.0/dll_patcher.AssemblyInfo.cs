@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("dll_patcher")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a3e0a8c8be7aaea3f70a47e7b6ae19ce7c13f70f")]
 [assembly: System.Reflection.AssemblyProductAttribute("dll_patcher")]
 [assembly: System.Reflection.AssemblyTitleAttribute("dll_patcher")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

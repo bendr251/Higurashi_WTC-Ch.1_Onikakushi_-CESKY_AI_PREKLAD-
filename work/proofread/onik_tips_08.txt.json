@@ -1,0 +1,33 @@
+{
+  "file": "onik_tips_08.txt",
+  "total_lines": 20,
+  "fixes": [
+    {
+      "id": 0,
+      "speaker": "Vypravěč",
+      "en": "We're greeting the end of the rainy season sooner than in prior years. On this day, when it feels like summer will soon arrive, I'm pleased that everyone is in good health.",
+      "old_cz": "Období dešťů letos skončilo dříve než v minulých letech a ve vzduchu je již cítit příchod léta. Velmi nás těší, že se všichni nacházíte v dobrém zdraví.",
+      "new_cz": "Období dešťů letos skončilo dříve než v minulých letech a ve vzduchu je již cítit příchod léta. Velmi nás těší, že jste všichni v dobrém zdraví.",
+      "severity": "minor",
+      "reason": "Vazba \"nacházíte se v dobrém zdraví\" zní nepřirozeně a kostrbatě; \"jste všichni v dobrém zdraví\" je plynulejší."
+    },
+    {
+      "id": 6,
+      "speaker": "Vypravěč",
+      "en": "Anything is welcome, from unconsumed gifts to used clothing!",
+      "old_cz": "Vítáno je úplně všechno, od nevyužitých dárků až po vyřazené oblečení!",
+      "new_cz": "Přijímáme úplně všechno, od nevyužitých dárků až po vyřazené oblečení!",
+      "severity": "minor",
+      "reason": "Opakování slovesa \"vítat\" hned po předchozím řádku (\"Vítáme vaše příspěvky...\") a strnulejší trpný rod \"Vítáno je\"."
+    },
+    {
+      "id": 10,
+      "speaker": "Vypravěč",
+      "en": "The renowned \"Li'l Festival Drum Dancers\" group known for its careful choreography, The Shoufu Society, is taking last minute participants.",
+      "old_cz": "Věhlasný kroužek Malých slavnostních bubeníků \"Spolek Shoufu\", proslulý pečlivým vedením a skvělými výsledky, přijímá i zájemce na poslední chvíli.",
+      "new_cz": "Kroužek malých slavnostních bubeníků \"Spolek Shoufu\", proslulý pečlivým vedením a skvělými výsledky, přijímá i zájemce na poslední chvíli.",
+      "severity": "minor",
+      "reason": "Pleonasmus \"Věhlasný ... proslulý ...\" (v JP originále není zdvojené) a sjednocení velikosti písmen s bodem 2."
+    }
+  ]
+}

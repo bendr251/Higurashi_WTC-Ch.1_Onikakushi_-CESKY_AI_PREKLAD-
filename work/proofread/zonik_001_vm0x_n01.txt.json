@@ -1,0 +1,33 @@
+{
+  "file": "zonik_001_vm0x_n01.txt",
+  "total_lines": 23,
+  "fixes": [
+    {
+      "id": 6,
+      "speaker": "Vypravěč",
+      "en": "She gently took out a handkerchief and pretended to weep into it.",
+      "old_cz": "Pečlivě vytáhla kapesník a předstírala, že do něj pláče.",
+      "new_cz": "Dokonce vytáhla i kapesník a předstírala, že do něj pláče.",
+      "severity": "minor",
+      "reason": "\"Pečlivě vytáhla kapesník\" zní v komické situaci strnule a nepřesně; v JP (\"ご丁寧にハンカチまで取り出して\") jde o to, že zašla až tak daleko, že vytáhla i kapesník."
+    },
+    {
+      "id": 18,
+      "speaker": "Vypravěč",
+      "en": "Mion sneered at the question, and then wagged her index finger right in my face.",
+      "old_cz": "Mion se té otázce ušklíbla a pak mi přímo před obličejem zakývala ukazováčkem.",
+      "new_cz": "Mion se nad tou otázkou ušklíbla a pak mi přímo před obličejem zakývala ukazováčkem.",
+      "severity": "major",
+      "reason": "Chybná slovesná vazba \"ušklíbla se té otázce\" — sloveso \"ušklíbnout se\" se pojí s předložkou \"nad\" (7. pád)."
+    },
+    {
+      "id": 33,
+      "speaker": "Satoko",
+      "en": "\"Keiichi-san's lunch box is most assuredly a plain, miserly rice and seaweed~!",
+      "old_cz": "\"Bento Keiichi-sana je zajisté jen prostá, nuzná rýže s mořskou řasou~!",
+      "new_cz": "\"To vaše bento, Keiichi-san, je zajisté jen prostá, nuzná rýže s mořskou řasou~!",
+      "severity": "minor",
+      "reason": "Skloňování honorifika (\"Keiichi-sana\") působí v textu nekonzistentně a nepřirozeně; oslovení \"To vaše bento, Keiichi-san\" zní mnohem lépe a ladí s vm00."
+    }
+  ]
+}

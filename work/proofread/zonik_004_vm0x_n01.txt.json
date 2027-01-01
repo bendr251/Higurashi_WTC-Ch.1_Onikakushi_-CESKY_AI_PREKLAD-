@@ -1,0 +1,114 @@
+{
+  "file": "zonik_004_vm0x_n01.txt",
+  "total_lines": 69,
+  "fixes": [
+    {
+      "id": 6,
+      "speaker": "Vypravěč",
+      "en": "Who were they talking about!?",
+      "old_cz": "Kdo to jako má býýýt?!",
+      "new_cz": "O kom to jako mluvííí?!",
+      "severity": "major",
+      "reason": "\"Kdo to jako má být?!\" působí jako otázka na neznámou osobu, nikoli rozhořčená reakce na pomluvu o sobě (EN \"Who were they talking about!?\")."
+    },
+    {
+      "id": 8,
+      "speaker": "Girl",
+      "en": "\"I heard he can't get enough of the fluffy soft sensation!\"",
+      "old_cz": "\"Slyšela jsem, že se nemůže nabažit toho měkoučkého, nadýchaného pocitu!\"",
+      "new_cz": "\"Slyšela jsem, že se nemůže nabažit toho, jak jsou měkoučké a nadýchané!\"",
+      "severity": "major",
+      "reason": "\"měkoučkého, nadýchaného pocitu\" je doslovná překladatelština z anglického \"fluffy soft sensation\"."
+    },
+    {
+      "id": 25,
+      "speaker": "Keiichi",
+      "en": " And they plan to drop 100 of them next!! ",
+      "old_cz": " A příště jich prý chtějí shodit rovnou sto!! ",
+      "new_cz": " A vzápětí jich prý chtějí shodit rovnou sto!! ",
+      "severity": "minor",
+      "reason": "\"příště\" v kontextu právě probíhající invaze nezní přesně; JP 続いて今度は / EN \"next\" zde znamená navazující vlnu (\"vzápětí\")."
+    },
+    {
+      "id": 34,
+      "speaker": "Keiichi",
+      "en": " But don't despair!! If we have Rena's ultrasonic \"Mach-Rena-Punch,\" it'll be possible to intercept all of the asteroids! ",
+      "old_cz": " Ale nezoufejte!! S Reniným nadzvukovým \"Mach-Rena-úderem\" dokážeme zachytit úplně všechny asteroidy! ",
+      "new_cz": " Ale nezoufejte!! S Reniným nadzvukovým \"Mach-Rena-úderem\" dokážeme odrazit úplně všechny asteroidy! ",
+      "severity": "minor",
+      "reason": "\"zachytit asteroidy úderem\" zní nepřirozeně (doslovné z EN \"intercept\"); \"odrazit\" odpovídá smyslu úderu i JP 迎撃."
+    },
+    {
+      "id": 45,
+      "speaker": "Keiichi",
+      "en": " Just days ago, Rena blew away a comet bomb that was going to smash into Earth.",
+      "old_cz": " Zrovna před pár dny Rena odpálila kometární bombu, která se řítila přímo na Zemi.",
+      "new_cz": " Zrovna před pár dny Rena smetla kometární bombu, která se řítila přímo na Zemi.",
+      "severity": "major",
+      "reason": "\"odpálila bombu\" v češtině zavádějícím způsobem znamená \"detonovala bombu\", zatímco JP 弾き飛ばしている / EN \"blew away\" znamená, že ji smetla / odrazila pryč."
+    },
+    {
+      "id": 52,
+      "speaker": "Vypravěč",
+      "en": "and if that happens... Rena will undoubtedly go after the Colonel Randy in front of the fried chicken place in town.",
+      "old_cz": "a kdyby k tomu došlo... Rena by bezpochyby vyrazila po tom plukovníku Randym, co stojí před restaurací se smaženým kuřetem ve městě.",
+      "new_cz": "a kdyby k tomu došlo... Rena by si bezpochyby vzala na mušku toho plukovníka Randyho, co stojí před restaurací se smaženým kuřetem ve městě.",
+      "severity": "major",
+      "reason": "\"vyrazila po tom plukovníku Randym\" je nepřirozený anglicismus z \"go after\"."
+    },
+    {
+      "id": 55,
+      "speaker": "Tomitake",
+      "en": " She was walking around with a bared hatchet!",
+      "old_cz": " Vždyť se tu procházela s obnaženou sekyrkou!",
+      "new_cz": " Vždyť se tu procházela se sekyrkou bez pouzdra!",
+      "severity": "minor",
+      "reason": "\"obnažená sekyrka\" zní v češtině kostrbatě (doslovné z EN \"bared hatchet\"); přirozenější je \"sekyrka bez pouzdra\"."
+    },
+    {
+      "id": 56,
+      "speaker": "Tomitake",
+      "en": " And she was laughing with a huge smile across her face!!\"",
+      "old_cz": " A ještě se u toho nadšeně smála od ucha k uchu!!\"",
+      "new_cz": " A ještě se u toho nadšeně culila od ucha k uchu!!\"",
+      "severity": "minor",
+      "reason": "V češtině se neříká \"smát se od ucha k uchu\", nýbrž \"usmívat se / culit se od ucha k uchu\"."
+    },
+    {
+      "id": 57,
+      "speaker": "Vypravěč",
+      "en": "Well, it certainly would be quite the spectacle for a girl of her age to be roaming around with a hatchet.",
+      "old_cz": "No, vidět holku v jejím věku, jak se potuluje po okolí s obnaženou sekyrkou, je fakt celkem síla.",
+      "new_cz": "No, vidět holku v jejím věku, jak se potuluje po okolí se sekyrkou bez pouzdra, je fakt celkem síla.",
+      "severity": "minor",
+      "reason": "\"s obnaženou sekyrkou\" zní nepřirozeně; sjednoceno na přirozenější \"se sekyrkou bez pouzdra\"."
+    },
+    {
+      "id": 61,
+      "speaker": "Keiichi",
+      "en": " It's not good to carry it around out in the open like that!\"",
+      "old_cz": " Nosit ji takhle jen tak obnaženou fakt není dobrý nápad!\"",
+      "new_cz": " Nosit ji takhle jen tak nezakrytou fakt není dobrý nápad!\"",
+      "severity": "minor",
+      "reason": "\"nosit sekyrku jen tak obnaženou\" působí kostrbatě; v návaznosti na pouzdro v ID 60 zní přirozeněji \"nezakrytou\"."
+    },
+    {
+      "id": 76,
+      "speaker": "Vypravěč",
+      "en": "With a bit of a wry smile on my face, I grabbed the handle of the hatchet and headed back to worksite.",
+      "old_cz": "S lehkým kyselým úsměvem jsem popadl topůrko sekyrky a sešel zpátky na místo.",
+      "new_cz": "S mírně kyselým úsměvem jsem popadl topůrko sekyrky a sešel zpátky na místo.",
+      "severity": "minor",
+      "reason": "Spojení dvou přídavných jmen \"lehkým kyselým úsměvem\" je lehce kostrbaté; \"mírně kyselým úsměvem\" zní plynuleji."
+    },
+    {
+      "id": 84,
+      "speaker": "Vypravěč",
+      "en": "And so Jack and Jill went down the hill, carrying a human-sized bag and an unsheathed hatchet!",
+      "old_cz": "A tak si po setmělé horské cestě vykračovali mladý kluk a holka, nesli plachtu s něčím velkým jako člověk a k tomu obnaženou sekyrku!",
+      "new_cz": "A tak si po setmělé horské cestě vykračovali mladý kluk a holka, nesli plachtu s něčím velkým jako člověk a k tomu sekyrku bez pouzdra!",
+      "severity": "minor",
+      "reason": "\"obnaženou sekyrku\" zní nepřirozeně; sjednoceno na \"sekyrku bez pouzdra\"."
+    }
+  ]
+}

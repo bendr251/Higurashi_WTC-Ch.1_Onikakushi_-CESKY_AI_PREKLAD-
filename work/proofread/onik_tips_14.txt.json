@@ -1,0 +1,24 @@
+{
+  "file": "onik_tips_14.txt",
+  "total_lines": 41,
+  "fixes": [
+    {
+      "id": 10,
+      "speaker": "Vypravěč",
+      "en": "・Held residence in Hinamizawa for one week each season for the last 5-6 years.",
+      "old_cz": "・V Hinamizawě pobýval každé roční období zhruba týden, posledních 5-6 let.",
+      "new_cz": "・Posledních 5-6 let pobýval v Hinamizawě každé roční období zhruba týden.",
+      "severity": "minor",
+      "reason": "Plynulejší český slovosled bez kostrbatého dodatečného přístavku za čárkou."
+    },
+    {
+      "id": 13,
+      "speaker": "Vypravěč",
+      "en": "・Nothing suspicious in the film located among the articles of the deceased.",
+      "old_cz": "・Na filmu z pozůstalosti nic podezřelého.",
+      "new_cz": "・Na filmu z věcí zemřelého nic podezřelého.",
+      "severity": "minor",
+      "reason": "Slovo \"pozůstalost\" zní spíše dědicky; \"z věcí zemřelého\" lépe odpovídá policejním poznámkám i navazujícímu řádku ID 14 (JP 遺品)."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "file": "zonik_001_vm00_n01.txt",
+  "total_lines": 20,
+  "fixes": [
+    {
+      "id": 1,
+      "speaker": "Vypravěč",
+      "en": " focusing on the point between my legs.",
+      "old_cz": " až se soustředil na místo mezi mýma nohama.",
+      "new_cz": " až se upřel na místo mezi mýma nohama.",
+      "severity": "minor",
+      "reason": "Doslovná anglická vazba \"pohled se soustředil\" (\"gaze focusing\"); u pohledu je v češtině přirozenější \"upřel se\"."
+    },
+    {
+      "id": 15,
+      "speaker": "Vypravěč",
+      "en": "I don't think I've ever heard talk so dirty you could smell it fouling up the morning air before.",
+      "old_cz": "Ještě nikdy jsem neslyšel tak oplzlé řeči, které by dokázaly takhle zkazit čerstvý ranní vzduch.",
+      "new_cz": "Ještě nikdy jsem neslyšel oplzlé řeči, které by dokázaly takhle zkazit čerstvý ranní vzduch.",
+      "severity": "minor",
+      "reason": "Syntaktický nesoulad vazby \"tak oplzlé řeči, které by...\" (\"tak\" vyžaduje \"že/aby\") a nadbytečné opakování \"tak / takhle\"."
+    },
+    {
+      "id": 23,
+      "speaker": "Mion",
+      "en": "\"Don't you ignore me too, Rena! I'll put out a village-wide circular saying that you two disappeared into the hotel district together!\"",
+      "old_cz": "\"Ani ty mě neignoruj, Reno! Rozešlu po celé vesnici oběžník, že jste vy dva společně zmizeli do hotelové čtvrti!\"",
+      "new_cz": "\"Ani ty mě neignoruj, Reno! Rozešlu po celé vesnici oběžník, že jste vy dva společně zmizeli v hotelové čtvrti!\"",
+      "severity": "minor",
+      "reason": "Doslovná předložková vazba \"zmizeli do hotelové čtvrti\" (\"disappeared into\"); česky přirozeně \"zmizeli v hotelové čtvrti\"."
+    }
+  ]
+}

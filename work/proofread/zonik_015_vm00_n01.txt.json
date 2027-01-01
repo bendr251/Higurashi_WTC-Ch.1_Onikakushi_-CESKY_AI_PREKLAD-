@@ -1,0 +1,15 @@
+{
+  "file": "zonik_015_vm00_n01.txt",
+  "total_lines": 9,
+  "fixes": [
+    {
+      "id": 9,
+      "speaker": "Vypravěč",
+      "en": "Thrown about by the unbalanced weight of the axe, she was sent backwards as if she had been carried off by the wind.",
+      "old_cz": "Rozhozená nevyváženou vahou sekery odletěla dozadu tak lehce, jako by ji unesl vítr.",
+      "new_cz": "Stržená nepřiměřenou váhou sekery odletěla dozadu tak lehce, jako by ji unesl vítr.",
+      "severity": "major",
+      "reason": "\"Rozhozená nevyváženou vahou\" je kostrbaté (opakování kořene váha/vyvážený a \"rozhozená\" evokuje spíš psychický stav); \"Stržená nepřiměřenou váhou\" přesněji vystihuje JP 不釣合いな斧の重さに大きく振られ."
+    }
+  ]
+}

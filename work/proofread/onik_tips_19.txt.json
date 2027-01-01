@@ -1,0 +1,51 @@
+{
+  "file": "onik_tips_19.txt",
+  "total_lines": 25,
+  "fixes": [
+    {
+      "id": 18,
+      "speaker": "Professor",
+      "en": "\"...That's difficult to say.",
+      "old_cz": "\"...To se těžko říká.",
+      "new_cz": "\"...To je těžké říct.",
+      "severity": "minor",
+      "reason": "\"To se těžko říká\" je kalk z anglického \"difficult to say\" a v češtině zní spíš jako citově obtížné sdělení; \"To je těžké říct\" lépe odpovídá profesorskému tónu."
+    },
+    {
+      "id": 19,
+      "speaker": "Professor",
+      "en": " There are some who agree with that, and some who disagree.",
+      "old_cz": " Existují teorie, které to zastávají, i takové, které to popírají.",
+      "new_cz": " Existují teorie, které to podporují, i takové, které to popírají.",
+      "severity": "minor",
+      "reason": "Nepřirozená kolokace \"teorie něco zastává\" (názor zastává člověk, teorie jej podporuje či předpokládá)."
+    },
+    {
+      "id": 27,
+      "speaker": "Reporter",
+      "en": "\"But, but~ It's sorta cool having a split personality~!",
+      "old_cz": "\"Ale ale~, mít rozdvojenou osobnost je přece docela hustý~!",
+      "new_cz": "\"No ale~, mít rozdvojenou osobnost je přece docela hustý~!",
+      "severity": "major",
+      "reason": "\"Ale ale\" je v češtině zvolání údivu či přistižení, nikoli hravá námitka odpovídající JP \"でもでも〜\" / EN \"But, but~\"."
+    },
+    {
+      "id": 31,
+      "speaker": "Professor",
+      "en": " may be genetically predisposed or may have had abnormal mental development... ",
+      "old_cz": " genetické predispozice, případně u nich dochází k narušenému duševnímu vývoji... ",
+      "new_cz": " genetické predispozice, případně u nich došlo k narušení duševního vývoje... ",
+      "severity": "minor",
+      "reason": "Kostrbatá vazba \"dochází k narušenému duševnímu vývoji\" a nepřesný čas (v EN minulé \"may have had\"); \"došlo k narušení duševního vývoje\" zní odborně a přirozeně."
+    },
+    {
+      "id": 35,
+      "speaker": "Reporter",
+      "en": "\"Speaking of which, Person A here experienced abuse as a child, didn't he~ How sad~...\"",
+      "old_cz": "\"Když už je o tom řeč, tady mladík A si v dětství taky prošel týráním, viďte~ Jak smutné~...\"",
+      "new_cz": "\"Když už je o tom řeč, tady mladík A si v dětství taky prošel týráním, viďte~ Chudáček~...\"",
+      "severity": "minor",
+      "reason": "\"Jak smutné~...\" je doslovný kalk z EN \"How sad~...\"; pro lehkovážně politovávající JP \"カワイソ〜…\" zní v češtině mnohem přirozeněji \"Chudáček~...\"."
+    }
+  ]
+}

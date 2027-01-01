@@ -1,0 +1,24 @@
+{
+  "file": "zonik_002_vm00_n01.txt",
+  "total_lines": 15,
+  "fixes": [
+    {
+      "id": 10,
+      "speaker": "Keiichi",
+      "en": " ...Oh, that thing. Those statues they always have out in front of that fried chicken place...",
+      "old_cz": " ...Aha, tamto. Ty sochy, co vždycky mívají před tím podnikem se smaženým kuřetem...",
+      "new_cz": " ...Aha, to myslíš ty sochy, co vždycky mívají před tím podnikem se smaženým kuřetem...",
+      "severity": "minor",
+      "reason": "Doslovná překladatelština \"...Aha, tamto.\" (\"Oh, that thing.\"); propojením s \"ty sochy\" věta plyne mnohem přirozeněji."
+    },
+    {
+      "id": 13,
+      "speaker": "Rena",
+      "en": "\"...Yes! Colonel Sanders.☆",
+      "old_cz": "\"...Ano! Plukovník Sanders.☆",
+      "new_cz": "\"...Jo! Plukovník Sanders.☆",
+      "severity": "minor",
+      "reason": "Formální \"Ano!\" zní u nadšené Reny mluvící s Keiichim strnule (o pár replik výš říká \"Jo~\")."
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "file": "onik_011.txt",
+  "total_lines": 741,
+  "fixes": [
+    {
+      "id": 36,
+      "speaker": "Rika",
+      "en": "\"Let's not wake him up even if the teacher comes back.\"",
+      "old_cz": "\"I když přijde paní učitelka, nebudeme ho budit, ano?\"",
+      "new_cz": "\"Nebudeme ho budit, ani když přijde paní učitelka.\"",
+      "severity": "major",
+      "reason": "Nepřirozený tik „, ano?“ na konci věty (doslovný převod Ričina „desu“), který navíc mění oznamovací větu z JP/EN v otázku."
+    },
+    {
+      "id": 40,
+      "speaker": "Vypravěč",
+      "en": "Just spending the day like this... It's almost as if the incident with Tomitake-san didn't happen at all.",
+      "old_cz": "Když takhle trávím obyčejný den... zdá se mi, jako by se ten případ s Tomitake-sanem vůbec nikdy nestal.",
+      "new_cz": "Když takhle trávím obyčejný den... zdá se mi, jako by se ten incident s Tomitake-sanem vůbec nikdy nestal.",
+      "severity": "minor",
+      "reason": "Kostrbatá kolokace „případ se nestal“; „incident se nestal“ zní v češtině přirozeněji a odpovídá originálu."
+    },
+    {
+      "id": 41,
+      "speaker": "Vypravěč",
+      "en": "...It made me think... Was Ooishi-san just trying to deceive me?",
+      "old_cz": "...Dokonce jsem měl pocit... jestli mě Ooishi-san náhodou jen neobelhal.",
+      "new_cz": "...Dokonce mě napadlo... jestli mě Ooishi-san náhodou jen neobelhal.",
+      "severity": "major",
+      "reason": "Chybná a kostrbatá vazba „mít pocit, jestli“."
+    },
+    {
+      "id": 45,
+      "speaker": "Vypravěč",
+      "en": "If I knew I wasn't going to be of any help, I probably wouldn't have listened in the first place.",
+      "old_cz": "Jestli nebudu k ničemu užitečný, tak jsem to celé radši vůbec neměl slyšet.",
+      "new_cz": "Když stejně nijak nepomůžu, tak jsem to celé radši vůbec neměl slyšet.",
+      "severity": "minor",
+      "reason": "Pleonastická a krkolomná vazba „nebudu k ničemu užitečný“."
+    },
+    {
+      "id": 53,
+      "speaker": "Mion",
+      "en": " ...It appears he vanished the night of the Watanagashi.\"",
+      "old_cz": " ...Prý zmizela za noci Watanagashi.\"",
+      "new_cz": " ...Zřejmě zmizela v noci o Watanagashi.\"",
+      "severity": "major",
+      "reason": "Kostrbatá a knižní vazba „za noci Watanagashi“ a opakování „prý“ hned po předchozím řádku (ID 52)."
+    },
+    {
+      "id": 62,
+      "speaker": "Mion",
+      "en": " That's all I know.\"",
+      "old_cz": " Alespoň pokud vím.\"",
+      "new_cz": " To je všechno, co vím.\"",
+      "severity": "major",
+      "reason": "V návaznosti na předchozí řádek „Nevím.“ nedává spojení „Nevím. Alespoň pokud vím.“ logický smysl; v EN je „That's all I know.“ (JP 私の知る限りではね)."
+    },
+    {
+      "id": 63,
+      "speaker": "Vypravěč",
+      "en": "I would have to feign ignorance about this topic because I needed to keep it a secret.",
+      "old_cz": "Jelikož jsem si musel případ Tomitake-sana nechat pro sebe, bylo tohle téma, u kterého jsem musel za každou cenu předstírat, že o ničem nevím.",
+      "new_cz": "Když jsem si musel případ Tomitake-sana nechat pro sebe, nezbývalo mi než u tohohle tématu za každou cenu předstírat, že o ničem nevím.",
+      "severity": "minor",
+      "reason": "Opakování slovesa „musel“ v jedné větě a těžkopádná úřednická stavba „Jelikož..., bylo tohle téma, u kterého...“."
+    },
+    {
+      "id": 108,
+      "speaker": "Vypravěč",
+      "en": "...To be 'demoned away.' By the context it was used in, I would guess it's similar to being spirited away.",
+      "old_cz": "...Podle toho, jak ten výraz použily, a ze souvislostí bych hádal, že jde o obdobu únosu duchy — jen že tady člověka unese démon.",
+      "new_cz": "...Podle toho, jak ten výraz použily, a ze souvislostí bych hádal, že jde o obdobu únosu duchy — jen s tím, že tady člověka unese démon.",
+      "severity": "minor",
+      "reason": "Rozdělené „jen že“ působí jako pravopisná chyba spojky „jenže“; „jen s tím, že“ čistěji vyjadřuje zamýšlený rozdíl."
+    },
+    {
+      "id": 134,
+      "speaker": "Vypravěč",
+      "en": "As I continued to learn more and more, I felt like I had fallen past the point of no return...",
+      "old_cz": "Stejně jako dosud, čím víc se toho dozvím, tím hlouběji a hlouběji... propadnu někam, odkud už nebude návratu...",
+      "new_cz": "Stejně jako dosud — čím víc se toho dozvím, tím hlouběji a hlouběji... se budu propadat někam, odkud už nebude návratu...?",
+      "severity": "minor",
+      "reason": "Stupňovaná vazba „čím víc..., tím hlouběji“ drhne s dokonavým „propadnu“ a chyběl tázací tón úvahy podle JP (のだろうか)."
+    },
+    {
+      "id": 147,
+      "speaker": "Vypravěč",
+      "en": "There was a thumbtack stuck on the back of my chair with tape.",
+      "old_cz": "Na opěradle mé židle byl kdovíkdy izolepou přilepený připínáček.",
+      "new_cz": "Na opěradlo mé židle někdo kdovíkdy izolepou přilepil připínáček.",
+      "severity": "minor",
+      "reason": "Kostrbatě nahloučený trpný rod „byl kdovíkdy izolepou přilepený“; činný rod se čte svižněji a přirozeněji."
+    },
+    {
+      "id": 167,
+      "speaker": "Vypravěč",
+      "en": "Not caring one bit, I made her eat a flick to the forehead.",
+      "old_cz": "Nehledě na nic jsem jí uštědřil pořádný frček do čela.",
+      "new_cz": "Kašlal jsem na to a uštědřil jí pořádný frček do čela.",
+      "severity": "minor",
+      "reason": "„Nehledě na nic“ zní v Keiichiho živém klukovském monologu příliš knižně a strnule."
+    },
+    {
+      "id": 173,
+      "speaker": "Chie",
+      "en": " Don't pick on the younger kids, Maebara-kun!",
+      "old_cz": " Maebara-kun, nesmíš šikanovat mladší spolužáky!",
+      "new_cz": " Maebara-kun, nesmíš ubližovat mladším spolužákům!",
+      "severity": "major",
+      "reason": "„Šikanovat“ je na běžné napomenutí za frček zbytečně silné a ruší slovní návaznost na Satoko v ID 170 („ubližujeee“ / JP いじめた -> いじめて)."
+    },
+    {
+      "id": 181,
+      "speaker": "Vypravěč",
+      "en": "In any case, I apologized, even if it was in a completely insincere tone of voice.",
+      "old_cz": "Pro jistotu jsem se omluvil, i když naprosto otráveným a bezvýrazným tónem.",
+      "new_cz": "Každopádně jsem se omluvil, i když naprosto otráveným a bezvýrazným tónem.",
+      "severity": "minor",
+      "reason": "„Pro jistotu“ významově nesedí v situaci, kdy ho učitelka k omluvě přímo přinutila (EN „In any case“, JP とりあえず)."
+    },
+    {
+      "id": 187,
+      "speaker": "Vypravěč",
+      "en": "With the boring classes finished, school was finally over for the day.",
+      "old_cz": "Nudné vyučování skončilo a konečně je tu čas po škole.",
+      "new_cz": "Nudné vyučování skončilo a konečně máme po škole.",
+      "severity": "minor",
+      "reason": "„je tu čas po škole“ zní strnule a nepřirozeně."
+    },
+    {
+      "id": 199,
+      "speaker": "Vypravěč",
+      "en": "Mion looked over her shoulder as we made eye contact. She slowly tapped her palm with her fist as her face suddenly lit up.",
+      "old_cz": "Když jsem se otočil na Mion a střetl se s jejím pohledem, zničehonic plácla pěstí do dlaně a vyhrkla.",
+      "new_cz": "Když jsem se otočil na Mion a střetl se s jejím pohledem, najednou plácla pěstí do dlaně a vykřikla.",
+      "severity": "minor",
+      "reason": "Sloveso „vyhrkla.“ samotné na konci věty bez přímé řeči působí uťatě; „vykřikla.“ stojí samostatně mnohem lépe a odpovídá JP 叫んだ."
+    },
+    {
+      "id": 221,
+      "speaker": "Keiichi",
+      "en": "\"But that... wouldn't you call that a part-time job?",
+      "old_cz": "\"Ale tomu... neříká se tomu brigáda?",
+      "new_cz": "\"Ale... neříká se tomu náhodou brigáda?",
+      "severity": "minor",
+      "reason": "Zbytečné opakování zájmena „tomu“ hned po sobě („Ale tomu... neříká se tomu“)."
+    },
+    {
+      "id": 290,
+      "speaker": "Vypravěč",
+      "en": " ...They were just the suspect cards... but I noticed something strange.",
+      "old_cz": " ...Jsou to jen obyčejné karty pachatelů... ale něco na nich nesedělo.",
+      "new_cz": " ...Byly to jen obyčejné karty pachatelů... ale něco na nich nesedělo.",
+      "severity": "major",
+      "reason": "Chybný posun slovesného času uprostřed věty („Jsou to... ale nesedělo“) i po minulém čase v ID 289."
+    },
+    {
+      "id": 300,
+      "speaker": "Vypravěč",
+      "en": "Or at least, every card besides this one has the name of a club member.",
+      "old_cz": "Přinejmenším kromě tohohle jména patří všechny ostatní členům klubu.",
+      "new_cz": "Přinejmenším všechna ostatní jména kromě tohohle patří členům klubu.",
+      "severity": "major",
+      "reason": "Chybný rod zájmena („všechny ostatní“ místo středního rodu „všechna ostatní“ k „jména“) a kostrbatý slovosled „Přinejmenším kromě tohohle jména“."
+    },
+    {
+      "id": 306,
+      "speaker": "Vypravěč",
+      "en": "Being rushed by Rena, I finished up quickly.",
+      "old_cz": "Reniino pobídnutí mě vytrhlo ze zamyšlení.",
+      "new_cz": "Renino pobídnutí mě vytrhlo ze zamyšlení.",
+      "severity": "major",
+      "reason": "Chybně utvořené přivlastňovací přídavné jméno „Reniino“ místo správného „Renino“ (od Rena, konzistentně se zbytkem textu)."
+    },
+    {
+      "id": 326,
+      "speaker": "Rena",
+      "en": "\"Ah, um... I'm not saying it to be mean!",
+      "old_cz": "\"A-Ale... neříkám to ze schválnosti!",
+      "new_cz": "\"A-Ale... neříkám to ze zlomyslnosti!",
+      "severity": "minor",
+      "reason": "Nepřirozená kolokace „říkat ze schválnosti“; „ze zlomyslnosti“ je přirozenější a přesně odpovídá JP 意地悪 / EN „to be mean“."
+    },
+    {
+      "id": 346,
+      "speaker": "Keiichi",
+      "en": "\"Ah, sorry.",
+      "old_cz": "\"Ach, promiň.",
+      "new_cz": "\"Aha, promiň.",
+      "severity": "minor",
+      "reason": "„Ach, promiň.“ zní z úst Keiichiho knižně a nepřirozeně."
+    },
+    {
+      "id": 357,
+      "speaker": "Rena",
+      "en": "\"...Keiichi-kun, are you tired, maybe...?",
+      "old_cz": "\"...Keiichi-kun, nejsi unavený, asi...?",
+      "new_cz": "\"...Keiichi-kun, ty jsi asi unavený...?",
+      "severity": "major",
+      "reason": "Kostrbatá překladatelština „nejsi unavený, asi...?“; nová formulace zní přirozeně a dobře navazuje na „...Asi?“ v ID 358."
+    },
+    {
+      "id": 383,
+      "speaker": "Vypravěč",
+      "en": "...I wondered if Rena also experienced the slight bit of alienation last year that I was feeling right now.",
+      "old_cz": "Cítila loni i Rena ten jemný pocit odcizení, který teď prožívám já?",
+      "new_cz": "Cítila loni i Rena ten lehký pocit odcizení, který teď prožívám já?",
+      "severity": "minor",
+      "reason": "Nepřirozená kolokace „jemný pocit odcizení“; „lehký pocit odcizení“ zní přirozeněji."
+    },
+    {
+      "id": 386,
+      "speaker": "Keiichi",
+      "en": "\"I'd like to hear about when you first came to Hinamizawa.",
+      "old_cz": "\"Rád bych slyšel o tom, když jsi přišla do školy v Hinamizawě.",
+      "new_cz": "\"Rád bych slyšel o době, kdy jsi přestoupila do Hinamizawy.",
+      "severity": "major",
+      "reason": "Chybná a kostrbatá vazba „slyšel o tom, když“."
+    },
+    {
+      "id": 394,
+      "speaker": "Vypravěč",
+      "en": "Rena told me all the details of when she had moved here.",
+      "old_cz": "Rena mi do detailů vyprávěla o tom, když se sem přistěhovala.",
+      "new_cz": "Rena mi do detailů vyprávěla o tom, jak se sem přistěhovala.",
+      "severity": "major",
+      "reason": "Chybná a kostrbatá vazba „vyprávěla o tom, když“."
+    },
+    {
+      "id": 432,
+      "speaker": "Rena",
+      "en": "\"I began making more friends besides Mii-chan after that... but, yeah.",
+      "old_cz": "\"Postupně jsem se skamarádila i s ostatními kromě Mii-chan... ale, no.",
+      "new_cz": "\"Postupně jsem se skamarádila i s ostatními, nejen s Mii-chan... ale, no.",
+      "severity": "minor",
+      "reason": "Kostrbaté „s ostatními kromě Mii-chan“; „i s ostatními, nejen s Mii-chan“ zní v češtině přirozeněji."
+    },
+    {
+      "id": 434,
+      "speaker": "Rena",
+      "en": " That I had finally felt like I had gotten used to it here.\"",
+      "old_cz": " Teprve tehdy mi došlo, že jsem tu konečně zapadla.\"",
+      "new_cz": " Teprve tehdy mi došlo, že jsem sem konečně zapadla.\"",
+      "severity": "minor",
+      "reason": "Sloveso „zapadnout“ se v češtině pojí se směrovým „sem“ (kam), nikoli „tu“ (kde)."
+    },
+    {
+      "id": 436,
+      "speaker": "Vypravěč",
+      "en": "...I guess when they finally told me about Oyashiro-sama, I'd be considered one of them.",
+      "old_cz": "...Uznají mě za jednoho z nich teprve ve chvíli, kdy se mi svěří s Oyashiro-samou?",
+      "new_cz": "...Uznají mě za jednoho z nich teprve ve chvíli, kdy mi poví o Oyashiro-samovi?",
+      "severity": "major",
+      "reason": "Nepřirozená vazba „svěří s Oyashiro-samou“ (svěřit se lze s tajemstvím, ne s osobou/božstvem)."
+    },
+    {
+      "id": 451,
+      "speaker": "Keiichi",
+      "en": "\"Hey, Rena.",
+      "old_cz": "\"Poslyš, Reno.",
+      "new_cz": "\"Hele, Reno.",
+      "severity": "minor",
+      "reason": "„Poslyš“ zní z úst Keiichiho příliš knižně; „Hele“ odpovídá jeho hovorovému hlasu i JP なぁ."
+    },
+    {
+      "id": 470,
+      "speaker": "Vypravěč",
+      "en": "...But she came back at me in a way I didn't expect.",
+      "old_cz": "...Jenže Reniina reakce byla úplně jiná, než jsem čekal.",
+      "new_cz": "...Jenže Renina reakce byla úplně jiná, než jsem čekal.",
+      "severity": "major",
+      "reason": "Chybně utvořené přivlastňovací jméno „Reniina“ místo správného „Renina“ (od Rena)."
+    },
+    {
+      "id": 477,
+      "speaker": "Vypravěč",
+      "en": "With how her gaze pierced through me, I couldn't believe this was the same Rena.",
+      "old_cz": "Ostrý, pronikavý pohled, o kterém se vůbec nedalo uvěřit, že patří Reně, mě probodl přímo do očí.",
+      "new_cz": "Ostrý, pronikavý pohled, o kterém se vůbec nedalo uvěřit, že patří Reně, se mi zabodl přímo do očí.",
+      "severity": "minor",
+      "reason": "Kostrbatá vazba „probodl mě přímo do očí“; „se mi zabodl přímo do očí“ zní přirozeněji."
+    },
+    {
+      "id": 505,
+      "speaker": "Vypravěč",
+      "en": "I swallowed hard...",
+      "old_cz": "Zhluboka jsem polkl...",
+      "new_cz": "Těžce jsem polkl...",
+      "severity": "major",
+      "reason": "Chybná kolokace „zhluboka polkl“ (zhluboka se člověk nadechne, ale polkne těžce / naprázdno; EN „swallowed hard“)."
+    },
+    {
+      "id": 527,
+      "speaker": "Vypravěč",
+      "en": "Rena's scream echoed through the trees...",
+      "old_cz": "Reniin výkřik se rozlehl ozvěnou mezi stromy...",
+      "new_cz": "Renin výkřik se rozlehl ozvěnou mezi stromy...",
+      "severity": "major",
+      "reason": "Chybně utvořené přivlastňovací jméno „Reniin“ místo správného „Renin“."
+    },
+    {
+      "id": 535,
+      "speaker": "Vypravěč",
+      "en": "I had held my breath for so long, I could feel myself suffocating...",
+      "old_cz": "Po nekonečně dlouhou dobu, kdy jsem se už málem dusil, mi ta věc doslova brala dech...",
+      "new_cz": "Po nekonečně dlouhou dobu, kdy jsem se už málem dusil, mi ta bytost doslova zastavovala dech...",
+      "severity": "minor",
+      "reason": "„brala dech“ má spíš kladný/romantický nádech a „ta věc“ rozbíjí konzistenci s „ta bytost“ (ID 532, 554); „zastavovala dech“ lépe vystihuje JP 息の根を止められていた."
+    },
+    {
+      "id": 539,
+      "speaker": "Vypravěč",
+      "en": "...It didn't matter that it was Rena's usual smile... It chilled me to the bone.",
+      "old_cz": "...Přestože to byl ten samý jemný Reniin úsměv jako vždycky... stál jsem tam jako přimražený.",
+      "new_cz": "...Přestože to byl ten samý jemný Renin úsměv jako vždycky... stál jsem tam jako přimražený.",
+      "severity": "major",
+      "reason": "Chybně utvořené přivlastňovací jméno „Reniin“ místo správného „Renin“."
+    },
+    {
+      "id": 543,
+      "speaker": "Vypravěč",
+      "en": "Whoever this was with Rena's face was going to chew my nose right off...!!",
+      "old_cz": "Ten kdosi s Reniinou tváří mi ukousne nos...!!",
+      "new_cz": "Ten kdosi s Reninou tváří mi ukousne nos...!!",
+      "severity": "major",
+      "reason": "Chybně utvořené přivlastňovací jméno „Reniinou“ místo správného „Reninou“."
+    },
+    {
+      "id": 561,
+      "speaker": "Vypravěč",
+      "en": "...I wasn't able to lift a finger until Rena was out of sight.",
+      "old_cz": "...Nakonec jsem nedokázal pohnout ani prstem, dokud mi Reniina záda nezmizela z dohledu.",
+      "new_cz": "...Nakonec jsem nedokázal pohnout ani prstem, dokud mi Renina záda nezmizela z dohledu.",
+      "severity": "major",
+      "reason": "Chybně utvořené přivlastňovací jméno „Reniina“ místo správného „Renina“."
+    },
+    {
+      "id": 565,
+      "speaker": "Vypravěč",
+      "en": "I was finally able to form a coherent thought and asked myself once again.",
+      "old_cz": "Z hloubi hrdla jsem ze sebe sotva vypravil hlas a znovu si položil tu samou otázku.",
+      "new_cz": "Z hloubi hrdla jsem ze sebe stěží vymáčkl hlas a znovu si položil tu samou otázku.",
+      "severity": "minor",
+      "reason": "Nepřirozená kolokace „vypravil hlas“ (vypravit ze sebe lze slovo, hlas se ze sebe vymáčkne — JP 声を搾り出し)."
+    },
+    {
+      "id": 584,
+      "speaker": "Vypravěč",
+      "en": "...I went downstairs and picked up the receiver anyway.",
+      "old_cz": "...Pro jistotu jsem sešel dolů a zvedl sluchátko.",
+      "new_cz": "...Každopádně jsem sešel dolů a zvedl sluchátko.",
+      "severity": "minor",
+      "reason": "„Pro jistotu“ nedává při zvedání zvonícího telefonu dobrý smysl (EN „anyway“, JP とりあえず)."
+    },
+    {
+      "id": 614,
+      "speaker": "Vypravěč",
+      "en": "He really beat around the bush there. His adult conversational skills left me slack-jawed.",
+      "old_cz": "Nad tou jeho obšírnou, dospěláckou taktikou kolem horké kaše jsem jen bezradně zíral.",
+      "new_cz": "Nad tím jeho zdlouhavým, dospěláckým chozením kolem horké kaše mi na chvíli došla slova.",
+      "severity": "major",
+      "reason": "Kostrbatá kontaminace „taktikou kolem horké kaše“ a nepřirozené „zíral“ při telefonátu (JP 閉口する = ztratit řeč / zůstat v rozpacích)."
+    },
+    {
+      "id": 622,
+      "speaker": "Keiichi",
+      "en": "\"Um, Ooishi-san.",
+      "old_cz": "\"Víte, Ooishi-san.",
+      "new_cz": "\"Ehm, Ooishi-san.",
+      "severity": "minor",
+      "reason": "Opakování slova „Víte“ hned za sebou v ID 622 a 623 („Víte, Ooishi-san. ...Víte, co znamená...“)."
+    },
+    {
+      "id": 625,
+      "speaker": "Ooishi",
+      "en": "\"Hm... I believe... that's when somebody suddenly vanishes because they've been abducted by a demon.",
+      "old_cz": "\"Hmm... jde o to, že člověka unese démon a ten pak beze stopy zmizí.",
+      "new_cz": "\"Hmm... jde o to, že někdo zničehonic zmizí, protože ho unesl démon.",
+      "severity": "major",
+      "reason": "Zavádějící reference zájmena „ten“ ve větě „člověka unese démon a ten pak beze stopy zmizí“ – zní to, jako by zmizel démon."
+    },
+    {
+      "id": 638,
+      "speaker": "Ooishi",
+      "en": " ...You see... long ago, Hinamizawa was feared as the village where demons reside.\"",
+      "old_cz": " ......Víte, Hinamizawa se kdysi dávno s obavami nazývala vesnicí, kde přebývají démoni.\"",
+      "new_cz": " ......Víte, lidé se kdysi dávno Hinamizawy báli a říkali jí vesnice, kde přebývají démoni.\"",
+      "severity": "minor",
+      "reason": "Kostrbaté a knižní „se kdysi dávno s obavami nazývala“; nová formulace zní přirozeně a přesněji vystihuje JP 呼ばれて恐れられていた."
+    },
+    {
+      "id": 674,
+      "speaker": "Vypravěč",
+      "en": "So they posted tons of wanted posters with his face on them.",
+      "old_cz": "Policie nechala vytisknout spoustu letáků s jeho fotografií.",
+      "new_cz": "Policie nechala vytisknout spoustu pátracích letáků s jeho fotografií.",
+      "severity": "minor",
+      "reason": "Samotné „letáků s jeho fotografií“ působí nejasně; „pátracích letáků“ přesně odpovídá JP 手配書 / EN „wanted posters“."
+    },
+    {
+      "id": 678,
+      "speaker": "Vypravěč",
+      "en": "Even if it was an outrageous hypothesis, I couldn't simply laugh it off...",
+      "old_cz": "Tak odvážnou hypotézu... teď nemůžu jen tak smést ze stolu smíchem.",
+      "new_cz": "Tak odvážnou hypotézu... teď nemůžu jen tak odbýt smíchem.",
+      "severity": "major",
+      "reason": "Kostrbatá kontaminace dvou frází „smést ze stolu smíchem“; „odbýt smíchem“ je přirozená čeština."
+    },
+    {
+      "id": 700,
+      "speaker": "Keiichi",
+      "en": " The Shinto priest died of illness.",
+      "old_cz": " Kněz zemřel na nemoc.",
+      "new_cz": " Kněz podlehl nemoci.",
+      "severity": "minor",
+      "reason": "„zemřel na nemoc“ zní jako doslovná překladatelština z EN „died of illness“; „podlehl nemoci“ je přirozenější."
+    },
+    {
+      "id": 724,
+      "speaker": "Ooishi",
+      "en": " It's still under investigation...",
+      "old_cz": " Jestli se stalo obětí zločinu, nebo co se vlastně stalo...",
+      "new_cz": " Jestli se stalo obětí zločinu, nebo jak to vlastně bylo...",
+      "severity": "minor",
+      "reason": "Zbytečné opakování slovesa „stalo“ v jedné větě („stalo obětí... co se vlastně stalo“)."
+    },
+    {
+      "id": 758,
+      "speaker": "Vypravěč",
+      "en": "It would have really stood out if it were all married couples... except it's not just married couples, but parents and children as well.",
+      "old_cz": "Zatímco jinak nápadně často umírají manželské páry, jen tady to nebyl pár, ale rodič a dítě.",
+      "new_cz": "Zatímco jinak jsou nápadně často oběťmi manželské páry, jen tady to nebyli manželé, ale rodič a dítě.",
+      "severity": "major",
+      "reason": "Věcná nepřesnost: manželské páry neumíraly oba (vždy jeden zemřel a druhý zmizel); JP 被害 znamená obecně oběti/postižené."
+    },
+    {
+      "id": 776,
+      "speaker": "Vypravěč",
+      "en": "Once belonged to the one who was demoned away.",
+      "old_cz": "patřila klukovi, kterého postihlo Onikakushi",
+      "new_cz": "patřila klukovi, který se stal obětí Onikakushi",
+      "severity": "major",
+      "reason": "Úprava pro čistou syntaktickou návaznost rozdělené věty ID 774–778 (viz ID 778)."
+    },
+    {
+      "id": 778,
+      "speaker": "Vypravěč",
+      "en": "It was his seat!?",
+      "old_cz": "který beze stopy zmizel?!",
+      "new_cz": "a beze stopy zmizel?!",
+      "severity": "major",
+      "reason": "Rozbitá gramatická návaznost v rozdělené větě ID 774–778 („kterého postihlo Onikakushi ...který beze stopy zmizel?!“ bez čárky/spojky); se změnou v ID 776 nyní věta plynule navazuje."
+    },
+    {
+      "id": 790,
+      "speaker": "Vypravěč",
+      "en": "...That was why I wanted to say it was a plot crafted by man and not the work of a curse.",
+      "old_cz": "...Právě proto si chci namluvit, že to není žádné prokletí, ale něčí lidské spiknutí.",
+      "new_cz": "...Právě proto si chci namluvit, že to není žádné prokletí, ale něčí spiknutí.",
+      "severity": "minor",
+      "reason": "Zbytečný pleonasmus „něčí lidské spiknutí“."
+    },
+    {
+      "id": 809,
+      "speaker": "Vypravěč",
+      "en": "She said it in a way that made me think she had a concrete reason behind it.",
+      "old_cz": "Řekla to způsobem, z něhož bylo cítit, že má nějaký konkrétní důvod si to myslet.",
+      "new_cz": "Z jejího tónu bylo cítit, že má nějaký konkrétní důvod si to myslet.",
+      "severity": "minor",
+      "reason": "Opakování slovesa „Řekla“ na začátku dvou po sobě jdoucích vět (ID 808–809) a knižní vazba „způsobem, z něhož“."
+    },
+    {
+      "id": 813,
+      "speaker": "Vypravěč",
+      "en": "She was frightened.",
+      "old_cz": "Reniin strach.",
+      "new_cz": "Renin strach.",
+      "severity": "major",
+      "reason": "Chybně utvořené přivlastňovací jméno „Reniin“ místo správného „Renin“ (od Rena)."
+    },
+    {
+      "id": 814,
+      "speaker": "Vypravěč",
+      "en": "Her sudden change in demeanor.",
+      "old_cz": "Reniina náhlá proměna.",
+      "new_cz": "Renina náhlá proměna.",
+      "severity": "major",
+      "reason": "Chybně utvořené přivlastňovací jméno „Reniina“ místo správného „Renina“ (od Rena)."
+    },
+    {
+      "id": 832,
+      "speaker": "Keiichi's dad",
+      "en": "\"Keiichi~ Get the door, please~.\"",
+      "old_cz": "\"Keiichi~, pojď mi na chvilku otevřít~.\"",
+      "new_cz": "\"Keiichi~, pojď mi prosím otevřít~.\"",
+      "severity": "minor",
+      "reason": "„pojď mi na chvilku otevřít“ nedává v kontextu dobrý smysl (táta chce vejít dovnitř s podnosem); japonské ちょっと zde slouží jen jako zdvořilé zmírnění výzvy."
+    },
+    {
+      "id": 911,
+      "speaker": "Vypravěč",
+      "en": "You could easily hear everything being said inside.",
+      "old_cz": "Všechno, co se řekne uvnitř, je za nimi slyšet skoro bez zábran.",
+      "new_cz": "Všechno, co se řekne uvnitř, je přes ně slyšet skoro bez překážek.",
+      "severity": "minor",
+      "reason": "Nepřirozená kolokace „slyšet bez zábran“; „přes ně slyšet skoro bez překážek“ zní přirozeněji."
+    },
+    {
+      "id": 920,
+      "speaker": "Vypravěč",
+      "en": "Just now... as I was talking to Ooishi-san... With my back turned, Rena was standing a mere six feet away... the whole time...?",
+      "old_cz": "Před chvílí... když jsem mluvil s Ooishi-sanem... jen dvě stě centimetrů za mými zády... tam celou tu dobu stála Rena...?",
+      "new_cz": "Před chvílí... když jsem mluvil s Ooishi-sanem... pouhé dva metry za mými zády... celou tu dobu stála Rena...?",
+      "severity": "minor",
+      "reason": "„dvě stě centimetrů“ zní v češtině nepřirozeně oproti „pouhé dva metry“ a nadbytečné „tam“ po „za mými zády“ zdvojuje určení místa."
+    }
+  ]
+}

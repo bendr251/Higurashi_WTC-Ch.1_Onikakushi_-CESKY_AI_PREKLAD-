@@ -1,0 +1,33 @@
+{
+  "file": "zonik_tips_01_vm0x_n01.txt",
+  "total_lines": 6,
+  "fixes": [
+    {
+      "id": 3,
+      "speaker": "Keiichi",
+      "en": " It's impossible to challenge me by birthday!!",
+      "old_cz": " Vyzvat mě ohledně narozenin nemá vůbec cenu!!",
+      "new_cz": " Soupeřit se mnou v narozeninách nemá vůbec cenu!!",
+      "severity": "minor",
+      "reason": "Úřednická vazba 'Vyzvat mě ohledně narozenin' se nehodí ke Keiichiho hovorovému projevu."
+    },
+    {
+      "id": 4,
+      "speaker": "Keiichi",
+      "en": " ... We can compete over who's the oldest if you like, with punishment, of course!\"",
+      "old_cz": " ...Jestli chceš, můžeme si klidně zasoutěžit, kdo je starší — samozřejmě s trestem!\"",
+      "new_cz": " ...Jestli chceš, můžeme si klidně zasoutěžit v tom, kdo je starší — samozřejmě s trestem!\"",
+      "severity": "minor",
+      "reason": "Doplnění vazby 'v tom' pro přirozenější českou syntaxi ('zasoutěžit, kdo' znělo neúplně)."
+    },
+    {
+      "id": 6,
+      "speaker": "Vypravěč",
+      "en": "... Given how panicked she is, I can be sure she isn't confident in winning.",
+      "old_cz": "...Podle toho, jak moc je rozhozená, si můžu být jistý, že si na výhru moc nevěří.",
+      "new_cz": "...Podle toho, jak je rozhozená, si můžu být jistý, že si na výhru moc nevěří.",
+      "severity": "minor",
+      "reason": "Odstranění zbytečného opakování slova 'moc' v jedné větě."
+    }
+  ]
+}

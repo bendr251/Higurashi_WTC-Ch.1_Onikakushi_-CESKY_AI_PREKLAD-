@@ -1,0 +1,87 @@
+{
+  "file": "onik_tips_17.txt",
+  "total_lines": 97,
+  "fixes": [
+    {
+      "id": 13,
+      "speaker": "Ooishi",
+      "en": " While one is up for election, the other one holds an assembly, and they double up their campaign activities.",
+      "old_cz": " Když má jeden z nich volby, druhý vedle toho uspořádá přednášku, a jedou tak volební kampaň dvojitě.",
+      "new_cz": " Když má jeden z nich volby, druhý souběžně uspořádá přednášku, a vedou tak dvojí volební kampaň.",
+      "severity": "minor",
+      "reason": "Kostrbatá vazba \"vedle toho uspořádá\" a \"jedou kampaň dvojitě\" — nahrazeno plynulejším \"souběžně uspořádá\" a \"vedou dvojí volební kampaň\"."
+    },
+    {
+      "id": 44,
+      "speaker": "Ooishi",
+      "en": " Ma'am, I'll take another bowl.\"",
+      "old_cz": " ...Paní, mně prosím ještě jednu.\"",
+      "new_cz": " ...Paní, mně prosím ještě jednu misku.\"",
+      "severity": "minor",
+      "reason": "Visící zájmeno \"jednu\" bez předchozího podstatného jména ženského rodu; doplnění \"misku\" odpovídá EN \"another bowl\" a působí přirozeněji."
+    },
+    {
+      "id": 46,
+      "speaker": "Vypravěč",
+      "en": "Our snot-nosed career police chief couldn't handle being yelled at by them. They're like yakuza...",
+      "old_cz": "Když na vás spustí řev takovíhle poloviční jakuzové a poloviční politici, pro našeho mladého kariérního ředitele s mokrým diplomem to musela být pěkná rána...",
+      "new_cz": "Když na něj zařvou takovíhle chlapi na pomezí politiků a jakuzy, pro našeho mladého kariérního ředitele s ještě mokrým diplomem to musí být pěkně krušné...",
+      "severity": "major",
+      "reason": "Střet osoby a času (\"na vás spustí\" vs. \"pro ředitele ... musela být\"), krkolomné \"poloviční jakuzové a poloviční politici\" a opakování \"spustí řev\" z ID 41."
+    },
+    {
+      "id": 50,
+      "speaker": "Ooishi",
+      "en": "\"Goodness, me?",
+      "old_cz": "\"Ale, mě?",
+      "new_cz": "\"Copak, mě?",
+      "severity": "minor",
+      "reason": "\"Ale, mě?\" zní trochu nepřirozeně a hned v navazujícím ID 51 se opakuje slovo \"ale\" (\"To je mi ale záhada.\")."
+    },
+    {
+      "id": 66,
+      "speaker": "Ooishi",
+      "en": " This month has been a bunch of losses for me, so my wallet was feeling the pinch.",
+      "old_cz": " Tenhle měsíc jsem jenom prohrával, takže peněženka už pěkně skřípala.",
+      "new_cz": " Tenhle měsíc jsem jenom prohrával, takže peněženka už mlela z posledního.",
+      "severity": "major",
+      "reason": "Nepřirozený idiom \"peněženka už pěkně skřípala\" (a opakování slova \"pěkně\" z ID 65); nahrazeno přirozeným \"mlela z posledního\"."
+    },
+    {
+      "id": 81,
+      "speaker": "Vypravěč",
+      "en": "Even though he could still rattle off, it looked like his legs were already jelly.",
+      "old_cz": "Jazyk se vedoucímu ještě rozvazoval slušně, ale nohy už měl očividně jako z gumy.",
+      "new_cz": "Pusa vedoucímu ještě jela slušně, ale nohy už měl očividně jako z gumy.",
+      "severity": "major",
+      "reason": "Chybné použití idiomu \"rozvazoval se mu jazyk\" (znamená začít mluvit otevřeně, nikoli plynule/rychle mluvit navzdory opilosti jako v JP/EN)."
+    },
+    {
+      "id": 85,
+      "speaker": "Ooishi",
+      "en": " Best wishes...!\"",
+      "old_cz": " Vše nejlepší...!\"",
+      "new_cz": " Mějte se krásně...!\"",
+      "severity": "major",
+      "reason": "Doslovný kalk z EN \"Vše nejlepší...!\" při loučení u taxíku zní česky jako přání k narozeninám."
+    },
+    {
+      "id": 110,
+      "speaker": "Ooishi",
+      "en": " Considering how our pay comes from the public's hard-earned taxes,",
+      "old_cz": " Když uvážíme, že naše platy jdou z těžce vydělaných daní občanů,",
+      "new_cz": " Když uvážíme, že naše platy jdou z těžce vydělaných peněz daňových poplatníků,",
+      "severity": "major",
+      "reason": "Překladatelština z EN \"hard-earned taxes\" — v češtině se nevydělávají daně, ale peníze daňových poplatníků."
+    },
+    {
+      "id": 127,
+      "speaker": "Vypravěč",
+      "en": "It looked like he still had something to say, but he just smiled wryly and waved. I waved in return.",
+      "old_cz": "Vedoucí oddělení vypadal, že chce ještě něco dodat, ale nakonec se jen kysele usmál a zamával mi. Na oplátku jsem mu také zamával.",
+      "new_cz": "Vedoucí oddělení vypadal, že chce ještě něco dodat, ale nakonec se jen kysele usmál a zamával mi. Mávnutím jsem mu odpověděl.",
+      "severity": "minor",
+      "reason": "\"Na oplátku jsem mu také zamával\" působí knižně/doslovně (\"in return\") a opakuje sloveso \"zamával\"; \"Mávnutím jsem mu odpověděl\" je plynulejší a blíže JP."
+    }
+  ]
+}

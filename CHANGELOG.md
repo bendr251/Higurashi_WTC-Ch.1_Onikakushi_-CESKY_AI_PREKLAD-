@@ -5,6 +5,26 @@ Kompatibilita: **07th-Mod** (japonský dabing + necenzurovaný obsah)
 
 ---
 
+## v1.5 (2026-12-31)
+### Kompletní AI literární korektura celé hry
+- **Kompletní redakce všech 80 skriptů hry (12 658 řádků):** Celý hlavní příběh (Prolog, Den 0, kapitoly 1–11), všech 20 Tipů, bonusová část (*Závěrečná debata*) i obě větve 07th-Modu prošly systematickou jazykovou a literární korekturou v kontextu scén.
+- **Vylepšeno celkem 1 315 řádků (430 zásadních a 885 stylistických úprav):**
+  - Odstraněny kostrbaté formulace, doslovné překlady z angličtiny („překladatelština“) a zbytečné opakování slov v těsně sousedících větách.
+  - Opraveny drobné významové nepřesnosti, slovní záměny a předložkové vazby (např. *odplata* → *oplátka*, *zajížďka* → *zacházka* při chůzi pěšky, *kámen na tuš* → *mistička na tuš*, *odpočítávala* → *počítala* na prstech, *na zapadákově* → *v zapadákově*).
+  - Sjednocen a uhlazen mluvený projev postav i přirozené přechody u rozdělených dialogů (včetně Reniných dovětků *„…viď? Viď?“* a *„…dobře? Dobře!“* místo strojeného *„…asi?“ / „…ano?“*).
+
+---
+
+## v1.4 (2026-12-31)
+### Jazyková korektura a přirozenější čeština
+- **Opraveny nepřirozené koncovky „, ano.“ u Riky** v 1. kapitole (např. *„…Tak, předsedkyně Mii, zavel prosím k jídlu!“*), které vznikly doslovným převodem jejího japonského řečového tiku.
+- **Vyčištěny drobné anglicismy a kostrbaté formulace napříč celou hrou:**
+  - *„detektive Ooishi-san“* → *„Ooishi-san“* (odstraněno zdvojené oslovení),
+  - *„Aye aye, sir, věru!!!“* → *„Rozkaz, pane, věru!!!“*,
+  - *„nějaký ječný čaj“* → *„ječný čaj“*, *„udělat rozhodnutí“* → *„rozhodnout se“*, *„Díky za optání, ano.“* → *„Ano, díky za optání.“*, *„Nemůžu si pomoct, ale doufám…“* → *„Snad…“* a zjemněno opakování *„však víš“* u Riky.
+
+---
+
 ## v1.3 (2026-12-30)
 ### Opravy vzhledu menu a UI
 - **Obnoven originální grafický styl všech tlačítek a dialogových oken:** Všechna přeložená tlačítka v hlavním menu (*NOVÁ HRA*, *POKRAČOVAT*, *NASTAVENÍ*, *EXTRA*, *KONEC*), v herním menu, v potvrzovacích oknech (*OPRAVDU?*, *ANO / NE*, *ULOŽIT POZICI?*, *NAČÍST POZICI?*, *SMAZAT ULOŽENÍ?*), u tlačítka *ZAVŘÍT*, *ZPĚT* i u rychlého ukládání nyní mají přesné původní bílé orámování, vnější záři a styl písma (černé písmo s bílou září v klidovém stavu, bílé při najetí myší a tmavé při stisku) – k nerozeznání od originálu.

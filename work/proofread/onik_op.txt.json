@@ -1,0 +1,69 @@
+{
+  "file": "onik_op.txt",
+  "total_lines": 57,
+  "fixes": [
+    {
+      "id": 1,
+      "speaker": "Vypravěč",
+      "en": " having my body ripped apart would've been far better.",
+      "old_cz": " bylo by mnohem lepší nechat si rozervat tělo.",
+      "new_cz": " bylo by mnohem lepší mít rozervané tělo.",
+      "severity": "major",
+      "reason": "Vazba 'nechat si rozervat tělo' je doslovná překladatelština z anglického 'having my body ripped apart' a v češtině navozuje dojem dobrovolného úkonu. 'mít rozervané tělo' zní přirozeně a přesně odpovídá originálu."
+    },
+    {
+      "id": 9,
+      "speaker": "Vypravěč",
+      "en": "And those tears... those tears making a mess of my face...",
+      "old_cz": "A ty slzy... ty další slzy mi z obličeje udělaly úplnou spoušť...",
+      "new_cz": "A ty slzy... další slzy mi celý obličej jen ještě víc zmáčely...",
+      "severity": "major",
+      "reason": "'udělaly z obličeje úplnou spoušť' je doslovný kalk anglického 'making a mess of my face', který v češtině v kontextu slz zní nepřirozeně až zavádějícím způsobem (spíš jako fyzická devastace)."
+    },
+    {
+      "id": 19,
+      "speaker": "Vypravěč",
+      "en": "If she had no tears to shed for me,",
+      "old_cz": "Jestliže ona neměla žádné slzy, které by pro mě uronila,",
+      "new_cz": "Když ona pro mě neměla žádné slzy,",
+      "severity": "minor",
+      "reason": "'Jestliže ona neměla žádné slzy, které by pro mě uronila' je zbytečně knižní a doslovně kopíruje anglickou vazbu 'no tears to shed for me'. Kratší formulace plynule navazuje na následující řádky."
+    },
+    {
+      "id": 32,
+      "speaker": "Vypravěč",
+      "en": "Hey, me?",
+      "old_cz": "Hej, já?",
+      "new_cz": "Slyšíš, moje já?",
+      "severity": "major",
+      "reason": "Doslovné 'Hej, já?' působí jako kostrbatá překladatelština z anglického 'Hey, me?' a v češtině zní spíš jako překvapené 'Kdo, já?' než jako tiché oslovení vlastního já (JP: なぁ俺。)."
+    },
+    {
+      "id": 36,
+      "speaker": "Vypravěč",
+      "en": "...Isn't it all right to just take the easy way out?",
+      "old_cz": "...Není už v pořádku zvolit tu snazší cestu?",
+      "new_cz": "...Nemůžu už prostě zvolit tu snazší cestu?",
+      "severity": "major",
+      "reason": "'Není už v pořádku zvolit...' je nepřirozená doslovná vazba z anglického 'Isn't it all right to...'. V češtině zní přirozeněji 'Nemůžu už prostě zvolit...'."
+    },
+    {
+      "id": 42,
+      "speaker": "Vypravěč",
+      "en": "Even though you can't feel your right arm.",
+      "old_cz": "I když už svou pravou ruku necítíš.",
+      "new_cz": "I když už pravou ruku necítíš.",
+      "severity": "minor",
+      "reason": "Přivlastňovací zájmeno 'svou' před částí těla je nadbytečný anglicismus ('your right arm'); bez něj věta plyne přirozeněji."
+    },
+    {
+      "id": 48,
+      "speaker": "Vypravěč",
+      "en": "I loved how demure you were.",
+      "old_cz": "Miloval jsem, jak jsi byla ostýchavá.",
+      "new_cz": "Líbilo se mi, jak ses při tom styděla.",
+      "severity": "major",
+      "reason": "'Miloval jsem, jak...' je anglicismus ('I loved how...'), který v češtině zní příliš silně a navíc oslabuje závěrečnou pointu na ID 56 ('...miloval.'). Navíc lépe vystihuje japonské はにかむ v návaznosti na předchozí řádek."
+    }
+  ]
+}

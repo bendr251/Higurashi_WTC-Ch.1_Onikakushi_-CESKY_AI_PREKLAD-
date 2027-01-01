@@ -1,0 +1,51 @@
+{
+  "file": "onik_tips_03.txt",
+  "total_lines": 50,
+  "fixes": [
+    {
+      "id": 32,
+      "speaker": "Rika",
+      "en": "\"...Being broke, how very, very unfortunate.\"",
+      "old_cz": "\"...Být na mizině, to je ale chudáček, chudáček.\"",
+      "new_cz": "\"...Je na mizině, chudáček, chudáček.\"",
+      "severity": "minor",
+      "reason": "Vazba infinitivu \"Být na mizině\" s \"to je ale chudáček\" zní kostrbatě; ve 3. osobě věta zní pro Riku mnohem přirozeněji a navazuje na ID 12–13."
+    },
+    {
+      "id": 43,
+      "speaker": "Vypravěč",
+      "en": "The reason the house is so big is because Dad's studio is in it, too.",
+      "old_cz": "Náš dům je tak zbytečně velký jen proto, že jeho součástí je tátův ateliér.",
+      "new_cz": "Náš dům je tak přehnaně velký jen proto, že jeho součástí je tátův ateliér.",
+      "severity": "major",
+      "reason": "Významový rozpor: \"zbytečně velký jen proto, že jeho součástí je ateliér\" si protiřečí (dům má pro svou velikost důvod; JP やたらとでかい znamená přehnaně/neúměrně velký)."
+    },
+    {
+      "id": 52,
+      "speaker": "Mion",
+      "en": "\"I'd really like a chance to explore Kei-chan's house...",
+      "old_cz": "\"Příště bych si fakt chtěla udělat výpravu po Kei-chanově domě...",
+      "new_cz": "\"Někdy bych fakt chtěla prozkoumat Kei-chanův dům...",
+      "severity": "minor",
+      "reason": "\"Příště\" je nepřesný překlad JP 今度 (Mion u Keiichiho ještě nebyla) a vazba \"výprava po domě\" zní kostrbatě."
+    },
+    {
+      "id": 56,
+      "speaker": "Rena",
+      "en": "\"M-Maybe there's something kyute hidden! Hau~!\"",
+      "old_cz": "\"Snad se tam skrývá něco r-roztomiloučkého! Hau~!\"",
+      "new_cz": "\"Snad se tam skrývá něco r-roztomiloučkého! Hauu~!\"",
+      "severity": "minor",
+      "reason": "Sjednocení charakteristického citoslovce Reny podle glosáře (Hauu~! místo Hau~!)."
+    },
+    {
+      "id": 60,
+      "speaker": "Rika",
+      "en": "\"...If there are carpeted rooms, I would love to try rolling around on the floor.\"",
+      "old_cz": "\"...Pokud tam máte pokoje s kobercem, moc ráda bych se po nich poválela.\"",
+      "new_cz": "\"...Pokud tam máte pokoje s kobercem, moc ráda bych se po něm poválela.\"",
+      "severity": "minor",
+      "reason": "Zájmeno \"po nich\" odkazuje na \"pokoje\" místo na \"koberec\"; správně je \"po něm\" (po koberci)."
+    }
+  ]
+}

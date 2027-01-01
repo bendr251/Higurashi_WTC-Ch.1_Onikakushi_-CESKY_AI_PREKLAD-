@@ -12,13 +12,12 @@ import json
 import glob
 import struct
 
-BASE_DIR = r"E:\Higurashi Překlad"
-GAME_DIR = os.path.join(BASE_DIR, "Higurashi When They Cry")
+WORK_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GAME_DIR = os.environ.get("HIGURASHI_GAME_DIR", r"E:\Higurashi Překlad\Higurashi When They Cry")
 DATA_DIR = os.path.join(GAME_DIR, "HigurashiEp01_Data")
 GAME_UPDATE_DIR = os.path.join(DATA_DIR, "StreamingAssets", "Update")
 GAME_COMPILED_DIR = os.path.join(DATA_DIR, "StreamingAssets", "CompiledUpdateScripts")
 
-WORK_ROOT = os.path.join(BASE_DIR, "Překlad")
 BACKUP_UPDATE_DIR = os.path.join(WORK_ROOT, "backup_original", "Update")
 EXTRACTED_DIR = os.path.join(WORK_ROOT, "work", "extracted")
 TRANSLATED_DIR = os.path.join(WORK_ROOT, "work", "translated")
@@ -416,7 +415,7 @@ def extract_file(filepath):
 
 def cmd_extract_all():
     os.makedirs(EXTRACTED_DIR, exist_ok=True)
-    files = sorted(glob.glob(os.path.join(BACKUP_UPDATE_DIR, "*.txt")))
+    files = sorted(os.path.join(BACKUP_UPDATE_DIR, fn) for fn in os.listdir(BACKUP_UPDATE_DIR) if fn.endswith(".txt"))
     manifest = []
     tot_text = 0
     tot_spk = 0

@@ -1,0 +1,87 @@
+{
+  "file": "onik_000.txt",
+  "total_lines": 49,
+  "fixes": [
+    {
+      "id": 6,
+      "speaker": "Vypravěč",
+      "en": "The melodious cacophony of the crosswalk.",
+      "old_cz": "Zpěvné, halasné melodie na přechodech pro chodce.",
+      "new_cz": "Hlasité, zpěvavé znělky na přechodech pro chodce.",
+      "severity": "minor",
+      "reason": "Spojení 'zpěvné melodie' je lehce pleonastické a 'halasné' zní v Keiichiho vyprávění zbytečně knižně."
+    },
+    {
+      "id": 19,
+      "speaker": "Vypravěč",
+      "en": "There were music stores and arcades and ice cream parlors where I used to live, but it wasn't like I ever hung out at any of them.",
+      "old_cz": "Tam, kde jsem bydlel dřív, sice obchody s hudbou, herny i zmrzlinárny byly, ale nebylo to tak, že bych do nich nějak často chodil.",
+      "new_cz": "Tam, kde jsem bydlel dřív, sice obchody s hudbou, herny i zmrzlinárny byly, ale stejně jsem do nich nijak často nechodil.",
+      "severity": "minor",
+      "reason": "Vazba 'ale nebylo to tak, že bych...' je doslovná překladatelština z anglického 'it wasn't like I...'."
+    },
+    {
+      "id": 25,
+      "speaker": "Vypravěč",
+      "en": "She's apologized so much, so just forgive her already.",
+      "old_cz": "Omlouvá se už tolikrát, mohl by jí přece konečně odpustit.",
+      "new_cz": "Už se tolikrát omluvila, mohl by jí přece konečně odpustit.",
+      "severity": "major",
+      "reason": "Vazba přítomného nedokonavého času 'omlouvá se' s výrazem 'už tolikrát' je v češtině vidově chybná a nepřirozená."
+    },
+    {
+      "id": 32,
+      "speaker": "Vypravěč",
+      "en": "Then... has she really done something that can't be fixed?",
+      "old_cz": "Takže... opravdu spáchala něco, co už nejde napravit?",
+      "new_cz": "Takže... opravdu udělala něco, co už nejde napravit?",
+      "severity": "minor",
+      "reason": "Sloveso 'spáchat' se samotným 'něco' zní bez konkrétního podstatného jména (chyba, zločin) lehce krkolomně."
+    },
+    {
+      "id": 38,
+      "speaker": "Vypravěč",
+      "en": "She's apologizing... in such a pathetic voice...",
+      "old_cz": "Vždyť se omlouvá... tak ubohým hlasem...",
+      "new_cz": "Vždyť se omlouvá... tak žalostným hlasem...",
+      "severity": "minor",
+      "reason": "'Ubohým hlasem' je doslovný překlad EN 'pathetic voice' s nechtěně pohrdavým odstínem; JP opakuje tentýž výraz (みじめな声) jako v ID 35 pro vyjádření soucitu."
+    },
+    {
+      "id": 43,
+      "speaker": "Vypravěč",
+      "en": "It seemed the train had reached its final stop.",
+      "old_cz": "Vypadalo to, že vlak konečně dorazil na konečnou.",
+      "new_cz": "Vypadalo to, že vlak už dorazil na konečnou.",
+      "severity": "minor",
+      "reason": "Rušivé opakování téhož slovního základu ('konečně dorazil na konečnou'), navíc hned po 'konečně' v předchozím řádku ID 42."
+    },
+    {
+      "id": 44,
+      "speaker": "Vypravěč",
+      "en": "We'd spent hours riding everything from the bullet train to the local routes.",
+      "old_cz": "Strávili jsme několik hodin přestupováním ze šinkansenu na místní vlaky.",
+      "new_cz": "Měli jsme za sebou několik hodin cesty šinkansenem a přestupování na místní vlaky.",
+      "severity": "major",
+      "reason": "Významový posun — původní formulace vyznívá, jako by několik hodin trvalo samotné přestupování, nikoli cesta vlaky s přestupy."
+    },
+    {
+      "id": 46,
+      "speaker": "Vypravěč",
+      "en": "No... that they were even from the same era.",
+      "old_cz": "Ne... dokonce ani ve stejné době.",
+      "new_cz": "Ne... ani že vůbec patří do stejné doby.",
+      "severity": "major",
+      "reason": "Rozbitá vazba na ID 45: sloveso 'leží' ('leží ve stejné zemi') se nemůže vztahovat k 've stejné době' a záporná vazba 'dokonce ani' nesedí na kladnou vedlejší větu."
+    },
+    {
+      "id": 48,
+      "speaker": "Vypravěč",
+      "en": "Past where the dense forest encroaching on the mountain road suddenly opened up...",
+      "old_cz": "Za místem, kde se hustý les svírající horskou silnici náhle rozestoupil...",
+      "new_cz": "Jakmile se hustý les svírající horskou silnici náhle rozestoupí, právě tam...",
+      "severity": "minor",
+      "reason": "Kostrbatá překladatelština z EN 'Past where...' ('Za místem, kde...'), opakování slova 'místo' v návaznosti na ID 49 a časový nesoulad s přítomným časem v ID 49. Úprava navíc zachovává rytmické opakování z JP originálu."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "file": "zonik_tips_17_vm0x_n01.txt",
+  "total_lines": 4,
+  "fixes": [
+    {
+      "id": 1,
+      "speaker": "Ooishi",
+      "en": "\"Mother pines to return to her birthplace...",
+      "old_cz": "\"Matka pořád pláče, že se chce vrátit do svého rodného Hokkaida...",
+      "new_cz": "\"Matka pořád pláče, že se chce vrátit na své rodné Hokkaido...",
+      "severity": "major",
+      "reason": "Chybná předložková vazba u názvu ostrova ('do svého rodného Hokkaida' místo správného 'na své rodné Hokkaido')."
+    }
+  ]
+}

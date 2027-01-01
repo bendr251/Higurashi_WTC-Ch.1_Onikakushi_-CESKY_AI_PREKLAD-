@@ -1,0 +1,87 @@
+{
+  "file": "zonik_004_vm00_n01.txt",
+  "total_lines": 68,
+  "fixes": [
+    {
+      "id": 37,
+      "speaker": "Vypravěč",
+      "en": "The lower grade students all gulped...!",
+      "old_cz": "Mladší žáci všichni napjatě polkli...!",
+      "new_cz": "Všichni mladší žáci napjatě polkli...!",
+      "severity": "minor",
+      "reason": "Nepřirozený slovosled ('Mladší žáci všichni') převzatý z angličtiny."
+    },
+    {
+      "id": 39,
+      "speaker": "Girl",
+      "en": "\"But... I thought even the Terran Federation's Impulse Wave Diffusal Cannon... didn't work on the Comet Empire...\"",
+      "old_cz": "\"Ale... vždyť ani rozptylové vlnové dělo flotily Pozemské federace... proti Kometárnímu impériu nefungovalo...\"",
+      "new_cz": "\"Ale... vždyť ani rozptylové vlnové dělo flotily Pozemské federace... na Kometární impérium nezabralo...\"",
+      "severity": "major",
+      "reason": "Doslovný překlad 'didn't work' jako 'nefungovalo' u zbraně vyznívá, jako by se porouchala; podle JP originálu jde o to, že proti nepříteli nezabralo."
+    },
+    {
+      "id": 42,
+      "speaker": "Keiichi",
+      "en": " The reason it didn't work was because they didn't know the weak point.",
+      "old_cz": " Nefungovalo to jen proto, že neznali její slabinu.",
+      "new_cz": " Nezabralo to jen proto, že neznali její slabinu.",
+      "severity": "major",
+      "reason": "Navazuje na ID 39 a odstraňuje zavádějící doslovný překlad 'Nefungovalo to' ve významu 'neúčinkovalo to'."
+    },
+    {
+      "id": 53,
+      "speaker": "Tomitake",
+      "en": " And she was laughing with a huge smile across her face!!\"",
+      "old_cz": " A ještě k tomu se přitom od ucha k uchu culila!!\"",
+      "new_cz": " A ještě k tomu se od ucha k uchu culila!!\"",
+      "severity": "minor",
+      "reason": "Nadbytečné zdvojení 'ještě k tomu' a 'přitom' těsně vedle sebe."
+    },
+    {
+      "id": 54,
+      "speaker": "Vypravěč",
+      "en": "Well, it certainly would be quite the spectacle for a girl of her age to be roaming around with a axe.",
+      "old_cz": "No, je pravda, že vidět dívku v jejím věku, jak se potuluje po okolí s obnaženou sekerou, je fakt docela síla.",
+      "new_cz": "No, je pravda, že vidět dívku v jejím věku, jak se potuluje po okolí s nezakrytou sekerou, je fakt docela síla.",
+      "severity": "minor",
+      "reason": "Spojení 'obnažená sekera' zní v češtině nepřirozeně; 'nezakrytá sekera' je přirozenější a navazuje na předchozí repliku (ID 52)."
+    },
+    {
+      "id": 55,
+      "speaker": "Vypravěč",
+      "en": "Somebody gallivanting about while waving a axe around certainly would seem dangerous.",
+      "old_cz": "A skotačit kolem, zatímco člověk divoce mává sekerou, opravdu vypadá dost nebezpečně.",
+      "new_cz": "Skotačit a divoce při tom mávat sekerou opravdu vypadá dost nebezpečně.",
+      "severity": "minor",
+      "reason": "Doslovný kalk 'skotačit kolem' ('gallivanting about') a strnulá konstrukce 'zatímco člověk...'."
+    },
+    {
+      "id": 64,
+      "speaker": "Vypravěč",
+      "en": "First of all, I'd never used a axe before.",
+      "old_cz": "Za prvé, sekeru jsem v životě předtím nepoužíval.",
+      "new_cz": "Za prvé, sekeru jsem ještě nikdy v životě nepoužil.",
+      "severity": "minor",
+      "reason": "Kostrbaté spojení 'v životě předtím' a méně přirozený nedokonavý vid 'nepoužíval'."
+    },
+    {
+      "id": 74,
+      "speaker": "Vypravěč",
+      "en": "I had swung the axe countless times today, just like this.",
+      "old_cz": "Stejně jako dnes už nesčetněkrát, rozmáchl jsem se sekerou.",
+      "new_cz": "Stejně jako dnes už nesčetněkrát jsem se rozmáchl sekerou.",
+      "severity": "minor",
+      "reason": "Nepřirozená čárka a slovosled přejatý z anglické větné stavby."
+    },
+    {
+      "id": 81,
+      "speaker": "Vypravěč",
+      "en": "And so Jack and Jill went down the hill, carrying a human-sized bag and an unsheathed axe!",
+      "old_cz": "Po stmívající se horské cestě jde mladý pár nesoucí zabalený balík velikosti člověka a obnaženou sekeru!",
+      "new_cz": "Po stmívající se horské cestě jde mladý pár s balíkem velikosti člověka a nezakrytou sekerou!",
+      "severity": "major",
+      "reason": "Tautologie 'zabalený balík' a nepřirozené spojení 'obnaženou sekeru'; oprava je navíc údernější a přirozenější."
+    }
+  ]
+}

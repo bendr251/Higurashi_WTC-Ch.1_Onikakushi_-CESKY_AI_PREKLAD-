@@ -1,0 +1,24 @@
+{
+  "file": "zonik_005_vm00_n01.txt",
+  "total_lines": 16,
+  "fixes": [
+    {
+      "id": 1,
+      "speaker": "Vypravěč",
+      "en": " He's even using meter!",
+      "old_cz": " A dokonce má i superútok na lištu!",
+      "new_cz": " A dokonce má i superútok za lištu!",
+      "severity": "minor",
+      "reason": "\"superútok na lištu\" zní v herním slangu nepřirozeně; \"za lištu\" lépe odpovídá mechanice bojovek i konzistenci s ID 20 (\"za tři lišty\")."
+    },
+    {
+      "id": 8,
+      "speaker": "Rena",
+      "en": "\"Ahahaha~ Keiichi-kun is bending forward... kyute kyute!!\"",
+      "old_cz": "\"Ahahaha~ Keiichi-kun se celý předklání... tak roztoomilé, roztoomilé!!\"",
+      "new_cz": "\"Ahahaha~ Keiichi-kun se celý předklání... tak roztomiloučké, roztomiloučké!!\"",
+      "severity": "minor",
+      "reason": "\"roztoomilé\" působí spíše jako překlep; \"roztomiloučké\" zní přirozeněji a ladí s konzolovou variantou v vm0x."
+    }
+  ]
+}

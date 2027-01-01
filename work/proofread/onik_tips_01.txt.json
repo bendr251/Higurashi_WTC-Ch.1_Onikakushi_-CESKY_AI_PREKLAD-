@@ -1,0 +1,105 @@
+{
+  "file": "onik_tips_01.txt",
+  "total_lines": 95,
+  "fixes": [
+    {
+      "id": 6,
+      "speaker": "Vypravěč",
+      "en": "Hey, now, it would be weird if we were the same age but not the same zodiac animal.",
+      "old_cz": "No dovol, bylo by přece divné, kdybychom byli stejně staří a neměli stejné zvíře ve zvěrokruhu...",
+      "new_cz": "Ale no tak, bylo by přece divné, kdybychom byli stejně staří a neměli ve zvěrokruhu stejné zvíře...",
+      "severity": "minor",
+      "reason": "\"No dovol\" zní v Keiichiho vnitřním monologu nepřirozeně upjatě (JP \"おいおい\"); \"Ale no tak\" a upravený slovosled znějí přirozeněji."
+    },
+    {
+      "id": 40,
+      "speaker": "Vypravěč",
+      "en": "Mion snickered through her nose.",
+      "old_cz": "Mion se samolibě uchechtla nosem.",
+      "new_cz": "Mion si samolibě odfrkla.",
+      "severity": "major",
+      "reason": "\"Uchechtla se nosem\" je doslovná překladatelština z EN \"snickered through her nose\" / JP \"鼻で笑う\", v češtině je tato vazba nepřirozená."
+    },
+    {
+      "id": 41,
+      "speaker": "Vypravěč",
+      "en": "... Hey, now, that's not something to get all high and mighty about.",
+      "old_cz": "...Ale no tak, nad tím se přece nemusíš tak naparovat...",
+      "new_cz": "...Ale prosím tě, tím se přece nemusíš tak vytahovat...",
+      "severity": "major",
+      "reason": "Chybná česká vazba \"naparovat se nad něčím\" a opakování slovesa \"naparovat\" z ID 20."
+    },
+    {
+      "id": 46,
+      "speaker": "Mion",
+      "en": "\"If you're into underclassmen, then I can be an underclassman from now on!\"",
+      "old_cz": "\"Jestli tě víc berou holky z nižších ročníků, klidně od dneška můžu být taky z nižšího ročníku!\"",
+      "new_cz": "\"Jestli tě víc berou mladší spolužačky, klidně od dneška můžu být v nižším ročníku!\"",
+      "severity": "minor",
+      "reason": "Zbytečné a kostrbaté opakování vazby \"z nižších ročníků / z nižšího ročníku\" v jedné větě."
+    },
+    {
+      "id": 54,
+      "speaker": "Rena",
+      "en": "\"Ke... Keiichi-kun, your tastes are a bit too young, I think...",
+      "old_cz": "\"Ke... Keiichi-kun, líbí se ti trochu moc mladé, myslím...",
+      "new_cz": "\"Ke... Keiichi-kun, líbí se ti trochu moc mladé holky, myslím...",
+      "severity": "major",
+      "reason": "Chybějící podstatné jméno (\"holky\") způsobuje, že věta \"líbí se ti trochu moc mladé\" zní neúplně a kostrbatě."
+    },
+    {
+      "id": 57,
+      "speaker": "Vypravěč",
+      "en": "I'll just grab onto her head and scruff it up a bit.",
+      "old_cz": "Prozatím jsem ji popadl za hlavu a pořádně jí rozcuchal vlasy.",
+      "new_cz": "Tak jsem ji prostě popadl za hlavu a pořádně jí rozcuchal vlasy.",
+      "severity": "major",
+      "reason": "\"Prozatím\" je doslovný kalk japonského \"toriaezu\", který s minulým dokonavým slovesem v češtině nedává smysl."
+    },
+    {
+      "id": 87,
+      "speaker": "Vypravěč",
+      "en": "I couldn't tell where that was by the location, but I understood it was pretty far from Rena's reaction.",
+      "old_cz": "Zeměpisně jsem neměl ani páru, kde to je, ale z toho, jak se Rena vyděsila, mi bylo jasné, že je to pěkná dálka.",
+      "new_cz": "Vůbec jsem neměl páru, kde to je, ale z toho, jak se Rena vyděsila, mi bylo jasné, že je to pěkná dálka.",
+      "severity": "minor",
+      "reason": "\"Zeměpisně jsem neměl ani páru\" je kostrbatý kalk z japonského originálu (v češtině to evokuje spíš školní předmět zeměpis)."
+    },
+    {
+      "id": 89,
+      "speaker": "Mion",
+      "en": "\"Well, that's why.",
+      "old_cz": "\"No, a tak to je.",
+      "new_cz": "\"No, takže tak.",
+      "severity": "minor",
+      "reason": "Kostrbatá formulace s chybnou čárkou před \"a\" (\"No, a tak to je.\"); \"No, takže tak.\" zní u Mion přirozeněji a lépe navazuje na ID 90."
+    },
+    {
+      "id": 93,
+      "speaker": "Rena",
+      "en": " There are quite a lot of kids that come here on bike.\"",
+      "old_cz": " Spousta dětí taky jezdí do školy brzy ráno na kole.\"",
+      "new_cz": " Spousta dětí totiž jezdí do školy brzy ráno na kole.\"",
+      "severity": "major",
+      "reason": "Významová nepřesnost: \"taky\" vyvolává dojem, že děti jezdí na kole do místní školy, zatímco Rena vysvětluje, proč sem chodí jen polovina dětí z Hinamizawy (ostatní dojíždějí do města)."
+    },
+    {
+      "id": 95,
+      "speaker": "Mion",
+      "en": "\"Well, since they're attending this really messed-up school, it might be pretty hard for them to get into higher education.\"",
+      "old_cz": "\"No jo, když někdo chodí do takhle potrhlé školy, na výběrovou školu se asi jen tak nedostane.\"",
+      "new_cz": "\"No jo, když někdo chodí do takhle potrhlé školy, na výběrovou střední se asi jen tak nedostane.\"",
+      "severity": "minor",
+      "reason": "Zbytečné opakování slova \"škola\" a přesnější vyjádření japonského termínu 進学校 (výběrová střední)."
+    },
+    {
+      "id": 115,
+      "speaker": "Mion",
+      "en": " If I get stuck, then I'll just mooch off Kei-chan as he works forever.\"",
+      "old_cz": " Když skončím na mizině, najdu si doživotní zaměstnání a bude mě živit Kei-chan.\"",
+      "new_cz": " Když skončím na mizině, prostě mě do konce života bude živit Kei-chan.\"",
+      "severity": "major",
+      "reason": "Doslovný překlad japonského idiomu 永久就職 (\"doživotní zaměstnání\" = vdavky) bez kontextu odporuje zbytku věty (\"najdu si zaměstnání a bude mě živit Kei-chan\") a narušuje plynulou návaznost na ID 117."
+    }
+  ]
+}

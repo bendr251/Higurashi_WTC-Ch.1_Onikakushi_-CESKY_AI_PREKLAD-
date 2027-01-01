@@ -1,0 +1,15 @@
+{
+  "file": "zonik_011_vm00_n01.txt",
+  "total_lines": 6,
+  "fixes": [
+    {
+      "id": 3,
+      "speaker": "Rika",
+      "en": "\"...She was used as a plaything for quite a while.",
+      "old_cz": "\"...Pěkně dlouho ji měli jen jako hračku.",
+      "new_cz": "\"...Pěkně dlouho tě měli jen jako hračku.",
+      "severity": "major",
+      "reason": "Rozbitá návaznost osob v rozděleném dialogu: ID 3 bylo ve 3. osobě (\"ji\"), ale navazující ID 4 oslovuje Satoko ve 2. osobě (\"Chudinko malá.\")."
+    }
+  ]
+}

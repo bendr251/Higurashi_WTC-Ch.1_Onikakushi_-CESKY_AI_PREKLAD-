@@ -1,0 +1,24 @@
+{
+  "file": "onik_tips_09.txt",
+  "total_lines": 8,
+  "fixes": [
+    {
+      "id": 5,
+      "speaker": "Vypravěč",
+      "en": "The search has run into difficulties due to the effects of Typhoon 3 from the previous day.",
+      "old_cz": "Pátrání ztěžuje rozvodněný tok v důsledku včerejšího tajfunu č. 3.",
+      "new_cz": "Tok je v důsledku včerejšího tajfunu č. 3 rozvodněný, což pátrání ztěžuje.",
+      "severity": "minor",
+      "reason": "Kostrbatá přívlastková vazba \"rozvodněný tok v důsledku...\"; přeformulování je přirozenější v novinovém stylu a blíže JP struktuře."
+    },
+    {
+      "id": 6,
+      "speaker": "Vypravěč",
+      "en": "It appeared a railing at the observatory that the XXs leaned on had broken, causing them to fall.",
+      "old_cz": "Podle všeho se manželé XX na vyhlídce opřeli o zábradlí, které povolilo a způsobilo jejich pád.",
+      "new_cz": "Podle všeho se manželé XX na vyhlídce opřeli o zábradlí, to povolilo a oba se zřítili.",
+      "severity": "minor",
+      "reason": "Vazba \"zábradlí ... způsobilo jejich pád\" je doslovná podle EN (\"causing them to fall\"); v češtině zní přirozeněji vyjádřit pád přímo slovesem."
+    }
+  ]
+}

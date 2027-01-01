@@ -1,0 +1,15 @@
+{
+  "file": "zonik_tips_02_vm00_n01.txt",
+  "total_lines": 3,
+  "fixes": [
+    {
+      "id": 2,
+      "speaker": "Keiichi",
+      "en": " A girl like you just wouldn't understand.  Wearing jeans during this season and how steamy the crotch gets!\"",
+      "old_cz": " Holka jako ty nikdy nepochopí, jak se v tomhle období v kalhotách paří rozkrok!\"",
+      "new_cz": " Holka jako ty nikdy nepochopí, jak se touhle dobou v kalhotách paří rozkrok!\"",
+      "severity": "minor",
+      "reason": "'v tomhle období' zní v Keiichiho řeči příliš knižně/překladatelsky; 'touhle dobou' je přirozenější."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "file": "onik_tips_13.txt",
+  "total_lines": 70,
+  "fixes": [
+    {
+      "id": 4,
+      "speaker": "Forensic Investigator",
+      "en": " Not someone else's nails.",
+      "old_cz": " Nebyly to cizí nehty.",
+      "new_cz": " Neudělaly to cizí nehty.",
+      "severity": "major",
+      "reason": "Po předchozí větě (\"Pod nehty měl nacpané kusy kůže a tkáně.\") působí \"Nebyly to cizí nehty.\" matoucím dojmem, jako by šlo o nehty na prstech oběti; smyslem je, že rány na hrdle nezpůsobily cizí nehty."
+    },
+    {
+      "id": 18,
+      "speaker": "Vypravěč",
+      "en": "Under normal circumstances, the pain would prevent you from completely pulling them out.",
+      "old_cz": "Proto za normálních okolností nikdo neudělá takovou šílenost, aby si je strhl.",
+      "new_cz": "Proto za normálních okolností nikdo nezajde tak daleko, aby si je strhl.",
+      "severity": "minor",
+      "reason": "Formulace \"neudělá takovou šílenost, aby si je strhl\" působí kostrbatě a naznačuje úmysl strhnout si nehty místo důsledku."
+    },
+    {
+      "id": 20,
+      "speaker": "Vypravěč",
+      "en": "...It's clear from the shape of them that he was assaulted first by someone—or a group of people.",
+      "old_cz": "...Podle jejich tvaru i dalších znaků bylo zřejmé, že byl napaden holýma rukama — a navíc v obklíčení několika lidí.",
+      "new_cz": "...Podle jejich tvaru i dalších znaků je zřejmé, že byl napaden holýma rukama — a navíc ho obklíčilo několik lidí.",
+      "severity": "minor",
+      "reason": "Kostrbatá jmenná vazba \"napaden ... a navíc v obklíčení několika lidí\" a sjednocení přítomného času vypravěčovy úvahy s okolním textem i JP originálem."
+    },
+    {
+      "id": 22,
+      "speaker": "Forensic Investigator",
+      "en": "\"According to the toxicology report, the deceased was in an extreme state of hysteria right before death.\"",
+      "old_cz": "\"Podle rozboru sekrecí byl nebožtík bezpochyby ve stavu extrémního rozrušení.\"",
+      "new_cz": "\"Podle rozboru tělesných sekretů byl nebožtík bezpochyby ve stavu extrémního rozrušení.\"",
+      "severity": "major",
+      "reason": "Záměna slov \"sekrece\" (děj vylučování) a \"sekrety\" (vylučované látky, JP 分泌物)."
+    },
+    {
+      "id": 29,
+      "speaker": "Forensic Investigator",
+      "en": "\"Actually, Ooishi-kun,",
+      "old_cz": "\"Vlastně, Ooishi-kun,",
+      "new_cz": "\"Víš, Ooishi-kun,",
+      "severity": "minor",
+      "reason": "Doslovný anglicismus \"Vlastně, ...\" (z EN \"Actually, ...\") při otevírání nového tématu; \"Víš, Ooishi-kun,\" zní přirozeněji a odpovídá JP \"実はな\"."
+    },
+    {
+      "id": 31,
+      "speaker": "Forensic Investigator",
+      "en": " They only found sand and the paint from the guardrail on it.\"",
+      "old_cz": " Našla se na něm jen zrnka písku, úlomky laku ze svodidel a podobně.\"",
+      "new_cz": " Našla se na něm jen zrnka písku, šupinky laku ze svodidel a podobně.\"",
+      "severity": "minor",
+      "reason": "Spojení \"úlomky laku\" je nepřirozené; lak se odlupuje v šupinkách."
+    },
+    {
+      "id": 36,
+      "speaker": "Forensic Investigator",
+      "en": " The deceased didn't strike the assailants...",
+      "old_cz": " Nebožtík pachatele vůbec nezasáhl...",
+      "new_cz": " Nebožtík pachatele ani nezasáhl...",
+      "severity": "minor",
+      "reason": "Opakování slova \"vůbec\" hned po předchozím řádku (\"Vůbec nic.\")."
+    },
+    {
+      "id": 37,
+      "speaker": "Forensic Investigator",
+      "en": " Or it could be they took the plank he was fighting back with.\"",
+      "old_cz": " Nebo si snad odnesli hranol, kterým je praštil.\"",
+      "new_cz": " Anebo si možná odnesli ten hranol, kterým je praštil.\"",
+      "severity": "minor",
+      "reason": "Formulace \"Nebo si snad odnesli...\" vyznívá spíše jako nevěřícná otázka než jako alternativní hypotéza z JP/EN."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "file": "zonik_tips_20_vm0x_n01.txt",
+  "total_lines": 10,
+  "fixes": [
+    {
+      "id": 8,
+      "speaker": "Vypravěč",
+      "en": "So, when I plonked a large box of pork-bone flavor in the shopping cart, Mom looked back at me with an expression as if to say \"...These ones?\"",
+      "old_cz": "Když jsem pak do nákupního vozíku s bouchnutím hodil velkou krabici s příchutí vepřového vývaru, máma se na mě podívala s výrazem, jako by chtěla říct: \"...Tohle?\"",
+      "new_cz": "Když jsem pak do nákupního vozíku s bouchnutím hodil velkou krabici nudlí s příchutí vepřového vývaru, máma se na mě podívala s výrazem, jako by chtěla říct: \"...Tohle?\"",
+      "severity": "minor",
+      "reason": "'krabici s příchutí vepřového vývaru' působí komicky, jako by příchuť měla sama krabice; doplněno 'nudlí'."
+    }
+  ]
+}
